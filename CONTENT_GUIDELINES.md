@@ -15,8 +15,8 @@ The app is for Muslims of every school, so it gives:
    al-Tirmidhi), al-Hakim with al-Dhahabi, Ibn Hibban, al-Nawawi, Ibn Hajar and the classical
    commentators of each madhhab.
 2. **Contemporary scholars from different traditions** alongside them: for example al-Albani,
-   Ibn Baz and Ibn 'Uthaymin; Shu'ayb al-Arna'ut; Dar al-Ifta al-Misriyyah; and Hanafi fatwa
-   bodies. The app names the scholar and the work; it does not label anyone by school.
+   Ibn Baz and Ibn 'Uthaymin; Shu'ayb al-Arna'ut; Dar al-Ifta al-Misriyyah; and Deobandi
+   scholars such as Saharanpuri, Anwar Shah Kashmiri and Gangohi, and Hanafi fatwa bodies. The app names the scholar and the work; it does not label anyone by school.
 3. **Disagreement shown honestly.** If a recognised scholar grades a narration differently,
    include that opinion with the others rather than leaving it out.
 
