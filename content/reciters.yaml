@@ -1,0 +1,17 @@
+# Reciters for optional, on-demand audio downloads.
+#
+# Audio is NOT bundled or rehosted by this project. The app downloads each
+# per-ayah file from the source below only when the user asks, and keeps it on
+# their device. everyayah.com publishes no licence; maintainers should obtain
+# written permission before ever mirroring these files (see SOURCES.md).
+
+- id: alafasy
+  name: Mishary Rashid Alafasy
+  baseUrl: https://everyayah.com/data/Alafasy_64kbps/
+  bitrate: 64kbps
+  source: https://everyayah.com
+- id: husary
+  name: Mahmoud Khalil Al-Husary
+  baseUrl: https://everyayah.com/data/Husary_64kbps/
+  bitrate: 64kbps
+  source: https://everyayah.com

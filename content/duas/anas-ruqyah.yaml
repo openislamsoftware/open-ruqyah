@@ -1,0 +1,17 @@
+id: anas-ruqyah
+title: The ruqyah of the Messenger of Allah ﷺ (Anas's wording)
+arabic: اللَّهُمَّ رَبَّ النَّاسِ، مُذْهِبَ الْبَاسِ، اشْفِ أَنْتَ الشَّافِي، لَا شَافِيَ إِلَّا أَنْتَ، شِفَاءً لَا يُغَادِرُ سَقَمًا
+transliteration: Allahumma Rabban-nas, mudhhibal-ba's, ishfi Antash-Shafi, la shafiya illa Ant, shifa'an la yughadiru saqama.
+translation: >-
+  O Allah, Lord of mankind, Remover of harm, cure, You are the Curer. There is no curer but
+  You: a cure that leaves no illness behind.
+context: >-
+  Thabit al-Bunani told Anas ibn Malik he was unwell. Anas said, "Shall I perform on you the
+  ruqyah of the Messenger of Allah ﷺ?" and recited this.
+sources:
+  - { collection: Sahih al-Bukhari, number: "5742", url: "https://shamela.ws/book/1681/8593" }
+  - { collection: Sunan Abi Dawud, number: "3890", url: "https://shamela.ws/book/654/5359" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: The Arabic follows Bukhari 5742 (Sultaniyya print).
+tags: [illness]
+review: { status: source-checked }

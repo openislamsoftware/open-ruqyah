@@ -1,0 +1,109 @@
+# The guided self-ruqyah. Each step has an id (part of its page address, so do not
+# rename it casually), a title, a Markdown body, optional `items` to show inline,
+# and an optional `repeat` note. Keep every claim tied to the evidence cited.
+
+title: Guided self-ruqyah
+intro: >-
+  Eight short steps for performing ruqyah on yourself with the Qur'an and the authentic
+  Sunnah. Go at your own pace; the app remembers where you stopped.
+review: { status: source-checked }
+
+steps:
+  - id: before-you-begin
+    title: Before you begin
+    body: |
+      Ruqyah is recitation and supplication: you ask **Allah alone** for cure and protection,
+      using His words and the words the Prophet ﷺ taught. It is not a ritual that works by
+      itself, and you do not need anyone else to do it for you.
+
+      Keep three things in mind (Ibn Hajar, *Fath al-Bari* 10/195):
+
+      1. It is with Allah's words, or His names and attributes.
+      2. It is in Arabic, or in words whose meaning is understood.
+      3. You believe it has no effect by itself, only by Allah's will.
+
+      The Prophet ﷺ said: "There is no harm in ruqyah as long as it contains no shirk"
+      (Muslim 2200). He performed ruqyah on himself (Bukhari 5016), and scholars state there
+      is no harm in a person doing ruqyah on himself (Ibn 'Uthaymin, *Majmu' Fatawa* 17/466).
+
+      > **This app does not diagnose.** It cannot tell you whether you are affected by the
+      > evil eye, sihr or jinn. Ruqyah and medical care go together: keep seeing your doctor,
+      > keep taking prescribed treatment, and seek professional help for physical or mental
+      > health concerns.
+
+  - id: prepare
+    title: Prepare yourself
+    body: |
+      - Sit somewhere quiet where you can concentrate.
+      - Renew your intention: you are turning to Allah, trusting that He alone cures.
+      - Read the meaning of what you will recite. Understanding it is part of sincere
+        supplication.
+      - No special objects, numbers of candles, written charms or times are required. Avoid
+        anything with words you do not understand.
+
+      In the Sunnah, ruqyah is recited and then blown lightly (*nafth*: a breath with a
+      little moisture) over the place of pain or into the palms, which are then wiped over
+      the body (Bukhari 5017, 5735).
+
+  - id: al-fatihah
+    title: Recite al-Fatihah
+    body: |
+      Begin with al-Fatihah. A Companion recited it over a man who had been stung, blowing
+      lightly over him, and the man recovered. The Prophet ﷺ approved it and asked, "How did
+      you know it is a ruqyah?" (Bukhari 2276, Muslim 2201).
+
+      Recite it with presence of heart, then blow lightly into your palms or over the place
+      of pain.
+    items: [al-fatihah]
+
+  - id: ayat-al-kursi
+    title: Ayat al-Kursi and the end of al-Baqarah
+    body: |
+      Recite Ayat al-Kursi, then the last two verses of al-Baqarah. Both are named in
+      authentic hadith for protection at night (Bukhari 2311, 5009).
+    items: [ayat-al-kursi, baqarah-end]
+
+  - id: muawwidhat
+    title: Al-Ikhlas, al-Falaq and an-Nas
+    body: |
+      Join your palms, recite the three surahs, blow lightly into your palms, then wipe as
+      much of your body as you can, beginning with your head and face. The Prophet ﷺ did this
+      every night at bedtime, three times (Bukhari 5017), and recited them over himself when
+      he was ill (Bukhari 5016).
+    repeat: Recite all three, blow and wipe. Repeat three times.
+    items: [al-ikhlas, al-falaq, an-nas]
+
+  - id: supplications
+    title: Supplicate for cure
+    body: |
+      Now use the supplications the Prophet ﷺ and Jibril used for illness. If you feel pain
+      somewhere, place your hand on it for the first one.
+    items: [hand-on-pain, adhhib-al-bas, jibril-ruqyah]
+
+  - id: sihr-verses
+    title: "Optional: verses recited for sihr"
+    body: |
+      Shaykh Ibn Baz advised reciting these passages, together with Ayat al-Kursi, al-Kafirun
+      and the last three surahs, when treating sihr (*Majmu' Fatawa* 3/279-280). He also
+      describes reciting them into water with seven crushed green lote (*sidr*) leaves,
+      drinking from it three times and bathing with the rest.
+
+      You do not need to know or suspect sihr to recite the Qur'an. These are offered here
+      because a scholar named them, not as a sign that anything is wrong with you.
+    items: [araf-117-119, yunus-79-82, taha-65-69, al-kafirun]
+
+  - id: keep-going
+    title: Keep going, and keep your doctor
+    body: |
+      - **Make it a habit.** Keep the morning and evening words of protection and the bedtime
+        recitation. See the *Daily protection* collection.
+      - **Keep supplicating.** Ask Allah directly, in your own words and language, at any time.
+      - **Keep your treatment.** "Allah has not sent down any disease except that He has also
+        sent down a cure for it" (Bukhari 5678), and the Prophet ﷺ said "Seek treatment"
+        (Abu Dawud 3855). Medicine and ruqyah are not in conflict.
+      - **Avoid what is forbidden.** Do not go to fortune-tellers or magicians (Muslim 2230),
+        and avoid anyone who claims to talk to, command or seek help from jinn. The Permanent
+        Committee ruled that seeking help from jinn is shirk (fatwa 16171).
+
+      If you are in crisis, feel unsafe, or have thoughts of harming yourself, contact your
+      local emergency services or a doctor now.

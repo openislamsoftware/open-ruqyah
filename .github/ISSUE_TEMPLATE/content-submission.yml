@@ -1,0 +1,64 @@
+name: Content suggestion
+description: Suggest a correction, a new supplication or verse, a translation, or lesson content for a page in the app.
+title: "[page] short description"
+labels: [submission, needs-source-check]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Jazakallahu khayran. Please **do not include personal or medical details**: issues are public.
+        Read [CONTENT_GUIDELINES.md](../blob/main/CONTENT_GUIDELINES.md) first. Only sahih or hasan narrations are accepted.
+  - type: input
+    id: page
+    attributes:
+      label: Page id
+      description: Shown in the app's address after `#/`, e.g. `dua/hand-on-pain`, `quran/al-fatihah`, `guide/muawwidhat`, `learn/misconceptions`. Use `new` for something not in the app yet.
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - correction
+        - new-dua
+        - new-verse
+        - translation
+        - article
+        - audio
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change or be added, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: arabic
+    attributes:
+      label: Arabic text
+      description: Copied from the edition you cite, with harakat.
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      placeholder: e.g. Sahih Muslim 2202
+  - type: input
+    id: grading
+    attributes:
+      label: Grading and who graded it
+      placeholder: e.g. Sahih, al-Albani in Sahih al-Jami' 1303
+  - type: input
+    id: link
+    attributes:
+      label: Source link
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: To my knowledge this narration is not weak or fabricated.
+        - label: Any translation is my own or openly licensed, not copied from a copyrighted work.

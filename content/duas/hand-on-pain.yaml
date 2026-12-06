@@ -1,0 +1,23 @@
+id: hand-on-pain
+title: Hand on the place of pain
+parts:
+  - arabic: بِاسْمِ اللهِ
+    transliteration: Bismillah.
+    translation: In the name of Allah.
+    repeat: 3
+  - arabic: أَعُوذُ بِاللهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ
+    transliteration: A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.
+    translation: I seek refuge in Allah and His power from the evil of what I feel and what I fear.
+    repeat: 7
+translation: >-
+  In the name of Allah (three times). I seek refuge in Allah and His power from the evil of
+  what I feel and what I fear (seven times).
+instructions: Put your hand on the place where you feel pain, then say the first phrase three times and the second seven times.
+context: >-
+  'Uthman ibn Abi al-'As complained to the Prophet ﷺ of a pain he had felt in his body since he
+  became Muslim. The Prophet ﷺ told him to put his hand on the painful place and say this.
+sources:
+  - { collection: Sahih Muslim, number: "2202", url: "https://shamela.ws/book/711/6842" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+tags: [illness, self]
+review: { status: source-checked }

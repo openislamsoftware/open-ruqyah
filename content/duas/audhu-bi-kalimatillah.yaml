@@ -1,0 +1,16 @@
+id: audhu-bi-kalimatillah
+title: Refuge in Allah's perfect words
+arabic: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ
+transliteration: A'udhu bi kalimatillahit-tammati min sharri ma khalaq.
+translation: I seek refuge in the perfect words of Allah from the evil of what He has created.
+instructions: Said when stopping at any place, and in the evening.
+context: >-
+  Khawlah bint Hakim heard the Prophet ﷺ say that whoever stops at a place and says this,
+  nothing will harm him until he moves on. In another report a man stung by a scorpion was told
+  that had he said it in the evening, it would not have harmed him.
+sources:
+  - { collection: Sahih Muslim, number: "2708", url: "https://shamela.ws/book/711/8237" }
+  - { collection: Sahih Muslim, number: "2709", url: "https://shamela.ws/book/711/8239", note: "saying it in the evening" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+tags: [protection]
+review: { status: source-checked }

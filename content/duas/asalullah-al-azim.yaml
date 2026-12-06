@@ -1,0 +1,20 @@
+id: asalullah-al-azim
+title: Asking Allah to cure a sick person
+arabic: أَسْأَلُ اللهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ
+transliteration: As'alullahal-'Azim, Rabbal-'arshil-'azim, an yashfiyak.
+translation: I ask Allah the Mighty, Lord of the Mighty Throne, to cure you.
+instructions: Said seven times when visiting someone who is ill, sitting by them.
+repeat: 7
+context: >-
+  Ibn 'Abbas reports that the Prophet ﷺ said: whoever visits a sick person whose appointed time
+  has not come and says this seven times at his side, Allah will cure him of that illness.
+sources:
+  - { collection: Sunan Abi Dawud, number: "3106", url: "https://shamela.ws/book/1726/4269" }
+  - { collection: "Jami' at-Tirmidhi", number: "2083", url: "https://shamela.ws/book/7895/3645", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "Sahih Sunan Abi Dawud (al-Albani)", number: "2719", url: "https://shamela.ws/book/25881/3468" }
+grading: { grade: sahih, by: "al-Albani (Sahih Abi Dawud 2719); at-Tirmidhi graded it hasan gharib" }
+notes: >-
+  Al-Albani notes one narrator is weak but corroborated. The popular wording "an yu'afiyaka
+  wa yashfiyak" is not found in any narration (al-Ghazzi).
+tags: [illness, others]
+review: { status: source-checked }

@@ -1,0 +1,22 @@
+id: adhhib-al-bas
+title: '"Remove the harm, Lord of mankind"'
+arabic: أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا
+transliteration: Adhhibil-ba's, Rabban-nas, ishfi wa antash-Shafi, la shifa'a illa shifa'uk, shifa'an la yughadiru saqama.
+translation: >-
+  Remove the harm, O Lord of mankind. Cure, for You are the Curer. There is no cure except
+  Your cure, a cure that leaves no illness behind.
+instructions: Say this over a sick person, or over yourself, wiping with your right hand.
+context: >-
+  'A'ishah reports that when the Prophet ﷺ visited a sick person, or one was brought to him,
+  he would say this. In one narration he wiped the person with his right hand.
+sources:
+  - { collection: Sahih al-Bukhari, number: "5675", url: "https://shamela.ws/book/1681/8491" }
+  - { collection: Sahih al-Bukhari, number: "5743", url: "https://shamela.ws/book/1681/8594", note: "wiping with the right hand" }
+  - { collection: Sahih Muslim, number: "2191", url: "https://shamela.ws/book/711/6808" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 5675 in the Sultaniyya print, which writes الْبَاسَ without
+  hamza. Bukhari 5743 begins اللَّهُمَّ رَبَّ النَّاسِ and has اشْفِهِ ("cure him"). Ibn Baz
+  advises saying it three times (Majmu' Fatawa 3/279); the hadith itself gives no number.
+tags: [illness]
+review: { status: source-checked }

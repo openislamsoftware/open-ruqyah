@@ -1,0 +1,19 @@
+id: bismillah-alladhi-la-yadurru
+title: '"In the name of Allah, with whose name nothing harms"'
+arabic: بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ
+transliteration: Bismillahil-ladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.
+translation: >-
+  In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He
+  is the All-Hearing, the All-Knowing.
+instructions: Three times in the morning and three times in the evening.
+repeat: 3
+context: >-
+  'Uthman ibn 'Affan reports that the Prophet ﷺ said whoever says this three times in the
+  morning and in the evening will not be harmed by anything.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3388", url: "https://shamela.ws/book/7895/5741", note: "at-Tirmidhi: hasan sahih gharib" }
+  - { collection: Sunan Abi Dawud, number: "5088", url: "https://shamela.ws/book/1726/6948" }
+grading: { grade: sahih, by: "al-Albani (Sahih al-Jami' 5745); at-Tirmidhi: hasan sahih gharib" }
+notes: The Arabic follows at-Tirmidhi 3388.
+tags: [protection]
+review: { status: source-checked }

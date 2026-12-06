@@ -1,0 +1,15 @@
+id: jibril-ruqyah-2
+title: Jibril's ruqyah (second wording)
+arabic: بِاسْمِ اللهِ يُبْرِيكَ، وَمِنْ كُلِّ دَاءٍ يَشْفِيكَ، وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ وَشَرِّ كُلِّ ذِي عَيْنٍ
+transliteration: Bismillahi yubrik, wa min kulli da'in yashfik, wa min sharri hasidin idha hasad, wa sharri kulli dhi 'ayn.
+translation: >-
+  In the name of Allah: may He heal you and cure you of every illness, and [protect you] from
+  the evil of an envier when he envies, and the evil of everyone with an [evil] eye.
+context: >-
+  'A'ishah reports that when the Messenger of Allah ﷺ fell ill, Jibril would recite this ruqyah
+  over him.
+sources:
+  - { collection: Sahih Muslim, number: "2185", url: "https://shamela.ws/book/711/6797" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+tags: [illness, evil-eye]
+review: { status: source-checked }

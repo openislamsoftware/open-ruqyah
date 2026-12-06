@@ -1,0 +1,27 @@
+# Collections shown on the Ruqyah tab. Items are ids from quran/passages.yaml or
+# duas/*.yaml, in display order. Items still marked `draft` are skipped.
+
+- id: core
+  title: Core ruqyah
+  description: The surahs and verses the Sunnah names for ruqyah and protection.
+  items: [al-fatihah, ayat-al-kursi, baqarah-end, al-ikhlas, al-falaq, an-nas]
+
+- id: illness
+  title: Illness and pain
+  description: Supplications the Prophet ﷺ and Jibril used for the sick.
+  items: [hand-on-pain, adhhib-al-bas, anas-ruqyah, jibril-ruqyah, jibril-ruqyah-2, asalullah-al-azim]
+
+- id: evil-eye
+  title: Evil eye and envy
+  description: Recitations that seek refuge from the eye and the envier.
+  items: [jibril-ruqyah, jibril-ruqyah-2, al-falaq, an-nas, uidhukuma]
+
+- id: sihr
+  title: Verses recited for sihr
+  description: The passages Shaykh Ibn Baz advised reciting to treat sihr.
+  items: [araf-117-119, yunus-79-82, taha-65-69, al-kafirun, ayat-al-kursi, al-ikhlas, al-falaq, an-nas]
+
+- id: protection
+  title: Daily protection
+  description: Morning, evening and bedtime words of protection, including for children.
+  items: [bismillah-alladhi-la-yadurru, audhu-bi-kalimatillah, ayat-al-kursi, baqarah-end, al-ikhlas, al-falaq, an-nas, uidhukuma]

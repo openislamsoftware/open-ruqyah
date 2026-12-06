@@ -1,0 +1,9 @@
+# People qualified to sign off religious content. An item can only be marked
+# `scholar-reviewed` by ids listed here. Add yourself through a pull request
+# that the project's content owner approves (see REVIEW_PROCESS.md).
+#
+# - id: example-id
+#   name: Shaykh Example
+#   credentials: Ijazah in hadith from ..., graduate of ...
+#   link: https://...
+[]

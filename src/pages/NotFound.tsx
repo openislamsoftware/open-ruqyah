@@ -1,0 +1,10 @@
+export function NotFound() {
+  return (
+    <div class="page">
+      <h1>Page not found</h1>
+      <p>
+        <a href="#/">Go to the home page</a>
+      </p>
+    </div>
+  )
+}

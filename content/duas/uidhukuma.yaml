@@ -1,0 +1,23 @@
+id: uidhukuma
+title: Seeking protection for children
+arabic: أُعِيذُكُمَا بِكَلِمَاتِ اللهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ
+transliteration: U'idhukuma bi kalimatillahit-tammah, min kulli shaytanin wa hammah, wa min kulli 'aynin lammah.
+translation: >-
+  I seek protection for you both in the perfect words of Allah from every devil and every
+  poisonous creature, and from every harmful eye.
+instructions: >-
+  The Prophet ﷺ said this over his two grandsons. For one child people adapt the pronoun
+  (u'idhuka for a boy, u'idhuki for a girl); that adaptation is not itself in the narrations.
+context: >-
+  Ibn 'Abbas reports that the Prophet ﷺ used to seek protection for al-Hasan and al-Husayn with
+  these words, and said that Ibrahim used to seek protection with them for Isma'il and Ishaq.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "2060", url: "https://shamela.ws/book/7895/3604" }
+  - { collection: Sunan Abi Dawud, number: "4737", url: "https://shamela.ws/book/654/6416" }
+  - { collection: Sahih al-Bukhari, number: "3371", url: "https://shamela.ws/book/1681/5233", note: "with the first-person wording أَعُوذُ" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi; the hadith is also in Sahih al-Bukhari" }
+notes: >-
+  The Arabic follows at-Tirmidhi 2060 and Abu Dawud 4737. The Sultaniyya print of Bukhari 3371
+  reads أَعُوذُ ("I seek refuge") in place of أُعِيذُكُمَا.
+tags: [protection, children, evil-eye]
+review: { status: source-checked }

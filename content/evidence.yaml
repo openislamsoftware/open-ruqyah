@@ -1,0 +1,227 @@
+# Evidence: the hadith and scholarly statements that justify why a passage is
+# recited, or that support a claim in the guide or library.
+#
+# kind: hadith  -> needs `grading` (sahih / hasan / hasan-sahih only)
+# kind: scholar -> a ruling or explanation from a named scholar; `sources` gives
+#                  the work as `collection` and the volume/page as `number`.
+#
+# Arabic is copied from the printed edition linked in `url` (al-Maktabah
+# al-Shamilah page images/text). Do not type hadith Arabic from memory.
+# English renderings are the project's own (CC BY-SA 4.0).
+
+- id: hadith-fatihah-ruqyah
+  kind: hadith
+  title: Abu Sa'id's ruqyah with al-Fatihah
+  arabic: >-
+    فَانْطَلَقَ يَتْفِلُ عَلَيْهِ وَيَقْرَأُ: ﴿الْحَمْدُ لِلهِ رَبِّ الْعَالَمِينَ﴾ فَكَأَنَّمَا نُشِطَ مِنْ عِقَالٍ ...
+    فَقَالَ: وَمَا يُدْرِيكَ أَنَّهَا رُقْيَةٌ. ثُمَّ قَالَ: قَدْ أَصَبْتُمُ
+  summary: >-
+    A group of Companions on a journey were refused hospitality by a tribe whose chief was
+    then stung. One of them went and began blowing lightly over him, reciting "All praise is
+    for Allah, Lord of the worlds", and it was as if he had been released from a hobble. The
+    Prophet ﷺ asked, "How did you know it is a ruqyah?" and said, "You did right."
+  sources:
+    - { collection: Sahih al-Bukhari, number: "2276", url: "https://shamela.ws/book/1681/3614" }
+    - { collection: Sahih al-Bukhari, number: "5749", url: "https://shamela.ws/book/1681/8601" }
+    - { collection: Sahih Muslim, number: "2201", url: "https://shamela.ws/book/711/6837" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: hadith-ayat-al-kursi
+  kind: hadith
+  title: Ayat al-Kursi at bedtime
+  arabic: >-
+    إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ ... فَإِنَّكَ لَنْ يَزَالَ عَلَيْكَ مِنَ اللهِ حَافِظٌ
+    وَلَا يَقْرَبَنَّكَ شَيْطَانٌ حَتَّى تُصْبِحَ ... فَقَالَ النَّبِيُّ ﷺ: أَمَا إِنَّهُ قَدْ صَدَقَكَ وَهُوَ كَذُوبٌ
+  summary: >-
+    Abu Hurayrah, guarding the zakat of Ramadan, was taught by an intruder: "When you go to
+    bed, recite Ayat al-Kursi, and a guardian from Allah will stay with you and no devil will
+    come near you until morning." The Prophet ﷺ said, "He told you the truth, though he is a
+    liar."
+  sources:
+    - { collection: Sahih al-Bukhari, number: "2311", url: "https://shamela.ws/book/1681/3669", note: "mu'allaq: al-Bukhari quotes it without a connected chain" }
+    - { collection: Sahih al-Bukhari, number: "5010", url: "https://shamela.ws/book/1681/7463" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "3/278", url: "https://shamela.ws/book/21537/1241", note: "Ibn Baz: «وقد صح عن رسول الله ﷺ»" }
+  grading: { grade: sahih, by: "al-Bukhari (as a mu'allaq report); stated authentic by Ibn Baz, Majmu' Fatawa 3/278" }
+
+- id: hadith-baqarah-end
+  kind: hadith
+  title: The last two verses of al-Baqarah at night
+  arabic: مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ
+  summary: >-
+    "Whoever recites the two verses at the end of Surat al-Baqarah at night, they will
+    suffice him." Ibn Baz explains: "they will suffice him against every evil" (Majmu'
+    Fatawa 3/278).
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5009", url: "https://shamela.ws/book/1681/7462" }
+    - { collection: Sahih Muslim, number: "808", url: "https://shamela.ws/book/711/2204" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: hadith-muawwidhat
+  kind: hadith
+  title: Reciting al-Ikhlas, al-Falaq and an-Nas and blowing
+  arabic: >-
+    كَانَ إِذَا اشْتَكَى يَقْرَأُ عَلَى نَفْسِهِ بِالْمُعَوِّذَاتِ وَيَنْفُثُ، فَلَمَّا اشْتَدَّ وَجَعُهُ كُنْتُ أَقْرَأُ
+    عَلَيْهِ، وَأَمْسَحُ بِيَدِهِ رَجَاءَ بَرَكَتِهَا
+  summary: >-
+    'A'ishah reports that when the Prophet ﷺ was ill he would recite the Mu'awwidhat over
+    himself and blow lightly, and when his pain grew severe she recited over him. At bedtime
+    every night he would join his palms, blow into them, recite al-Ikhlas, al-Falaq and
+    an-Nas, then wipe as much of his body as he could, starting with his head and face. He
+    did this three times (Bukhari 5017).
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5016", url: "https://shamela.ws/book/1681/7473" }
+    - { collection: Sahih al-Bukhari, number: "5017", url: "https://shamela.ws/book/1681/7474", note: "bedtime, three times" }
+    - { collection: Sahih al-Bukhari, number: "5735", url: "https://shamela.ws/book/1681/8580" }
+    - { collection: Sahih al-Bukhari, number: "5748", url: "https://shamela.ws/book/1681/8600" }
+    - { collection: Sahih Muslim, number: "2192", url: "https://shamela.ws/book/711/6816" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: ibn-baz-sihr-treatment
+  kind: scholar
+  title: "Ibn Baz on treating sihr with the Qur'an"
+  arabic: >-
+    ويقرأ فيها آية الكرسي و(قل يا أيها الكافرون) و(قل هو الله أحد) و(قل أعوذ برب الفلق) و(قل أعوذ
+    برب الناس) وآيات السحر التي في سورة الأعراف ... والآيات التي في سورة يونس ... والآيات التي في سورة طه
+  summary: >-
+    In his treatise on the ruling of sihr and fortune-telling, Shaykh Ibn Baz lists, for
+    treating sihr after it has happened, Ayat al-Kursi, al-Kafirun, al-Ikhlas, al-Falaq,
+    an-Nas, and the verses about the magicians in al-A'raf (7:117-119), Yunus (10:79-82) and
+    Ta-Ha (20:65-69). He describes reciting them into water with seven crushed green lote
+    (sidr) leaves, drinking from it three times and bathing with the rest. He forbids
+    treating sihr by going to magicians, fortune-tellers or by approaching the jinn.
+  sources:
+    - { collection: "Majmu' Fatawa wa Maqalat Ibn Baz", number: "3/279-280", url: "https://shamela.ws/book/21537/1242" }
+
+- id: muslim-no-harm-without-shirk
+  kind: hadith
+  title: "\"No harm in ruqyah as long as it has no shirk\""
+  arabic: اعْرِضُوا عَلَيَّ رُقَاكُمْ، لَا بَأْسَ بِالرُّقَى مَا لَمْ يَكُنْ فِيهِ شِرْكٌ
+  summary: >-
+    'Awf ibn Malik said they used to perform ruqyah before Islam and asked the Prophet ﷺ about
+    it. He said: "Show me your ruqyahs. There is no harm in ruqyah as long as it contains no
+    shirk."
+  sources:
+    - { collection: Sahih Muslim, number: "2200", url: "https://shamela.ws/book/711/6835" }
+  grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+
+- id: ibn-hajar-three-conditions
+  kind: scholar
+  title: Ibn Hajar on the three conditions of ruqyah
+  arabic: >-
+    وَقَدْ أَجْمَعَ الْعُلَمَاءُ عَلَى جَوَازِ الرُّقَى عِنْدَ اجْتِمَاعِ ثَلَاثَةِ شُرُوطٍ: أَنْ يَكُونَ بِكَلَامِ اللَّهِ
+    - تَعَالَى - أَوْ بِأَسْمَائِهِ وَصِفَاتِهِ، وَبِاللِّسَانِ الْعَرَبِيِّ أَوْ بِمَا يُعْرَفُ مَعْنَاهُ مِنْ غَيْرِهِ،
+    وَأَنْ يُعْتَقَدَ أَنَّ الرُّقْيَةَ لَا تُؤَثِّرُ بِذَاتِهَا بَلْ بِذَاتِ اللَّهِ - تَعَالَى -
+  summary: >-
+    "The scholars agree that ruqyah is permissible when three conditions come together: that
+    it is with the speech of Allah or His names and attributes; that it is in Arabic or in
+    another language whose meaning is known; and that one believes the ruqyah has no effect
+    by itself, but only through Allah." He adds that they differed over whether these are
+    strict conditions, and that the stronger view is that they must be observed.
+  sources:
+    - { collection: "Fath al-Bari (Ibn Hajar)", number: "10/195", url: "https://shamela.ws/book/1673/5956" }
+
+- id: abudawud-ruqa-tamaim-shirk
+  kind: hadith
+  title: "\"Ruqa, amulets and tiwalah are shirk\""
+  arabic: إِنَّ الرُّقَى، وَالتَّمَائِمَ، وَالتِّوَلَةَ شِرْكٌ
+  summary: >-
+    Ibn Mas'ud reports: "Indeed ruqa, amulets and tiwalah (love charms) are shirk." In the
+    full narration his wife said a Jewish man used to recite over her eye; he called it the
+    work of Shaytan and told her it was enough to say what the Prophet ﷺ said: "Adhhib
+    al-ba's, Rabb an-nas...". Scholars explain that the forbidden ruqa are those containing
+    shirk, appeals to other than Allah, or words whose meaning is unknown.
+  sources:
+    - { collection: Sunan Abi Dawud, number: "3883", url: "https://shamela.ws/book/117359/3272" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "25/96", url: "https://shamela.ws/book/21537/13282", note: "explanation of which ruqa are meant" }
+  grading: { grade: sahih, by: "al-Albani (Sahih al-Jami' 1632); al-Hakim graded it sahih" }
+
+- id: ibn-taymiyyah-la-yastarqun
+  kind: scholar
+  title: Ibn Taymiyyah on "those who do not ask for ruqyah"
+  arabic: >-
+    فمدح هؤلاء بأنهم لا يسترقون، أي لا يطلبون من أحد أن يرقيهم ... فإن رقيتهم لغيرهم ولأنفسهم حسنة.
+    وكان النبي صلى الله عليه وسلم يرقي نفسه وغيره ولم يكن يسترقي
+  summary: >-
+    On the 70,000 who enter Paradise without reckoning, described as those who "do not ask
+    for ruqyah" (Bukhari 5705, Muslim 218): Ibn Taymiyyah explains that they do not ask
+    others to recite over them. Performing ruqyah on oneself or others is good; the Prophet ﷺ
+    performed ruqyah on himself and on others, and did not ask for it.
+  sources:
+    - { collection: "Qa'idah Jalilah fi at-Tawassul wa al-Wasilah", number: "pp. 57-58", url: "https://shamela.ws/book/22649/94" }
+    - { collection: Sahih al-Bukhari, number: "5705", url: "https://shamela.ws/book/1681/8539", note: "the hadith of the 70,000" }
+
+- id: ibn-uthaymin-self-ruqyah
+  kind: scholar
+  title: Ibn 'Uthaymin on performing ruqyah on oneself
+  arabic: >-
+    ولا حرج أن يرقي الإنسان نفسه، فإن الرسول عليه الصلاة والسلام كان يرقي نفسه بالمعوذات عند منامه ينفث
+    بيديه، فيمسح بهما وجهه وما استطاع من جسده
+  summary: >-
+    "There is no harm in a person performing ruqyah on himself, for the Messenger ﷺ used to
+    perform ruqyah on himself with the Mu'awwidhat when going to sleep: he would blow into
+    his hands and wipe his face and as much of his body as he could." (The same answer also
+    appears attributed to Ibn Jibrin in Fatawa Islamiyyah 4/467.)
+  sources:
+    - { collection: "Majmu' Fatawa wa Rasa'il Ibn 'Uthaymin", number: "17/466", url: "https://shamela.ws/book/12293/6732" }
+
+- id: lajnah-no-help-from-jinn
+  kind: scholar
+  title: The Permanent Committee on seeking help from jinn
+  arabic: >-
+    لا يجوز الاستعانة بالجن والغائبين؛ لأن هذا من الشرك بالله عز وجل؛ لأن الاستعانة عبادة لا يجوز صرفها
+    لغير الله
+  summary: >-
+    Asked by a raqi whether he may use a jinn to remove sihr or find hidden amulets, the
+    Permanent Committee (Ibn Baz, 'Afifi, al-Ghudayyan, al-Fawzan, Al ash-Shaykh, Abu Zayd)
+    ruled: "It is not permissible to seek help from jinn or from those who are absent,
+    because this is shirk with Allah: seeking help is worship that may not be directed to
+    other than Allah."
+  sources:
+    - { collection: "Fatawa al-Lajnah ad-Da'imah (2nd collection), fatwa 16171", number: "1/198-199", url: "https://shamela.ws/book/21772/313" }
+
+- id: muslim-arraf
+  kind: hadith
+  title: Going to a fortune-teller
+  arabic: مَنْ أَتَى عَرَّافًا فَسَأَلَهُ عَنْ شَيْءٍ لَمْ تُقْبَلْ لَهُ صَلَاةٌ أَرْبَعِينَ لَيْلَةً
+  summary: >-
+    "Whoever goes to a fortune-teller and asks him about anything, no prayer of his is
+    accepted for forty nights."
+  sources:
+    - { collection: Sahih Muslim, number: "2230", url: "https://shamela.ws/book/711/6943" }
+  grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+
+- id: bukhari-every-disease-cure
+  kind: hadith
+  title: Every disease has a cure
+  arabic: مَا أَنْزَلَ اللهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً
+  summary: '"Allah has not sent down any disease except that He has also sent down a cure for it."'
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5678", url: "https://shamela.ws/book/1681/8497" }
+  grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+
+- id: hadith-seek-treatment
+  kind: hadith
+  title: '"Seek treatment"'
+  arabic: تَدَاوَوْا، فَإِنَّ اللهَ عَزَّ وَجَلَّ لَمْ يَضَعْ دَاءً إِلَّا وَضَعَ لَهُ دَوَاءً غَيْرَ دَاءٍ وَاحِدٍ الْهَرَمُ
+  summary: >-
+    "Seek treatment, for Allah has not placed a disease without placing a remedy for it,
+    except one disease: old age."
+  sources:
+    - { collection: Sunan Abi Dawud, number: "3855", url: "https://shamela.ws/book/117359/3246" }
+    - { collection: "Jami' at-Tirmidhi", number: "2038", note: "Bashshar Awwad numbering" }
+  grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih); al-Albani (Sahih al-Jami' 7934)" }
+
+- id: bukhari-wage-for-ruqyah
+  kind: hadith
+  title: Payment for ruqyah
+  arabic: إِنَّ أَحَقَّ مَا أَخَذْتُمْ عَلَيْهِ أَجْرًا كِتَابُ اللهِ
+  summary: >-
+    When Companions objected to one of them accepting sheep for reciting al-Fatihah over a
+    stung man, the Prophet ﷺ said: "The most deserving thing for which you take a wage is the
+    Book of Allah." Ibn Baz (Majmu' Fatawa 9/408) permits a fee for ruqyah on this basis;
+    other scholars permit it while warning against exploiting people or turning ruqyah into a
+    trade.
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5737", url: "https://shamela.ws/book/1681/8584" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "9/408-409", url: "https://shamela.ws/book/21537/4621" }
+  grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }

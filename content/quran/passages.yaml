@@ -1,0 +1,129 @@
+# Qur'an passages used in Ruqyah.
+#
+# NEVER type Qur'an text here. Each passage is a reference (surah + ayah range).
+# The build resolves the Arabic from the vendored Tanzil file and the English
+# meaning from the vendored QuranEnc translation.
+#
+# basis:
+#   textual  - an authentic hadith names this passage for ruqyah or protection
+#   general  - recited under the general ruling that the Qur'an is a cure
+#              (al-Isra 17:82, Yunus 10:57); needs a scholar citation in `evidence`
+#
+# review.status: draft | source-checked | scholar-reviewed
+#   draft items are left out of the app build.
+
+- id: al-fatihah
+  title: Al-Fatihah (The Opening)
+  surah: 1
+  from: 1
+  to: 7
+  basis: textual
+  summary: >-
+    A Companion recited al-Fatihah as ruqyah over a man who had been stung, and he
+    recovered. The Prophet ﷺ approved it and asked, "How did you know it is a ruqyah?"
+  evidence:
+    - ref: hadith-fatihah-ruqyah
+  review: { status: source-checked }
+
+- id: ayat-al-kursi
+  title: Ayat al-Kursi (The Verse of the Throne)
+  surah: 2
+  from: 255
+  to: 255
+  basis: textual
+  summary: >-
+    Whoever recites it when going to bed has a guardian from Allah, and no devil
+    comes near them until morning.
+  evidence:
+    - ref: hadith-ayat-al-kursi
+  review: { status: source-checked }
+
+- id: baqarah-end
+  title: The last two verses of al-Baqarah
+  surah: 2
+  from: 285
+  to: 286
+  basis: textual
+  summary: Whoever recites them at night, they will suffice him.
+  evidence:
+    - ref: hadith-baqarah-end
+  review: { status: source-checked }
+
+- id: al-ikhlas
+  title: Al-Ikhlas (Sincerity)
+  surah: 112
+  from: 1
+  to: 4
+  basis: textual
+  summary: >-
+    Recited with al-Falaq and an-Nas; the Prophet ﷺ would blow into his palms after
+    reciting them and wipe over his body.
+  evidence:
+    - ref: hadith-muawwidhat
+  review: { status: source-checked }
+
+- id: al-falaq
+  title: Al-Falaq (The Daybreak)
+  surah: 113
+  from: 1
+  to: 5
+  basis: textual
+  summary: The Prophet ﷺ recited the Mu'awwidhat over himself and blew when he was ill.
+  evidence:
+    - ref: hadith-muawwidhat
+  review: { status: source-checked }
+
+- id: an-nas
+  title: An-Nas (Mankind)
+  surah: 114
+  from: 1
+  to: 6
+  basis: textual
+  summary: The Prophet ﷺ recited the Mu'awwidhat over himself and blew when he was ill.
+  evidence:
+    - ref: hadith-muawwidhat
+  review: { status: source-checked }
+
+- id: al-kafirun
+  title: Al-Kafirun (The Disbelievers)
+  surah: 109
+  from: 1
+  to: 6
+  basis: general
+  summary: Listed by Shaykh Ibn Baz among the surahs to recite when treating sihr.
+  evidence:
+    - ref: ibn-baz-sihr-treatment
+  review: { status: source-checked }
+
+- id: araf-117-119
+  title: Al-A'raf 7:117-119 (Musa and the magicians)
+  surah: 7
+  from: 117
+  to: 119
+  basis: general
+  summary: One of the three passages about sihr that Shaykh Ibn Baz advised reciting.
+  evidence:
+    - ref: ibn-baz-sihr-treatment
+  review: { status: source-checked }
+
+- id: yunus-79-82
+  title: Yunus 10:79-82 ("Allah will nullify it")
+  surah: 10
+  from: 79
+  to: 82
+  basis: general
+  summary: One of the three passages about sihr that Shaykh Ibn Baz advised reciting.
+  evidence:
+    - ref: ibn-baz-sihr-treatment
+  review: { status: source-checked }
+
+- id: taha-65-69
+  title: Ta-Ha 20:65-69 ("The magician will not succeed")
+  surah: 20
+  from: 65
+  to: 69
+  basis: general
+  summary: One of the three passages about sihr that Shaykh Ibn Baz advised reciting.
+  evidence:
+    - ref: ibn-baz-sihr-treatment
+  review: { status: source-checked }

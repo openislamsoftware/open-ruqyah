@@ -1,0 +1,59 @@
+# Content guidelines
+
+The app's value depends on its content being authentic and accurately referenced. These rules
+are enforced by review and, where possible, by `scripts/build-content.mjs` in CI.
+
+## Methodology
+
+Content follows the Qur'an and the authentic Sunnah as understood by reliable scholars. Where
+something is a scholar's recommendation, not a text, the app says so and names the scholar
+and the exact reference.
+
+## Qur'an
+
+- **Never type Qur'an text.** Passages are references (`surah`, `from`, `to`). Arabic comes
+  from the vendored Tanzil Uthmani text and the build checks its SHA-256.
+- English meanings come from the vendored QuranEnc translation, unchanged.
+- `basis: textual` means an authentic hadith names the passage for ruqyah or protection.
+- `basis: general` means it is recited under the general ruling that the Qur'an is a cure
+  (al-Isra 17:82). It must cite a named scholar with volume and page.
+
+## Hadith and supplications
+
+- **Only sahih or hasan narrations.** `grading.grade` must be `sahih`, `hasan` or
+  `hasan-sahih`. Weak (da'if) or fabricated narrations fail the build.
+- `grading.by` must name who graded it: the collection (al-Bukhari, Muslim) or a scholar with
+  the work and number (for example, al-Albani, Sahih al-Jami' 1303).
+- At least one source with collection and number. Prefer a link to the printed edition.
+- **Copy Arabic** from the cited edition and compare with a second source. Record notable
+  variant wordings in `notes`.
+- **Repetition counts** only where the narration itself specifies them. A scholar's advice to
+  repeat goes in `notes` with its reference.
+- English renderings are the project's own (CC BY-SA 4.0). Do not paste translations from
+  copyrighted books or websites.
+
+## Lessons
+
+- Every claim about a ruling cites the scholar, the work and the exact location.
+- When a point is the project's own practical guidance, say so.
+- Keep lessons short.
+
+## What the project does not accept
+
+- Symptom checklists, "signs you are affected", or anything that diagnoses possession, sihr or
+  the evil eye.
+- Advice to stop medical or psychological treatment, or promises of cure.
+- Methods involving communicating with, commanding or seeking help from jinn.
+- Amulets, written charms, unknown words, or practices without an authentic basis.
+- Raqi directories, adverts, or promotion of paid services.
+
+The build also fails on a short list of diagnostic phrases (`DIAGNOSTIC_PHRASES` in
+`scripts/build-content.mjs`). That list is a tripwire for reviewers, not a guarantee.
+
+## Worked example: a supplication held back
+
+"A'udhu bi kalimatillahit-tammati min ghadabihi wa 'iqabih..." (Abu Dawud 3893,
+at-Tirmidhi 3528) is popular for disturbing dreams. At-Tirmidhi graded it hasan and al-Hakim
+sahih, but other scholars have discussed a break in one chain. Until a qualified reviewer
+rules on it, it should stay out of the app or be added with `review: { status: draft }`.
+This is the review process doing its job.

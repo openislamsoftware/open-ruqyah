@@ -1,0 +1,19 @@
+id: jibril-ruqyah
+title: Jibril's ruqyah of the Prophet ﷺ
+arabic: بِاسْمِ اللهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ اللهُ يَشْفِيكَ، بِاسْمِ اللهِ أَرْقِيكَ
+transliteration: Bismillahi arqik, min kulli shay'in yu'dhik, min sharri kulli nafsin aw 'ayni hasidin, Allahu yashfik, bismillahi arqik.
+translation: >-
+  In the name of Allah I perform ruqyah for you, from everything that harms you, from the
+  evil of every soul or envious eye. May Allah cure you. In the name of Allah I perform
+  ruqyah for you.
+instructions: Said over another person. Addressed to a woman, the Arabic endings change (arqiki, yu'dhiki, yashfiki).
+context: >-
+  Abu Sa'id al-Khudri reports that Jibril came to the Prophet ﷺ and asked, "O Muhammad, are you
+  unwell?" He said yes, and Jibril recited this over him.
+sources:
+  - { collection: Sahih Muslim, number: "2186", url: "https://shamela.ws/book/711/6798" }
+  - { collection: "Jami' at-Tirmidhi", number: "972", url: "https://shamela.ws/book/7895/1669", note: "slightly different wording" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: Ibn Baz advises repeating it three times (Majmu' Fatawa 3/279); the hadith itself gives no number.
+tags: [illness, evil-eye]
+review: { status: source-checked }
