@@ -3,6 +3,8 @@
 A free, open-source app for learning and performing **ruqyah shar'iyyah** on yourself, using
 the Qur'an and the authentic Sunnah.
 
+**Use it:** https://openislamsoftware.github.io/open-ruqyah/ (on a phone, add it to your home screen to install it)
+
 - **Free forever.** No ads, subscriptions, premium features, accounts, tracking or analytics.
 - **Offline first.** After the first visit, everything works without internet. Recitation
   audio is optional and is downloaded only when you ask.

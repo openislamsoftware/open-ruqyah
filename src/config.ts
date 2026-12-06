@@ -1,7 +1,7 @@
 // Project-wide settings that forks may want to change.
 
 export const APP_NAME = 'Open Ruqyah'
-export const REPO_URL = 'https://github.com/qasimala/open-ruqyah'
+export const REPO_URL = 'https://github.com/openislamsoftware/open-ruqyah'
 export const APP_VERSION = __APP_VERSION__
 
 /**
