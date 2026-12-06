@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
 import { registerSW } from 'virtual:pwa-register'
+import { Check } from './Icons'
 
 // Tells the user when the app is ready to use offline, and when a new version is
 // ready. Updates wait for the user, so nothing changes in the middle of reading.
@@ -28,11 +29,11 @@ export function UpdateBanner() {
     return (
       <div class="toast" role="status">
         <span>A new version is ready.</span>
+        <button class="btn btn-quiet" onClick={() => setNeedRefresh(false)}>
+          Later
+        </button>
         <button class="btn btn-primary" onClick={() => updateSW?.(true)}>
           Update
-        </button>
-        <button class="btn btn-ghost" onClick={() => setNeedRefresh(false)}>
-          Later
         </button>
       </div>
     )
@@ -40,7 +41,10 @@ export function UpdateBanner() {
   if (offlineReady) {
     return (
       <div class="toast" role="status">
-        <span>✓ Available offline. The app now works without internet.</span>
+        <span class="toast-icon">
+          <Check size={14} />
+        </span>
+        <span>Available offline. The app now works without internet.</span>
       </div>
     )
   }

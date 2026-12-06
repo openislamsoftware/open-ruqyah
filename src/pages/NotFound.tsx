@@ -1,9 +1,14 @@
 export function NotFound() {
   return (
     <div class="page">
-      <h1>Page not found</h1>
+      <header class="page-head">
+        <h1>Page not found</h1>
+        <p class="lede">This page does not exist, or it has moved.</p>
+      </header>
       <p>
-        <a href="#/">Go to the home page</a>
+        <a class="btn btn-tint" href="#/">
+          Go to the home page
+        </a>
       </p>
     </div>
   )

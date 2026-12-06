@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks'
 import { allPages } from '../lib/content'
 import { load, save } from '../lib/storage'
 import { APP_VERSION, CONTACT_EMAIL, REPO_URL } from '../config'
+import { ChevronLeft, External } from '../components/Icons'
 
 // Content suggestions. Everything is written and saved on the device, so this
 // works offline. Sending is always the user's own action: a prefilled public
@@ -152,18 +153,22 @@ export function Contribute({ page }: { page?: string | null }) {
 
   return (
     <div class="page">
-      <a class="back" href="javascript:history.back()">← Back</a>
-      <h1>Suggest content</h1>
-      <p>
-        Suggest a correction, a new supplication, a better translation or lesson content for any page. Every suggestion
-        is checked against its source and reviewed before it goes into the app.
-      </p>
+      <a class="back" href="javascript:history.back()">
+        <ChevronLeft /> Back
+      </a>
+      <header class="page-head">
+        <h1>Suggest content</h1>
+        <p class="lede">
+          Suggest a correction, a new supplication, a better translation or lesson content for any page. Every
+          suggestion is checked against its source and reviewed before it goes into the app.
+        </p>
+      </header>
       <p class="notice small">
         Please do not include personal or medical details. GitHub issues are public. Your draft is saved only on this
         device until you send it.
       </p>
 
-      <form class="card form" onSubmit={(e) => e.preventDefault()}>
+      <form class="sheet-card form" onSubmit={(e) => e.preventDefault()}>
         <label class="field">
           <span>Which page is this for?</span>
           <select value={d.page} onChange={(e) => update({ page: (e.target as HTMLSelectElement).value })}>
@@ -217,34 +222,34 @@ export function Contribute({ page }: { page?: string | null }) {
           Any translation is my own or openly licensed, not copied from a copyrighted book or site
         </label>
         {status ? (
-          <p class="small muted" role="status">
+          <p class="form-status" role="status">
             {status}
           </p>
         ) : null}
       </form>
 
       <h2 class="section-title">Send it</h2>
-      <div class="stack-sm">
-        <button class="btn btn-primary" disabled={!ready} onClick={openIssue}>
-          Open as a GitHub issue ↗
+      <div class="send-actions">
+        <button class="btn btn-primary btn-lg wide" disabled={!ready} onClick={openIssue}>
+          Open as a GitHub issue <External />
         </button>
         {CONTACT_EMAIL ? (
           <a
-            class={`btn btn-ghost${ready ? '' : ' disabled'}`}
+            class={`btn btn-tint${ready ? '' : ' disabled'}`}
             href={ready ? `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Ruqyah app suggestion: ${d.page}`)}&body=${encodeURIComponent(text)}` : undefined}
           >
             Email it
           </a>
         ) : null}
         {'share' in navigator ? (
-          <button class="btn btn-ghost" disabled={!ready} onClick={share}>
+          <button class="btn btn-tint" disabled={!ready} onClick={share}>
             Share…
           </button>
         ) : null}
-        <button class="btn btn-ghost" disabled={!ready} onClick={copy}>
+        <button class="btn btn-tint" disabled={!ready} onClick={copy}>
           Copy as text
         </button>
-        <button class="btn btn-ghost" onClick={clear}>
+        <button class="btn btn-quiet" onClick={clear}>
           Clear draft
         </button>
       </div>
@@ -253,7 +258,7 @@ export function Contribute({ page }: { page?: string | null }) {
         maintainer listed in the project README.
       </p>
 
-      <details class="card">
+      <details class="sheet-card disclosure">
         <summary>Preview</summary>
         <pre class="preview">{text}</pre>
       </details>

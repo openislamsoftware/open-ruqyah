@@ -3,6 +3,7 @@ import { arabicNumber, passageRef, type Passage } from '../lib/content'
 import { bytesFor, downloadFiles, formatBytes, passageFiles, useCachedFiles, usePassagePlayer } from '../lib/audio'
 import { useSettings } from '../lib/storage'
 import { EvidenceCard, EvidenceLine, ReviewBadge } from './Badges'
+import { Check, ChevronRight, Download, Play, Stop } from './Icons'
 
 type Player = ReturnType<typeof usePassagePlayer>
 
@@ -38,21 +39,28 @@ function AudioBar({ p, player }: { p: Passage; player: Player }) {
   return (
     <div class="audio-bar">
       {player.playing === null ? (
-        <button class="btn" onClick={() => player.start(0)}>
-          ▶ Play recitation
+        <button class="btn btn-tint" onClick={() => player.start(0)}>
+          <Play /> Play recitation
         </button>
       ) : (
-        <button class="btn" onClick={player.stop}>
-          ■ Stop
+        <button class="btn btn-tint is-playing" onClick={player.stop}>
+          <Stop /> Stop
         </button>
       )}
       {isCached ? (
-        <span class="muted small">✓ Saved for offline</span>
+        <span class="audio-status">
+          <Check size={14} /> Saved offline
+        </span>
       ) : progress ? (
-        <span class="muted small">Downloading {progress}…</span>
+        <span class="audio-status">Downloading {progress}…</span>
       ) : (
-        <button class="btn btn-ghost" onClick={download}>
-          ⤓ Save for offline · {formatBytes(bytesFor(settings.reciter, files))}
+        <button
+          class="btn btn-quiet btn-sm"
+          onClick={download}
+          aria-label={`Save for offline, ${formatBytes(bytesFor(settings.reciter, files))}`}
+          title="Save for offline"
+        >
+          <Download /> Save · {formatBytes(bytesFor(settings.reciter, files))}
         </button>
       )}
       {player.error || dlError ? <p class="error small">{player.error || dlError}</p> : null}
@@ -64,9 +72,9 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
   const settings = useSettings()
   const player = usePassagePlayer(p, settings.reciter)
   return (
-    <article class="card passage">
+    <article class="sheet-card passage">
       <header class="item-head">
-        <p class="eyebrow">Qur'an · {passageRef(p)}</p>
+        <p class="item-ref">Qur'an · {passageRef(p)}</p>
         <h2>{compact ? <a href={`#/quran/${p.id}`}>{p.title}</a> : p.title}</h2>
       </header>
       <AudioBar p={p} player={player} />
@@ -84,7 +92,7 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
             {settings.showTranslation ? (
               <>
                 <p class="translation">
-                  <span class="muted">{a.n}.</span> <Footnoted text={a.en} />
+                  <span class="verse-no">{a.n}.</span> <Footnoted text={a.en} />
                 </p>
                 {!compact && a.notes ? (
                   <details class="footnotes small">
@@ -99,17 +107,17 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
       </div>
       {compact ? (
         <section class="item-meta">
-          <p class="small">
+          <p>
             <span class={`badge ${p.basis === 'textual' ? 'badge-blue' : 'badge-grey'}`}>
               {p.basis === 'textual' ? 'Named in authentic hadith' : 'Recommended by scholars'}
-            </span>{' '}
-            {p.summary}
+            </span>
           </p>
+          <p class="small">{p.summary}</p>
           {p.evidence.map((e) => (
             <EvidenceLine id={e} key={e} />
           ))}
-          <a class="more-link small" href={`#/quran/${p.id}`}>
-            Full hadith and sources →
+          <a class="more-link" href={`#/quran/${p.id}`}>
+            Full hadith and sources <ChevronRight size={14} />
           </a>
         </section>
       ) : (

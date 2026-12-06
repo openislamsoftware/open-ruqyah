@@ -2,17 +2,23 @@ import { content } from '../lib/content'
 import { EvidenceCard, ReviewBadge } from '../components/Badges'
 import { SuggestLink } from '../components/Suggest'
 import { NotFound } from './NotFound'
+import { ChevronLeft, ChevronRight } from '../components/Icons'
 
 export function Library() {
   return (
     <div class="page">
-      <h1>Learn</h1>
-      <p class="muted">Short lessons on ruqyah from the Qur'an, the Sunnah and the scholars.</p>
-      <div class="list">
+      <header class="page-head">
+        <h1>Learn</h1>
+        <p class="lede">Short lessons on ruqyah from the Qur'an, the Sunnah and the scholars.</p>
+      </header>
+      <div class="group">
         {content.articles.map((a) => (
-          <a class="card list-item" href={`#/learn/${a.slug}`} key={a.slug}>
-            <h3>{a.title}</h3>
-            <p class="muted">{a.summary}</p>
+          <a class="group-row" href={`#/learn/${a.slug}`} key={a.slug}>
+            <span class="row-text">
+              <h3>{a.title}</h3>
+              <p class="muted">{a.summary}</p>
+            </span>
+            <ChevronRight />
           </a>
         ))}
       </div>
@@ -26,11 +32,15 @@ export function ArticlePage({ slug }: { slug: string }) {
   if (!a) return <NotFound />
   return (
     <div class="page">
-      <a class="back" href="#/learn">← Learn</a>
-      <h1>{a.title}</h1>
-      <p>
-        <ReviewBadge review={a.review} />
-      </p>
+      <a class="back" href="#/learn">
+        <ChevronLeft /> Learn
+      </a>
+      <header class="page-head">
+        <h1>{a.title}</h1>
+        <p>
+          <ReviewBadge review={a.review} />
+        </p>
+      </header>
       <div class="prose" dangerouslySetInnerHTML={{ __html: a.html }} />
       {a.evidence.length ? (
         <section class="item-meta">

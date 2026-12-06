@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'preact/hooks'
-import { useRoute } from './lib/router'
+import { useEffect, useRef, useState } from 'preact/hooks'
+import { setRouteOrder, useRoute } from './lib/router'
+import { content } from './lib/content'
 import { load, save, useSettings } from './lib/storage'
 import { Home } from './pages/Home'
 import { CollectionPage, DuaPage, PassagePage } from './pages/Items'
@@ -10,28 +11,52 @@ import { Contribute } from './pages/Contribute'
 import { About, DISCLAIMER } from './pages/About'
 import { NotFound } from './pages/NotFound'
 import { UpdateBanner } from './components/UpdateBanner'
+import { BookIcon, MoreIcon, StarMark, StepsIcon } from './components/Icons'
 
 const TABS = [
-  { href: '#/', label: 'Ruqyah', match: ['', 'c', 'quran', 'dua'], icon: '۞' },
-  { href: '#/guide', label: 'Guide', match: ['guide'], icon: '➊' },
-  { href: '#/learn', label: 'Learn', match: ['learn'], icon: '❖' },
-  { href: '#/more', label: 'More', match: ['more', 'contribute', 'about'], icon: '☰' },
+  { href: '#/', label: 'Ruqyah', match: ['', 'c', 'quran', 'dua'], Icon: StarMark },
+  { href: '#/guide', label: 'Guide', match: ['guide'], Icon: StepsIcon },
+  { href: '#/learn', label: 'Learn', match: ['learn'], Icon: BookIcon },
+  { href: '#/more', label: 'More', match: ['more', 'contribute', 'about'], Icon: MoreIcon },
 ]
 
+const tabOf = (section = '') => TABS.findIndex((t) => t.match.includes(section))
+
+// Page transitions: switching tabs cross-fades, guide steps slide in reading
+// order, and everything else pushes or pops by depth (the router's default).
+setRouteOrder((from, to) => {
+  if (tabOf(from.path[0]) !== tabOf(to.path[0])) return 'fade'
+  if (from.path[0] === 'guide' && to.path[0] === 'guide' && from.path[1] && to.path[1]) {
+    const i = (id: string) => content.guide.steps.findIndex((s) => s.id === id)
+    return i(to.path[1]) >= i(from.path[1]) ? 'forward' : 'back'
+  }
+  return null
+})
+
 function FirstRun({ onAccept }: { onAccept: () => void }) {
+  const sheet = useRef<HTMLDivElement>(null)
+  const [closing, setClosing] = useState(false)
+  useEffect(() => sheet.current?.focus({ preventScroll: true }), [])
+  // Let the sheet slide away before it is removed (skipped with reduced motion).
+  const accept = () => {
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return onAccept()
+    setClosing(true)
+    setTimeout(onAccept, 260)
+  }
   return (
-    <div class="overlay" role="dialog" aria-modal="true" aria-labelledby="first-run-title">
-      <div class="card dialog">
-        <p class="arabic center" lang="ar" dir="rtl">
+    <div class={`overlay${closing ? ' is-closing' : ''}`} role="dialog" aria-modal="true" aria-labelledby="first-run-title">
+      <div class="sheet" ref={sheet} tabIndex={-1}>
+        <span class="sheet-grabber" aria-hidden="true" />
+        <p class="arabic sheet-arabic" lang="ar" dir="rtl">
           بِسْمِ ٱللَّهِ
         </p>
         <h2 id="first-run-title">Before you start</h2>
-        <ul>
+        <ul class="sheet-points">
           {DISCLAIMER.map((d) => (
             <li key={d}>{d}</li>
           ))}
         </ul>
-        <button class="btn btn-primary wide" onClick={onAccept}>
+        <button class="btn btn-primary btn-lg wide" onClick={accept}>
           I understand
         </button>
       </div>
@@ -87,17 +112,20 @@ export function App() {
         <Page />
       </main>
       <nav class="tabbar" aria-label="Main">
-        {TABS.map((t) => {
-          const active = t.match.includes(section)
-          return (
-            <a href={t.href} class={`tab${active ? ' active' : ''}`} aria-current={active ? 'page' : undefined} key={t.href}>
-              <span class="tab-icon" aria-hidden="true">
-                {t.icon}
-              </span>
-              <span>{t.label}</span>
-            </a>
-          )
-        })}
+        <div class="tabbar-inner" style={{ '--tab-i': Math.max(0, tabOf(section)) }}>
+          <span class="tab-pill" aria-hidden="true" />
+          {TABS.map((t) => {
+            const active = t.match.includes(section)
+            return (
+              <a href={t.href} class={`tab${active ? ' active' : ''}`} aria-current={active ? 'page' : undefined} key={t.href}>
+                <span class="tab-icon">
+                  <t.Icon />
+                </span>
+                <span class="tab-label">{t.label}</span>
+              </a>
+            )
+          })}
+        </div>
       </nav>
       <UpdateBanner />
       {accepted ? null : (

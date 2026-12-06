@@ -1,4 +1,5 @@
 import { useState } from 'preact/hooks'
+import { External, Plus } from './Icons'
 import { content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Review, type Source } from '../lib/content'
 
 export function ReviewBadge({ review }: { review: Review }) {
@@ -36,7 +37,7 @@ export function SourceList({ sources, grading }: { sources: Source[]; grading?: 
           <li key={`${s.collection}-${s.number}`}>
             {s.url ? (
               <a href={s.url} target="_blank" rel="noopener noreferrer">
-                {sourceLabel(s)} ↗
+                {sourceLabel(s)} <External />
               </a>
             ) : (
               sourceLabel(s)
@@ -75,7 +76,7 @@ export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultO
   const [open, setOpen] = useState(defaultOpen)
   if (!e) return null
   return (
-    <div class="evidence">
+    <div class={`evidence${open ? ' is-open' : ''}`}>
       <button class="evidence-head" onClick={() => setOpen(!open)} aria-expanded={open}>
         <span>
           {e.title}
@@ -83,9 +84,11 @@ export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultO
             <SourceChip sources={e.sources} grading={e.grading} />
           </span>
         </span>
-        <span class="muted">{open ? '−' : '+'}</span>
+        <span class="evidence-toggle">
+          <Plus />
+        </span>
       </button>
-      {open ? (
+      <div class="evidence-reveal">
         <div class="evidence-body">
           {e.arabic ? (
             <p class="arabic arabic-small" lang="ar" dir="rtl">
@@ -95,7 +98,7 @@ export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultO
           <p>{e.summary}</p>
           <SourceList sources={e.sources} grading={e.grading} />
         </div>
-      ) : null}
+      </div>
     </div>
   )
 }

@@ -1,6 +1,7 @@
 import { content } from '../lib/content'
 import { APP_VERSION, REPO_URL } from '../config'
 import { SuggestLink } from '../components/Suggest'
+import { ChevronLeft, External } from '../components/Icons'
 
 export const DISCLAIMER = [
   'Ruqyah is recitation and supplication: asking Allah alone for cure and protection with His words and the words the Prophet ﷺ taught.',
@@ -13,14 +14,18 @@ export function About() {
   const { tanzil, translation } = content.meta
   return (
     <div class="page">
-      <a class="back" href="#/more">← More</a>
-      <h1>About</h1>
-      <p>
-        A free, open-source app for learning and performing ruqyah shar'iyyah on yourself, using the Qur'an and the
-        authentic Sunnah. No ads, no accounts, no tracking, no paid features, ever. Everything stays on your device.
-      </p>
+      <a class="back" href="#/more">
+        <ChevronLeft /> More
+      </a>
+      <header class="page-head">
+        <h1>About</h1>
+        <p class="lede">
+          A free, open-source app for learning and performing ruqyah shar'iyyah on yourself, using the Qur'an and the
+          authentic Sunnah. No ads, no accounts, no tracking, no paid features, ever. Everything stays on your device.
+        </p>
+      </header>
 
-      <section class="card">
+      <section class="sheet-card points">
         <h2>Please read</h2>
         <ul>
           {DISCLAIMER.map((d) => (
@@ -29,7 +34,7 @@ export function About() {
         </ul>
       </section>
 
-      <section class="card">
+      <section class="sheet-card points">
         <h2>How content is checked</h2>
         <ul>
           <li>
@@ -56,13 +61,13 @@ export function About() {
         </ul>
       </section>
 
-      <section class="card">
+      <section class="sheet-card points">
         <h2>Sources and licences</h2>
         <ul>
           <li>
             Qur'an text:{' '}
             <a href={tanzil.url} target="_blank" rel="noopener noreferrer">
-              {tanzil.name} ↗
+              {tanzil.name} <External />
             </a>
             . Copyright © Tanzil Project, {tanzil.license}. Used verbatim; changing it is not allowed. Check for updates
             at tanzil.net.
@@ -70,7 +75,7 @@ export function About() {
           <li>
             English meanings:{' '}
             <a href={translation.source} target="_blank" rel="noopener noreferrer">
-              {translation.title} ↗
+              {translation.title} <External />
             </a>
             , version {translation.version}, from QuranEnc.com, retrieved {translation.retrieved}.
           </li>
@@ -82,17 +87,18 @@ export function About() {
           <li>
             Recitations: downloaded on request from{' '}
             <a href="https://everyayah.com" target="_blank" rel="noopener noreferrer">
-              everyayah.com ↗
+              everyayah.com <External />
             </a>
             . Audio is not bundled or rehosted by this app.
           </li>
           <li>Arabic font: Amiri Quran by Khaled Hosny, SIL Open Font License 1.1.</li>
+          <li>Latin serif font: Newsreader by Production Type, SIL Open Font License 1.1.</li>
           <li>App code: MIT licence.</li>
         </ul>
       </section>
 
       {content.reviewers.length ? (
-        <section class="card">
+        <section class="sheet-card points">
           <h2>Reviewers</h2>
           <ul>
             {content.reviewers.map((r) => (
@@ -113,7 +119,7 @@ export function About() {
       <p class="small muted">
         Version {APP_VERSION} ·{' '}
         <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
-          Source code ↗
+          Source code <External />
         </a>
       </p>
       <SuggestLink page="about" />

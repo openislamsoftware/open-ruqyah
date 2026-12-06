@@ -3,6 +3,7 @@ import { content } from '../lib/content'
 import { allFiles, bytesFor, deleteReciterAudio, downloadFiles, formatBytes, useCachedFiles } from '../lib/audio'
 import { updateSettings, useSettings, type Settings } from '../lib/storage'
 import { REPO_URL } from '../config'
+import { ChevronRight, External } from '../components/Icons'
 
 function ReciterRow({ id, name }: { id: string; name: string }) {
   const files = allFiles()
@@ -22,10 +23,10 @@ function ReciterRow({ id, name }: { id: string; name: string }) {
   }
 
   return (
-    <li class="row-between">
-      <div>
+    <li class="setting reciter-row">
+      <div class="row-text">
         <strong>{name}</strong>
-        <div class="small muted">
+        <div class="row-meta">
           {have === files.length
             ? `All ${files.length} verses saved`
             : `${have} of ${files.length} verses saved · ${formatBytes(bytesFor(id, files))} in total`}
@@ -36,12 +37,12 @@ function ReciterRow({ id, name }: { id: string; name: string }) {
         {progress ? (
           <span class="small muted">Downloading {progress}…</span>
         ) : have < files.length ? (
-          <button class="btn btn-ghost" onClick={download}>
+          <button class="btn btn-tint btn-sm" onClick={download}>
             Download all
           </button>
         ) : null}
         {have > 0 && !progress ? (
-          <button class="btn btn-ghost" onClick={() => deleteReciterAudio(id)} aria-label={`Delete saved audio for ${name}`}>
+          <button class="btn btn-quiet btn-sm" onClick={() => deleteReciterAudio(id)} aria-label={`Delete saved audio for ${name}`}>
             Delete
           </button>
         ) : null}
@@ -59,7 +60,7 @@ function StorageUsage() {
   }, [])
   if (!usage) return null
   return (
-    <p class="small muted">
+    <p class="group-note">
       This app is using {usage} on your device.
       {persisted === false ? ' Your browser may clear it if space runs low; installing the app (Add to Home Screen) helps keep it.' : ''}
     </p>
@@ -71,84 +72,114 @@ export function More() {
   const set = (patch: Partial<Settings>) => updateSettings(patch)
   return (
     <div class="page">
-      <h1>More</h1>
+      <header class="page-head">
+        <h1>More</h1>
+      </header>
 
-      <section class="card">
-        <h2>Reading</h2>
-        <label class="field">
-          <span>
-            Arabic text size <span class="muted small">({Math.round((s.arabicSize / 1.9) * 100)}%)</span>
-          </span>
-          <input
-            type="range"
-            min="1.4"
-            max="3.2"
-            step="0.1"
-            value={s.arabicSize}
-            onInput={(e) => set({ arabicSize: Number((e.target as HTMLInputElement).value) })}
-          />
-        </label>
-        <p class="arabic" lang="ar" dir="rtl" style={{ fontSize: `${s.arabicSize}rem` }}>
-          بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
-        </p>
-        <label class="check">
-          <input type="checkbox" checked={s.showTranslation} onChange={() => set({ showTranslation: !s.showTranslation })} />
-          Show English meaning
-        </label>
-        <label class="check">
-          <input
-            type="checkbox"
-            checked={s.showTransliteration}
-            onChange={() => set({ showTransliteration: !s.showTransliteration })}
-          />
-          Show transliteration of supplications
-        </label>
-        <label class="field">
-          <span>Theme</span>
-          <select value={s.theme} onChange={(e) => set({ theme: (e.target as HTMLSelectElement).value as Settings['theme'] })}>
-            <option value="system">Match my device</option>
-            <option value="light">Light</option>
-            <option value="dark">Dark</option>
-          </select>
-        </label>
+      <section class="settings">
+        <h2 class="group-title">Reading</h2>
+        <div class="group">
+          <div class="setting setting-block">
+            <label class="field">
+              <span class="setting-label">
+                Arabic text size <span class="setting-value">{Math.round((s.arabicSize / 1.9) * 100)}%</span>
+              </span>
+              <input
+                type="range"
+                min="1.4"
+                max="3.2"
+                step="0.1"
+                value={s.arabicSize}
+                style={{ '--fill': `${((s.arabicSize - 1.4) / 1.8) * 100}%` }}
+                onInput={(e) => set({ arabicSize: Number((e.target as HTMLInputElement).value) })}
+              />
+            </label>
+            <p class="arabic size-preview" lang="ar" dir="rtl" style={{ fontSize: `${s.arabicSize}rem` }}>
+              بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+            </p>
+          </div>
+          <label class="setting">
+            <span class="setting-label">Show English meaning</span>
+            <input
+              class="switch"
+              type="checkbox"
+              role="switch"
+              checked={s.showTranslation}
+              onChange={() => set({ showTranslation: !s.showTranslation })}
+            />
+          </label>
+          <label class="setting">
+            <span class="setting-label">Show transliteration of supplications</span>
+            <input
+              class="switch"
+              type="checkbox"
+              role="switch"
+              checked={s.showTransliteration}
+              onChange={() => set({ showTransliteration: !s.showTransliteration })}
+            />
+          </label>
+          <label class="setting">
+            <span class="setting-label">Theme</span>
+            <select
+              class="select-inline"
+              value={s.theme}
+              onChange={(e) => set({ theme: (e.target as HTMLSelectElement).value as Settings['theme'] })}
+            >
+              <option value="system">Match my device</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
+        </div>
       </section>
 
-      <section class="card">
-        <h2>Recitation audio</h2>
-        <p class="small">
+      <section class="settings">
+        <h2 class="group-title">Recitation audio</h2>
+        <div class="group">
+          <label class="setting">
+            <span class="setting-label">Reciter</span>
+            <select class="select-inline" value={s.reciter} onChange={(e) => set({ reciter: (e.target as HTMLSelectElement).value })}>
+              {content.reciters.map((r) => (
+                <option value={r.id} key={r.id}>
+                  {r.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <ul class="plain">
+            {content.reciters.map((r) => (
+              <ReciterRow id={r.id} name={r.name} key={r.id} />
+            ))}
+          </ul>
+        </div>
+        <p class="group-note">
           Text works fully offline. Audio is optional: it plays from the internet, or you can save it to your device
           once and listen offline.
         </p>
-        <label class="field">
-          <span>Reciter</span>
-          <select value={s.reciter} onChange={(e) => set({ reciter: (e.target as HTMLSelectElement).value })}>
-            {content.reciters.map((r) => (
-              <option value={r.id} key={r.id}>
-                {r.name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <ul class="plain">
-          {content.reciters.map((r) => (
-            <ReciterRow id={r.id} name={r.name} key={r.id} />
-          ))}
-        </ul>
         <StorageUsage />
       </section>
 
-      <nav class="list">
-        <a class="card list-item" href="#/contribute">
-          <h3>Suggest content or a correction</h3>
-          <p class="muted">Works offline. No account needed to write a suggestion.</p>
+      <nav class="group" aria-label="Project">
+        <a class="group-row" href="#/contribute">
+          <span class="row-text">
+            <h3>Suggest content or a correction</h3>
+            <p class="muted">Works offline. No account needed to write a suggestion.</p>
+          </span>
+          <ChevronRight />
         </a>
-        <a class="card list-item" href="#/about">
-          <h3>About, sources and licences</h3>
-          <p class="muted">Where every text comes from, and how it is reviewed.</p>
+        <a class="group-row" href="#/about">
+          <span class="row-text">
+            <h3>About, sources and licences</h3>
+            <p class="muted">Where every text comes from, and how it is reviewed.</p>
+          </span>
+          <ChevronRight />
         </a>
-        <a class="card list-item" href={REPO_URL} target="_blank" rel="noopener noreferrer">
-          <h3>Source code ↗</h3>
-          <p class="muted">Free and open source. Contributions welcome.</p>
+        <a class="group-row" href={REPO_URL} target="_blank" rel="noopener noreferrer">
+          <span class="row-text">
+            <h3>Source code</h3>
+            <p class="muted">Free and open source. Contributions welcome.</p>
+          </span>
+          <External size={16} />
         </a>
       </nav>
     </div>
