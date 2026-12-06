@@ -3,6 +3,10 @@ import data from '../generated/content.json'
 export type ReviewStatus = 'draft' | 'source-checked' | 'scholar-reviewed'
 export interface Review { status: ReviewStatus; by?: string[]; date?: string; notes?: string }
 export interface Source { collection: string; number: string; url?: string; note?: string }
+export interface Opinion {
+  scholar: string; died?: string; era: 'classical' | 'contemporary'; says: string; quote?: string
+  work: string; ref: string; url: string
+}
 export interface Grading { grade: 'sahih' | 'hasan' | 'hasan-sahih'; by: string }
 
 export interface Ayah { n: number; ar: string; split: number; en: string; notes: string }
@@ -14,11 +18,11 @@ export interface DuaPart { arabic: string; transliteration?: string; translation
 export interface Dua {
   id: string; title: string; arabic?: string; parts?: DuaPart[]; transliteration?: string; translation: string
   context: string; instructions?: string; repeat?: number | null
-  sources: Source[]; grading: Grading; review: Review; notes?: string
+  sources: Source[]; grading: Grading; review: Review; notes?: string; opinions?: Opinion[]
 }
 export interface Evidence {
   id: string; title: string; kind?: 'hadith' | 'scholar'; arabic?: string; summary: string
-  sources: Source[]; grading?: Grading
+  sources: Source[]; grading?: Grading; opinions?: Opinion[]
 }
 export interface Collection { id: string; title: string; description?: string; items: string[] }
 export interface GuideStep { id: string; title: string; html: string; items: string[]; repeat?: string }

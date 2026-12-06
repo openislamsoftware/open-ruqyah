@@ -66,6 +66,18 @@ function checkGrading(g, where) {
   if (!g.by) fail(where, 'grading.by must name the collection or scholar')
 }
 
+const ERAS = ['classical', 'contemporary']
+function checkOpinions(ops, where) {
+  if (ops == null) return
+  if (!Array.isArray(ops)) return fail(where, 'opinions must be a list')
+  ops.forEach((o, i) => {
+    const w = `${where} opinions[${i}]`
+    for (const k of ['scholar', 'era', 'says', 'work', 'ref', 'url']) req(o, k, w)
+    if (o.era && !ERAS.includes(o.era)) fail(w, `era must be ${ERAS.join(' or ')}`)
+    if (o.url && !/^https:\/\//.test(o.url)) fail(w, 'url must start with https://')
+  })
+}
+
 function lintText(text, where) {
   const lower = String(text ?? '').toLowerCase()
   for (const p of DIAGNOSTIC_PHRASES) if (lower.includes(p)) fail(where, `contains diagnostic phrase "${p}"`)
@@ -103,6 +115,7 @@ for (const e of evidenceList) {
   req(e, 'id', where); req(e, 'title', where); req(e, 'summary', where)
   checkSources(e.sources, where)
   if (e.kind !== 'scholar') checkGrading(e.grading, where)
+  checkOpinions(e.opinions, where)
   if (evidence[e.id]) fail(where, 'duplicate id')
   evidence[e.id] = e
 }
@@ -162,6 +175,7 @@ for (const f of duaFiles) {
   ids.set(d.id, 'dua')
   checkSources(d.sources, where)
   checkGrading(d.grading, where)
+  checkOpinions(d.opinions, where)
   checkReview(d.review, where, reviewers)
   lintText(`${d.translation} ${d.context} ${d.instructions ?? ''}`, where)
   if (d.review?.status !== 'draft') duas.push(d)

@@ -1826,3 +1826,61 @@ input[type='range']:active::-webkit-slider-thumb {
     animation: none !important;
   }
 }
+
+/* ---------- scholars' opinions ---------- */
+.opinions-box {
+  margin: 0.9rem 0 0.4rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 0.7rem;
+}
+.opinions-box > summary {
+  list-style: none;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.opinions-box > summary::-webkit-details-marker {
+  display: none;
+}
+.opinion-group h4 {
+  margin: 0.6rem 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.opinions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.opinions li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--hairline);
+}
+.opinions li:last-child {
+  border-bottom: 0;
+}
+.opinions p {
+  margin: 0 0 0.2rem;
+}
+.opinion-says {
+  font-family: var(--font-serif);
+  line-height: 1.5;
+}
+.opinion-quote {
+  font-family: var(--font-ar);
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.opinion-src {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 32px;
+  text-decoration: none;
+}

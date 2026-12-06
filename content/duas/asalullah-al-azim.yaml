@@ -12,9 +12,20 @@ sources:
   - { collection: Sunan Abi Dawud, number: "3106", url: "https://shamela.ws/book/1726/4269" }
   - { collection: "Jami' at-Tirmidhi", number: "2083", url: "https://shamela.ws/book/7895/3645", note: "at-Tirmidhi: hasan gharib" }
   - { collection: "Sahih Sunan Abi Dawud (al-Albani)", number: "2719", url: "https://shamela.ws/book/25881/3468" }
-grading: { grade: sahih, by: "al-Albani (Sahih Abi Dawud 2719); at-Tirmidhi graded it hasan gharib" }
+grading: { grade: sahih, by: "al-Hakim and al-Dhahabi; al-Nawawi (sahih chain); at-Tirmidhi and Ibn Hajar: hasan" }
 notes: >-
   Al-Albani notes one narrator is weak but corroborated. The popular wording "an yu'afiyaka
   wa yashfiyak" is not found in any narration (al-Ghazzi).
 tags: [illness, others]
 review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هذا حديث حسن غريب", "work": "Jami' al-Tirmidhi", "ref": "no. 2083", "url": "https://shamela.ws/book/7895/3645"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim.", "work": "al-Mustadrak", "ref": "no. 7487", "url": "https://shamela.ws/book/2266/8328"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agrees with al-Hakim.", "work": "al-Talkhis", "ref": "no. 7487", "url": "https://shamela.ws/book/2266/8328"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "nos. 2975, 2978", "url": "https://shamela.ws/book/1729/4328"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated with a sahih chain.", "quote": "بالإسناد الصحيح", "work": "al-Adhkar", "ref": "no. 389", "url": "https://shamela.ws/book/1956/132"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/184-186", "url": "https://shamela.ws/book/30108/1585"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih through its routes, though one narrator is weak.", "work": "Sahih Sunan Abi Dawud", "ref": "no. 2719", "url": "https://shamela.ws/book/25881/3468"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih; the weak narrator is supported by another.", "quote": "حديث صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 3156 (= 3106)", "url": "https://shamela.ws/book/117359/2606"}
+  - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 2137", "url": "https://shamela.ws/book/98139/1097"}
+  - {"scholar": "Muqbil ibn Hadi al-Wadi'i", "died": "1422 AH", "era": "contemporary", "says": "Hasan.", "work": "al-Sahih al-Musnad", "ref": "no. 641", "url": "https://shamela.ws/book/133366/666"}

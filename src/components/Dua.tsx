@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks'
 import type { Dua, DuaPart } from '../lib/content'
 import { useSettings } from '../lib/storage'
-import { ReviewBadge, SourceChip, SourceList } from './Badges'
+import { Opinions, ReviewBadge, SourceChip, SourceList } from './Badges'
 import { Check, ChevronRight } from './Icons'
 
 const RING = 2 * Math.PI * 19
@@ -91,6 +91,7 @@ export function DuaView({ d, compact = false }: { d: Dua; compact?: boolean }) {
             <p>{d.context}</p>
             <SourceList sources={d.sources} grading={d.grading} />
             {d.notes ? <p class="muted small">{d.notes}</p> : null}
+            <Opinions ops={d.opinions} />
           </section>
           <p>
             <ReviewBadge review={d.review} />

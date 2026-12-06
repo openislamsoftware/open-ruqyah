@@ -36,9 +36,11 @@ together (*Fath al-Bari* 10/195):
 Ibn Mas'ud narrated: "Indeed ruqa, amulets and love charms are shirk" (Abu Dawud 3883).
 In the same narration he told his wife it was enough for her to say what the Prophet ﷺ used
 to say, "Adhhib al-ba's, Rabb an-nas", so the forbidden ruqa are clearly not the Prophetic
-ones. Ibn Baz explains that the forbidden ruqa are those containing shirk, appeals to other
-than Allah, or unknown words whose meaning is not understood; ruqa free of these "are
-legislated, and among the greatest means of cure" (*Majmu' Fatawa* 25/96).
+ones. Al-Khattabi explains that the forbidden ruqa are those whose meaning is unknown and may
+contain sorcery or disbelief (*Ma'alim al-Sunan* 4/226), and al-Nawawi that ruqyah with the
+Qur'an and known adhkar is Sunnah (*Sharh Muslim* 14/169). Ibn Baz likewise says ruqa free of
+shirk and unknown words "are legislated, and among the greatest means of cure" (*Majmu'
+Fatawa* 25/96).
 
 ## What this means in practice
 

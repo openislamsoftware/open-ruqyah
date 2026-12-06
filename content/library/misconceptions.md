@@ -10,8 +10,9 @@ review: { status: source-checked }
 ## "Only a raqi can do ruqyah"
 
 Not so. The Prophet ﷺ performed ruqyah on himself (Bukhari 5016, 5017), and scholars state
-there is no harm in a person doing ruqyah on himself (Ibn 'Uthaymin, *Majmu' Fatawa*
-17/466). Your own sincere supplication is not less effective because you are not a
+there is no harm in a person doing ruqyah on himself. Al-Nawawi reports that Imam Malik
+did ruqyah on himself (*Sharh Muslim* 14/182), and Ibn 'Uthaymin says the same (*Majmu'
+Fatawa* 17/466). Your own sincere supplication is not less effective because you are not a
 "specialist".
 
 ## "Asking for ruqyah is blameworthy"
@@ -38,8 +39,9 @@ sihr to you or where it is buried, by means other than evidence, falls under thi
 ## Fees
 
 Taking payment for ruqyah is permitted in principle: the Prophet ﷺ approved Companions
-accepting sheep for a ruqyah with al-Fatihah (Bukhari 5737), and Ibn Baz permits it
-(*Majmu' Fatawa* 9/408). Scholars also warn against exploiting people or turning ruqyah into
+accepting sheep for a ruqyah with al-Fatihah (Bukhari 5737). Al-Nawawi calls this explicit
+proof that it is lawful (*Sharh Muslim* 14/188), Ibn Hajar notes that even the Hanafis allowed
+it for ruqyah (*Fath al-Bari* 4/453), and Ibn Baz permits it (*Majmu' Fatawa* 9/408). Scholars also warn against exploiting people or turning ruqyah into
 a trade.
 
 ## Warning signs in a practitioner

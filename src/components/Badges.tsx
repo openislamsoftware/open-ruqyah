@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import { External, Plus } from './Icons'
-import { content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Review, type Source } from '../lib/content'
+import { content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Opinion, type Review, type Source } from '../lib/content'
 
 export function ReviewBadge({ review }: { review: Review }) {
   if (review.status === 'scholar-reviewed') {
@@ -55,6 +55,55 @@ export function SourceList({ sources, grading }: { sources: Source[]; grading?: 
   )
 }
 
+const when = (died?: string) => (!died || died === 'contemporary' ? '' : /AH$/.test(died) ? `d. ${died}` : died)
+
+function OpinionGroup({ title, ops }: { title: string; ops: Opinion[] }) {
+  if (!ops.length) return null
+  return (
+    <div class="opinion-group">
+      <h4>{title}</h4>
+      <ul class="opinions">
+        {ops.map((o, i) => (
+          <li key={i}>
+            <p class="opinion-who">
+              <strong>{o.scholar}</strong>
+              {when(o.died) ? <span class="muted"> · {when(o.died)}</span> : null}
+            </p>
+            <p class="opinion-says">{o.says}</p>
+            {o.quote ? (
+              <p class="opinion-quote" lang="ar" dir="rtl">
+                {o.quote}
+              </p>
+            ) : null}
+            <a class="opinion-src small" href={o.url} target="_blank" rel="noopener noreferrer">
+              {o.work}, {o.ref} <External />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+/** What classical and contemporary scholars said: gradings for a hadith, or statements on a ruling. */
+export function Opinions({ ops }: { ops?: Opinion[] }) {
+  if (!ops?.length) return null
+  const classical = ops.filter((o) => o.era === 'classical')
+  const contemporary = ops.filter((o) => o.era === 'contemporary')
+  return (
+    <details class="opinions-box" open>
+      <summary>
+        What scholars said{' '}
+        <span class="muted small">
+          · {classical.length} classical, {contemporary.length} contemporary
+        </span>
+      </summary>
+      <OpinionGroup title="Classical scholars" ops={classical} />
+      <OpinionGroup title="Contemporary scholars" ops={contemporary} />
+    </details>
+  )
+}
+
 /** One-line summary of a piece of evidence: its main reference and, for hadith, the grading and who graded it. */
 export function EvidenceLine({ id }: { id: string }) {
   const e: Evidence | undefined = content.evidence[id]
@@ -97,6 +146,7 @@ export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultO
           ) : null}
           <p>{e.summary}</p>
           <SourceList sources={e.sources} grading={e.grading} />
+          <Opinions ops={e.opinions} />
         </div>
       </div>
     </div>

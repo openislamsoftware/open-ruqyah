@@ -41,7 +41,14 @@
     - { collection: Sahih al-Bukhari, number: "2311", url: "https://shamela.ws/book/1681/3669", note: "mu'allaq: al-Bukhari quotes it without a connected chain" }
     - { collection: Sahih al-Bukhari, number: "5010", url: "https://shamela.ws/book/1681/7463" }
     - { collection: "Majmu' Fatawa Ibn Baz", number: "3/278", url: "https://shamela.ws/book/21537/1241", note: "Ibn Baz: «وقد صح عن رسول الله ﷺ»" }
-  grading: { grade: sahih, by: "al-Bukhari (as a mu'allaq report); stated authentic by Ibn Baz, Majmu' Fatawa 3/278" }
+  grading: { grade: sahih, by: "Ibn Hajar (Nata'ij al-Afkar 3/47); al-Nawawi: its chain is connected" }
+  opinions:
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Its chain is connected: 'Uthman ibn al-Haytham is one of al-Bukhari's own teachers, and calling it a ta'liq is not accepted.", "quote": "وهذا متصل، فإن عثمان بن الهيثم أحد شيوخ البخاري", "work": "al-Adhkar", "ref": "no. 258", "url": "https://shamela.ws/book/1956/88"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Sahih. Al-Nasa'i's second route has a strong chain.", "quote": "هذا حديث صحيح", "work": "Nata'ij al-Afkar", "ref": "3/47", "url": "https://shamela.ws/book/30108/1094"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Rejects the claim that the chain is broken: al-Nasa'i, al-Isma'ili and Abu Nu'aym narrate it with connected chains.", "work": "Fath al-Bari", "ref": "4/487-488", "url": "https://shamela.ws/book/1673/2778"}
+    - {"scholar": "Badr al-Din al-'Ayni", "died": "855 AH", "era": "classical", "says": "Notes that al-Nasa'i, al-Isma'ili and Abu Nu'aym narrate it with connected chains.", "work": "'Umdat al-Qari", "ref": "12/145", "url": "https://shamela.ws/book/5756/3559"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih, noting that al-Bukhari gives it without a connected chain.", "work": "Sahih al-Targhib", "ref": "no. 610", "url": "https://shamela.ws/book/171/389"}
+    - {"scholar": "'Abd al-'Aziz ibn Baz", "died": "1420 AH", "era": "contemporary", "says": "Authentic from the Messenger of Allah ﷺ.", "quote": "وقد صح عن رسول الله ﷺ", "work": "Majmu' Fatawa", "ref": "3/278", "url": "https://shamela.ws/book/21537/1241"}
 
 - id: hadith-baqarah-end
   kind: hadith
@@ -78,7 +85,7 @@
 
 - id: ibn-baz-sihr-treatment
   kind: scholar
-  title: "Ibn Baz on treating sihr with the Qur'an"
+  title: "Treating sihr with the Qur'an"
   arabic: >-
     ويقرأ فيها آية الكرسي و(قل يا أيها الكافرون) و(قل هو الله أحد) و(قل أعوذ برب الفلق) و(قل أعوذ
     برب الناس) وآيات السحر التي في سورة الأعراف ... والآيات التي في سورة يونس ... والآيات التي في سورة طه
@@ -91,6 +98,13 @@
     treating sihr by going to magicians, fortune-tellers or by approaching the jinn.
   sources:
     - { collection: "Majmu' Fatawa wa Maqalat Ibn Baz", number: "3/279-280", url: "https://shamela.ws/book/21537/1242" }
+  opinions:
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Quotes Ibn Battal: Wahb ibn Munabbih's books describe reciting Ayat al-Kursi and the surahs that begin with \"Qul\" over water with seven crushed green sidr leaves, then sipping and bathing.", "work": "Fath al-Bari", "ref": "10/233", "url": "https://shamela.ws/book/1673/5994"}
+    - {"scholar": "Ibn Kathir", "died": "774 AH", "era": "classical", "says": "The most beneficial thing for removing sihr is what Allah revealed for it, the Mu'awwidhatayn, and likewise Ayat al-Kursi.", "quote": "أنفع ما يستعمل لإذهاب السحر ما أنزل الله", "work": "Tafsir Ibn Kathir, on 2:102", "ref": "1/372", "url": "https://shamela.ws/book/8473/421"}
+    - {"scholar": "Layth ibn Abi Sulaym (via Ibn Abi Hatim)", "died": "148 AH", "era": "classical", "says": "\"It has reached me that these verses are a cure for sihr by Allah's permission\": Yunus 10:81-82, al-A'raf 7:118-121 and Ta-Ha 20:69, recited over water poured on the person. An early report without a source; Layth is a weak narrator, and the verse ranges differ slightly from Ibn Baz's.", "quote": "بلغني أن هؤلاء الآيات شفاء من السحر بإذن الله", "work": "Tafsir Ibn Abi Hatim", "ref": "6/1974, no. 10514", "url": "https://shamela.ws/book/8658/1964"}
+    - {"scholar": "al-Bahuti", "died": "1051 AH", "era": "classical", "says": "There is no harm in undoing sihr with the Qur'an and dhikr.", "quote": "ولا بأس بحل السحر بشيء من القرآن، والذكر", "work": "Kashshaf al-Qina'", "ref": "14/276", "url": "https://shamela.ws/book/622/6764"}
+    - {"scholar": "Dar al-Ifta al-Misriyyah (Shawqi 'Allam)", "died": "2020", "era": "contemporary", "says": "Undoing sihr with the Qur'an is permitted, citing al-Bahuti; no specific verses named.", "work": "Fatwa no. 8063", "ref": "6 Oct 2020", "url": "https://www.dar-alifta.org/ar/fatwa/details/19731"}
+    - {"scholar": "Darul Uloom Deoband", "died": "contemporary", "era": "contemporary", "says": "Recommends reciting Ayat al-Kursi, al-Ikhlas, al-Falaq and an-Nas three times each, morning, evening and at bedtime.", "work": "Fatwa 137532 (Hanafi)", "ref": "islamqa.org", "url": "https://islamqa.org/hanafi/darulifta-deoband/137532/are-there-any-spiritual-solutions-that-can-help-someone-who-is-under-the-influence-of-jinnat-jadoo/"}
 
 - id: muslim-no-harm-without-shirk
   kind: hadith
@@ -106,7 +120,7 @@
 
 - id: ibn-hajar-three-conditions
   kind: scholar
-  title: Ibn Hajar on the three conditions of ruqyah
+  title: The three conditions of permissible ruqyah
   arabic: >-
     وَقَدْ أَجْمَعَ الْعُلَمَاءُ عَلَى جَوَازِ الرُّقَى عِنْدَ اجْتِمَاعِ ثَلَاثَةِ شُرُوطٍ: أَنْ يَكُونَ بِكَلَامِ اللَّهِ
     - تَعَالَى - أَوْ بِأَسْمَائِهِ وَصِفَاتِهِ، وَبِاللِّسَانِ الْعَرَبِيِّ أَوْ بِمَا يُعْرَفُ مَعْنَاهُ مِنْ غَيْرِهِ،
@@ -119,6 +133,14 @@
     strict conditions, and that the stronger view is that they must be observed.
   sources:
     - { collection: "Fath al-Bari (Ibn Hajar)", number: "10/195", url: "https://shamela.ws/book/1673/5956" }
+  opinions:
+    - {"scholar": "al-Khattabi", "died": "388 AH", "era": "classical", "says": "The forbidden ruqa are those not in Arabic whose meaning is unknown, which may contain sorcery or disbelief; ruqyah whose meaning is understood and contains the remembrance of Allah is recommended.", "quote": "فأما إذا كان مفهوم المعنى وكان فيه ذكر الله تعالى فإنه مستحب متبرك به", "work": "Ma'alim al-Sunan", "ref": "4/226", "url": "https://shamela.ws/book/1442/1221"}
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Blameworthy ruqa are the words of disbelievers, unknown or non-Arabic ruqa, and those whose meaning is not known; ruqyah with the Qur'an and known adhkar is Sunnah.", "quote": "وأما الرقى بآيات القرآن وبالأذكار المعروفة فلا نهي فيه بل هو سنة", "work": "Sharh Sahih Muslim", "ref": "14/168-169", "url": "https://shamela.ws/book/1711/3200"}
+    - {"scholar": "al-Qarafi", "died": "684 AH", "era": "classical", "says": "Some ruqa are lawful, like al-Fatihah and the Mu'awwidhatayn; others, like the ruqa of the Jahiliyyah, are unlawful and may be disbelief.", "work": "al-Furuq", "ref": "4/147", "url": "https://shamela.ws/book/2215/902"}
+    - {"scholar": "al-Bahuti", "died": "1051 AH", "era": "classical", "says": "Ruqyah, amulets and talismans in a non-Arabic tongue, or by the name of a star, are forbidden.", "work": "Kashshaf al-Qina'", "ref": "14/276", "url": "https://shamela.ws/book/622/6764"}
+    - {"scholar": "'Abd al-'Aziz ibn Baz", "died": "1420 AH", "era": "contemporary", "says": "The forbidden ruqa are those containing shirk, appeals to other than Allah, or unknown words.", "work": "Majmu' Fatawa", "ref": "25/96", "url": "https://shamela.ws/book/21537/13282"}
+    - {"scholar": "Dar al-Ifta al-Misriyyah (Shawqi 'Allam)", "died": "2014", "era": "contemporary", "says": "Gives the same three conditions as the view of the majority.", "work": "Fatwa no. 6431", "ref": "25 Mar 2014", "url": "https://www.dar-alifta.org/ar/fatwa/details/17034"}
+    - {"scholar": "Darul Iftaa Birmingham", "died": "contemporary", "era": "contemporary", "says": "Ruqyah is recommended or permissible when it uses only the words of the Qur'an and hadith, with no strange words, symbols or shirk.", "work": "Fatwa 245302 (Hanafi)", "ref": "islamqa.org", "url": "https://islamqa.org/hanafi/daruliftaa-birmingham/245302/is-it-permissible-to-get-ruqya-done/"}
 
 - id: abudawud-ruqa-tamaim-shirk
   kind: hadith
@@ -133,11 +155,19 @@
   sources:
     - { collection: Sunan Abi Dawud, number: "3883", url: "https://shamela.ws/book/117359/3272" }
     - { collection: "Majmu' Fatawa Ibn Baz", number: "25/96", url: "https://shamela.ws/book/21537/13282", note: "explanation of which ruqa are meant" }
-  grading: { grade: sahih, by: "al-Albani (Sahih al-Jami' 1632); al-Hakim graded it sahih" }
+  grading: { grade: sahih, by: "al-Hakim, with al-Dhahabi agreeing (al-Mustadrak 7505)" }
+  opinions:
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هذا حديث صحيح الإسناد", "work": "al-Mustadrak", "ref": "no. 7505", "url": "https://shamela.ws/book/2266/8348"}
+    - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agrees with al-Hakim: sahih.", "work": "al-Talkhis", "ref": "no. 7505", "url": "https://shamela.ws/book/2266/8348"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Cites al-Hakim's authentication without objection, and explains that ruqyah with Allah's names and speech is not what is meant.", "work": "Fath al-Bari", "ref": "10/196", "url": "https://shamela.ws/book/1673/5957"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih, through the route al-Hakim authenticated.", "work": "al-Silsilah al-Sahihah", "ref": "no. 331", "url": "https://shamela.ws/book/9442/644"}
+    - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad hasan.", "quote": "إسناده حسن", "work": "Musnad Ahmad (his edition)", "ref": "no. 3615", "url": "https://shamela.ws/book/98139/1631"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "The Prophet's words in it are sahih through supporting routes; Abu Dawud's own chain is weak because one narrator is unknown.", "quote": "المرفوع منه صحيح لغيره", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 3883", "url": "https://shamela.ws/book/117359/3272"}
+    - {"scholar": "Editors of the Risalah edition of al-Mustadrak", "died": "2018 edition", "era": "contemporary", "says": "Disagrees: authentic only as Ibn Mas'ud's own words, not established as the Prophet's ﷺ.", "quote": "صحيح موقوفًا", "work": "al-Mustadrak (Risalah ed.)", "ref": "no. 8495", "url": "https://shamela.ws/book/1424/6355"}
 
 - id: ibn-taymiyyah-la-yastarqun
   kind: scholar
-  title: Ibn Taymiyyah on "those who do not ask for ruqyah"
+  title: '"Those who do not ask for ruqyah"'
   arabic: >-
     فمدح هؤلاء بأنهم لا يسترقون، أي لا يطلبون من أحد أن يرقيهم ... فإن رقيتهم لغيرهم ولأنفسهم حسنة.
     وكان النبي صلى الله عليه وسلم يرقي نفسه وغيره ولم يكن يسترقي
@@ -149,10 +179,15 @@
   sources:
     - { collection: "Qa'idah Jalilah fi at-Tawassul wa al-Wasilah", number: "pp. 57-58", url: "https://shamela.ws/book/22649/94" }
     - { collection: Sahih al-Bukhari, number: "5705", url: "https://shamela.ws/book/1681/8539", note: "the hadith of the 70,000" }
+  opinions:
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Leaving ruqyah here means relying on Allah and accepting His decree, not doubting that ruqyah is permitted, which is established in authentic hadith.", "quote": "لا القدح في جواز ذلك لثبوت وقوعه في الأحاديث الصحيحة", "work": "Fath al-Bari", "ref": "10/211-212", "url": "https://shamela.ws/book/1673/5973"}
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Prefers al-Khattabi's explanation: they leave it out of reliance on Allah, while the Prophet's own practice shows ruqyah is permitted.", "work": "Sharh Sahih Muslim", "ref": "3/90-91", "url": "https://shamela.ws/book/1711/570"}
+    - {"scholar": "Abu al-Hasan al-Qabisi (via Ibn Battal)", "died": "403 AH", "era": "classical", "says": "It means the ruqyah of the soothsayers of the Jahiliyyah; ruqyah with the Book of Allah was done and commanded by the Prophet ﷺ.", "work": "Sharh Sahih al-Bukhari (Ibn Battal)", "ref": "9/405", "url": "https://shamela.ws/book/10486/4785"}
+    - {"scholar": "Dar al-Ifta al-Misriyyah (Shawqi 'Allam)", "died": "2014", "era": "contemporary", "says": "Hadiths that discourage ruqyah refer to ruqyah not by Allah's names, not in Arabic, or believed to work by itself.", "work": "Fatwa no. 6431", "ref": "25 Mar 2014", "url": "https://www.dar-alifta.org/ar/fatwa/details/17034"}
 
 - id: ibn-uthaymin-self-ruqyah
   kind: scholar
-  title: Ibn 'Uthaymin on performing ruqyah on oneself
+  title: Performing ruqyah on yourself
   arabic: >-
     ولا حرج أن يرقي الإنسان نفسه، فإن الرسول عليه الصلاة والسلام كان يرقي نفسه بالمعوذات عند منامه ينفث
     بيديه، فيمسح بهما وجهه وما استطاع من جسده
@@ -163,10 +198,15 @@
     appears attributed to Ibn Jibrin in Fatawa Islamiyyah 4/467.)
   sources:
     - { collection: "Majmu' Fatawa wa Rasa'il Ibn 'Uthaymin", number: "17/466", url: "https://shamela.ws/book/12293/6732" }
+  opinions:
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Blowing in ruqyah is recommended and scholars agree it is permitted; Imam Malik used to blow when he did ruqyah on himself.", "quote": "وكان مالك ينفث إذا رقى نفسه", "work": "Sharh Sahih Muslim", "ref": "14/182", "url": "https://shamela.ws/book/1711/3213"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "At the start of his illness the Prophet ﷺ did ruqyah on himself; when it grew severe he had 'A'ishah do it.", "work": "Fath al-Bari", "ref": "10/197", "url": "https://shamela.ws/book/1673/5958"}
+    - {"scholar": "Ibn Battal", "died": "449 AH", "era": "classical", "says": "Quoting al-Tabari: it is authentic that the Prophet ﷺ blew over himself with the Mu'awwidhat, so whoever seeks healing this way is correct.", "work": "Sharh Sahih al-Bukhari", "ref": "9/434-435", "url": "https://shamela.ws/book/10486/4814"}
+    - {"scholar": "Darul Iftaa Birmingham", "died": "contemporary", "era": "contemporary", "says": "It is permissible to do ruqyah on yourself with the Qur'an and the duas in the hadith.", "work": "Fatwa 135671 (Hanafi)", "ref": "islamqa.org", "url": "https://islamqa.org/hanafi/daruliftaa-birmingham/135671/can-we-recite-manzil-dua-as-a-ruqyah/"}
 
 - id: lajnah-no-help-from-jinn
   kind: scholar
-  title: The Permanent Committee on seeking help from jinn
+  title: Seeking help from jinn and fortune-tellers
   arabic: >-
     لا يجوز الاستعانة بالجن والغائبين؛ لأن هذا من الشرك بالله عز وجل؛ لأن الاستعانة عبادة لا يجوز صرفها
     لغير الله
@@ -178,6 +218,11 @@
     other than Allah."
   sources:
     - { collection: "Fatawa al-Lajnah ad-Da'imah (2nd collection), fatwa 16171", number: "1/198-199", url: "https://shamela.ws/book/21772/313" }
+  opinions:
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Quoting Qadi 'Iyad: one kind of soothsaying is a man with a jinn companion who brings him news; the Shari'ah forbids believing or going to all of them.", "quote": "وقد أكذبهم كلهم الشرع ونهى عن تصديقهم وإتيانهم", "work": "Sharh Sahih Muslim", "ref": "14/223", "url": "https://shamela.ws/book/1711/3254"}
+    - {"scholar": "al-Khattabi", "died": "388 AH", "era": "classical", "says": "Some soothsayers claimed a jinn follower who brings them news; the hadith forbids going to all of them and believing them.", "work": "Ma'alim al-Sunan", "ref": "4/228-229", "url": "https://shamela.ws/book/1442/1224"}
+    - {"scholar": "Ibn 'Abidin", "died": "1252 AH", "era": "classical", "says": "Whoever claims a jinn companion who tells him what will happen is condemned, and so is whoever believes him.", "work": "Radd al-Muhtar", "ref": "4/242", "url": "https://shamela.ws/book/21613/2373"}
+    - {"scholar": "Dar al-Ifta al-Misriyyah", "died": "contemporary", "era": "contemporary", "says": "It is forbidden to visit or seek help from magicians and fortune-tellers, even if they claim to deal only with Muslim jinn.", "work": "English fatwa 7811", "ref": "dar-alifta.org", "url": "https://www.dar-alifta.org/en/fatwa/details/7811/do-the-ruqyah-verses-of-the-quran-drive-away-magic-and-sorcery"}
 
 - id: muslim-arraf
   kind: hadith
@@ -208,8 +253,17 @@
     except one disease: old age."
   sources:
     - { collection: Sunan Abi Dawud, number: "3855", url: "https://shamela.ws/book/117359/3246" }
-    - { collection: "Jami' at-Tirmidhi", number: "2038", note: "Bashshar Awwad numbering" }
-  grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih); al-Albani (Sahih al-Jami' 7934)" }
+    - { collection: "Jami' at-Tirmidhi", number: "2038", url: "https://shamela.ws/book/7895/3558" }
+  grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih); al-Hakim and al-Dhahabi (sahih)" }
+  opinions:
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هذا حديث حسن صحيح", "work": "Jami' al-Tirmidhi", "ref": "no. 2038", "url": "https://shamela.ws/book/7895/3558"}
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih.", "work": "al-Mustadrak", "ref": "no. 416", "url": "https://shamela.ws/book/2266/399"}
+    - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agrees with al-Hakim: sahih.", "work": "al-Talkhis", "ref": "nos. 416, 8206", "url": "https://shamela.ws/book/2266/9073"}
+    - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 6061", "url": "https://shamela.ws/book/1729/8910"}
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated with sahih chains.", "quote": "بأسانيد صحيحة", "work": "al-Majmu'", "ref": "5/106-107", "url": "https://shamela.ws/book/2186/2420"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Jami'", "ref": "no. 7934", "url": "https://shamela.ws/book/10757/1247"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 3855", "url": "https://shamela.ws/book/117359/3246"}
+    - {"scholar": "Muqbil ibn Hadi al-Wadi'i", "died": "1422 AH", "era": "contemporary", "says": "Sahih on the conditions of al-Bukhari and Muslim.", "work": "al-Sahih al-Musnad", "ref": "no. 20", "url": "https://shamela.ws/book/133366/45"}
 
 - id: bukhari-wage-for-ruqyah
   kind: hadith
@@ -218,10 +272,17 @@
   summary: >-
     When Companions objected to one of them accepting sheep for reciting al-Fatihah over a
     stung man, the Prophet ﷺ said: "The most deserving thing for which you take a wage is the
-    Book of Allah." Ibn Baz (Majmu' Fatawa 9/408) permits a fee for ruqyah on this basis;
-    other scholars permit it while warning against exploiting people or turning ruqyah into a
-    trade.
+    Book of Allah." Al-Nawawi calls this explicit proof that a wage for ruqyah is lawful,
+    and scholars of every school permit it while warning against exploiting people or turning
+    ruqyah into a trade.
   sources:
     - { collection: Sahih al-Bukhari, number: "5737", url: "https://shamela.ws/book/1681/8584" }
     - { collection: "Majmu' Fatawa Ibn Baz", number: "9/408-409", url: "https://shamela.ws/book/21537/4621" }
   grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+  opinions:
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "This is explicit that taking a wage for ruqyah with al-Fatihah and dhikr is lawful and not disliked; the view of al-Shafi'i, Malik, Ahmad and others.", "quote": "هذا تصريح بجواز أخذ الأجرة على الرقية بالفاتحة والذكر", "work": "Sharh Sahih Muslim", "ref": "14/188", "url": "https://shamela.ws/book/1711/3219"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "The Hanafis, who forbade wages for teaching the Qur'an, permitted them for ruqyah, as with medicine.", "quote": "وأجازوه في الرقى كالدواء", "work": "Fath al-Bari", "ref": "4/453", "url": "https://shamela.ws/book/1673/2743"}
+    - {"scholar": "Ibn Battal", "died": "449 AH", "era": "classical", "says": "There is no difference between a wage for ruqyah and for teaching the Qur'an.", "work": "Sharh Sahih al-Bukhari", "ref": "6/406", "url": "https://shamela.ws/book/10486/3031"}
+    - {"scholar": "'Abd al-'Aziz ibn Baz", "died": "1420 AH", "era": "contemporary", "says": "Permits a fee for ruqyah on the basis of this hadith.", "work": "Majmu' Fatawa", "ref": "9/408-409", "url": "https://shamela.ws/book/21537/4621"}
+    - {"scholar": "Dar al-Ifta al-Misriyyah", "died": "2014", "era": "contemporary", "says": "The majority of jurists permit a wage for ruqyah with the Qur'an; beware of charlatans who take money in its name.", "work": "Fatwa research no. 105", "ref": "25 Mar 2014", "url": "https://www.dar-alifta.org/ar/fatwaresearch/details/105/"}
+    - {"scholar": "Darul Iftaa Birmingham", "died": "contemporary", "era": "contemporary", "says": "It is permissible to take payment for doing ruqyah.", "work": "Fatwa 245302 (Hanafi)", "ref": "islamqa.org", "url": "https://islamqa.org/hanafi/daruliftaa-birmingham/245302/is-it-permissible-to-get-ruqya-done/"}

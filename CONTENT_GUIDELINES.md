@@ -9,6 +9,17 @@ Content follows the Qur'an and the authentic Sunnah as understood by reliable sc
 something is a scholar's recommendation, not a text, the app says so and names the scholar
 and the exact reference.
 
+The app is for Muslims of every school, so it gives:
+
+1. **Classical scholars first.** Rely on the compilers' own verdicts (al-Bukhari, Muslim,
+   al-Tirmidhi), al-Hakim with al-Dhahabi, Ibn Hibban, al-Nawawi, Ibn Hajar and the classical
+   commentators of each madhhab.
+2. **Contemporary scholars from different traditions** alongside them: for example al-Albani,
+   Ibn Baz and Ibn 'Uthaymin; Shu'ayb al-Arna'ut; Dar al-Ifta al-Misriyyah; and Hanafi fatwa
+   bodies. The app names the scholar and the work; it does not label anyone by school.
+3. **Disagreement shown honestly.** If a recognised scholar grades a narration differently,
+   include that opinion with the others rather than leaving it out.
+
 ## Qur'an
 
 - **Never type Qur'an text.** Passages are references (`surah`, `from`, `to`). Arabic comes
@@ -25,6 +36,13 @@ and the exact reference.
 - `grading.by` must name who graded it: the collection (al-Bukhari, Muslim) or a scholar with
   the work and number (for example, al-Albani, Sahih al-Jami' 1303).
 - At least one source with collection and number. Prefer a link to the printed edition.
+- `opinions` lists what individual scholars said, shown in the app under "What scholars said".
+  Each entry has `scholar`, `died` (for example `852 AH`), `era` (`classical` or
+  `contemporary`), `says` (the verdict or ruling in English), an optional short `quote` copied
+  exactly from the page, `work`, `ref` and `url`. The link must open the page where the quote
+  or verdict appears. A narration that is not in al-Bukhari or Muslim needs at least one
+  classical opinion (checked by `npm test`). Rulings (`kind: scholar` evidence) use the same
+  field for other scholars on the same point.
 - **Copy Arabic** from the cited edition and compare with a second source. Record notable
   variant wordings in `notes`.
 - **Repetition counts** only where the narration itself specifies them. A scholar's advice to

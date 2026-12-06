@@ -13,7 +13,17 @@ context: >-
 sources:
   - { collection: "Jami' at-Tirmidhi", number: "3388", url: "https://shamela.ws/book/7895/5741", note: "at-Tirmidhi: hasan sahih gharib" }
   - { collection: Sunan Abi Dawud, number: "5088", url: "https://shamela.ws/book/1726/6948" }
-grading: { grade: sahih, by: "al-Albani (Sahih al-Jami' 5745); at-Tirmidhi: hasan sahih gharib" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih gharib); Ibn Hajar (hasan sahih); al-Hakim (sahih)" }
 notes: The Arabic follows at-Tirmidhi 3388.
 tags: [protection]
 review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib.", "quote": "هذا حديث حسن صحيح غريب", "work": "Jami' al-Tirmidhi", "ref": "no. 3388", "url": "https://shamela.ws/book/7895/5741"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "work": "al-Mustadrak", "ref": "no. 1895", "url": "https://shamela.ws/book/2266/1929"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "nos. 852, 862", "url": "https://shamela.ws/book/1729/1306"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan sahih, through the route of Ibn Abi al-Zinad.", "quote": "هذا حديث حسن صحيح", "work": "Nata'ij al-Afkar", "ref": "2/366-369", "url": "https://shamela.ws/book/30108/959"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Jami'", "ref": "no. 6426", "url": "https://shamela.ws/book/10757/1031"}
+  - {"scholar": "'Abd al-'Aziz ibn Baz", "died": "1420 AH", "era": "contemporary", "says": "Sahih, agreeing with al-Tirmidhi.", "quote": "وهو كما قال", "work": "Tuhfat al-Akhyar", "ref": "p. 22", "url": "https://shamela.ws/book/31303/21"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan.", "quote": "حديث حسن", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5088", "url": "https://shamela.ws/book/117359/4309"}
+  - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 446", "url": "https://shamela.ws/book/98139/355"}
+  - {"scholar": "Muqbil ibn Hadi al-Wadi'i", "died": "1422 AH", "era": "contemporary", "says": "Hasan through its combined routes.", "work": "al-Sahih al-Musnad", "ref": "no. 910", "url": "https://shamela.ws/book/133366/936"}

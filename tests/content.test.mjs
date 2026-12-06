@@ -51,3 +51,13 @@ test('audio sizes are known for every ayah', () => {
     }
   }
 })
+
+test('hadith outside al-Bukhari and Muslim cite a classical grading, linked to its source', () => {
+  const inSahihayn = (x) => x.sources.some((s) => /^Sahih (al-Bukhari|Muslim)$/.test(s.collection))
+  const graded = [...content.duas, ...Object.values(content.evidence).filter((e) => e.kind !== 'scholar')]
+  for (const x of graded) {
+    for (const o of x.opinions ?? []) assert.match(o.url, /^https:\/\//, `${x.id}: ${o.scholar} needs a link`)
+    if (inSahihayn(x)) continue
+    assert.ok((x.opinions ?? []).some((o) => o.era === 'classical'), `${x.id} has no classical grading`)
+  }
+})
