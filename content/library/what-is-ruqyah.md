@@ -47,4 +47,6 @@ Fatawa* 25/96).
 - Recite Qur'an and authentic supplications you understand.
 - Ask Allah directly. The words are a means; Allah is the One who cures.
 - Avoid amulets, written charms hung on the body, unknown words, names of jinn, and anything
-  whose source you cannot verify.
+  whose source you cannot verify. Some scholars, such as Anwar Shah Kashmiri, permit an amulet
+  containing only Qur'an or authentic words, while others forbid all amulets, as Ibn Mas'ud
+  did. Our advice: stick to what is authentic, recite it yourself, and avoid amulets.

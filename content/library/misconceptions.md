@@ -30,6 +30,13 @@ find hidden sihr. The Permanent Committee ruled that seeking help from jinn in a
 shirk, because seeking help is worship due to Allah alone (fatwa 16171). Information "from
 a jinn" cannot be trusted and can cause suspicion and hatred between relatives.
 
+Scholars differ over going to an *aamil* who claims jinn helpers. Some Deobandi muftis allow
+it on strict conditions: no shirk, no asking the jinn about the unseen, and no belief that the
+aamil is the real cause of the cure (Darul Uloom Deoband; Jamia Banuri Town). Others forbid
+using jinn outright (Darul Ifta Birmingham), and Banuri Town itself advises trying not to go
+to aamils at all. Our advice: stick to the authentic ruqyah of the Qur'an and Sunnah, which you
+can do yourself, and avoid aamils.
+
 ## Fortune-tellers and "spiritual healers"
 
 "Whoever goes to a fortune-teller and asks him about anything, no prayer of his is accepted
