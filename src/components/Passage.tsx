@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks'
 import { arabicNumber, passageRef, type Passage } from '../lib/content'
 import { bytesFor, downloadFiles, formatBytes, passageFiles, useCachedFiles, usePassagePlayer } from '../lib/audio'
 import { useSettings } from '../lib/storage'
-import { EvidenceCard, ReviewBadge } from './Badges'
+import { EvidenceCard, EvidenceLine, ReviewBadge } from './Badges'
 
 type Player = ReturnType<typeof usePassagePlayer>
 
@@ -98,9 +98,20 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
         ))}
       </div>
       {compact ? (
-        <a class="more-link small" href={`#/quran/${p.id}`}>
-          Why this is recited →
-        </a>
+        <section class="item-meta">
+          <p class="small">
+            <span class={`badge ${p.basis === 'textual' ? 'badge-blue' : 'badge-grey'}`}>
+              {p.basis === 'textual' ? 'Named in authentic hadith' : 'Recommended by scholars'}
+            </span>{' '}
+            {p.summary}
+          </p>
+          {p.evidence.map((e) => (
+            <EvidenceLine id={e} key={e} />
+          ))}
+          <a class="more-link small" href={`#/quran/${p.id}`}>
+            Full hadith and sources →
+          </a>
+        </section>
       ) : (
         <>
           <section class="item-meta">
@@ -112,7 +123,7 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
             </p>
             <p>{p.summary}</p>
             {p.evidence.map((e) => (
-              <EvidenceCard id={e} key={e} />
+              <EvidenceCard id={e} key={e} defaultOpen />
             ))}
           </section>
           <p>

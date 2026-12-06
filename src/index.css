@@ -453,6 +453,14 @@ details summary {
 .evidence-body {
   padding: 0 0.8rem 0.6rem;
 }
+.evidence-ref {
+  display: block;
+  margin-top: 0.3rem;
+  font-weight: 400;
+}
+.evidence-line {
+  margin: 0.35rem 0;
+}
 
 /* ---------- home & guide ---------- */
 .hero h1 {

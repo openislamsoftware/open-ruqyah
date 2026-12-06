@@ -54,14 +54,35 @@ export function SourceList({ sources, grading }: { sources: Source[]; grading?: 
   )
 }
 
-export function EvidenceCard({ id }: { id: string }) {
+/** One-line summary of a piece of evidence: its main reference and, for hadith, the grading and who graded it. */
+export function EvidenceLine({ id }: { id: string }) {
   const e: Evidence | undefined = content.evidence[id]
-  const [open, setOpen] = useState(false)
+  if (!e) return null
+  return (
+    <p class="evidence-line small">
+      <SourceChip sources={e.sources} grading={e.grading} />{' '}
+      {e.grading ? (
+        <span class="muted">Graded {gradeLabel(e.grading).toLowerCase()} by {e.grading.by}</span>
+      ) : (
+        <span class="muted">{e.title}</span>
+      )}
+    </p>
+  )
+}
+
+export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultOpen?: boolean }) {
+  const e: Evidence | undefined = content.evidence[id]
+  const [open, setOpen] = useState(defaultOpen)
   if (!e) return null
   return (
     <div class="evidence">
       <button class="evidence-head" onClick={() => setOpen(!open)} aria-expanded={open}>
-        <span>{e.title}</span>
+        <span>
+          {e.title}
+          <span class="evidence-ref">
+            <SourceChip sources={e.sources} grading={e.grading} />
+          </span>
+        </span>
         <span class="muted">{open ? '−' : '+'}</span>
       </button>
       {open ? (
