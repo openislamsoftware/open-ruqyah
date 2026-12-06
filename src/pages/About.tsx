@@ -1,6 +1,7 @@
 import { content } from '../lib/content'
 import { APP_VERSION, REPO_URL } from '../config'
 import { SuggestLink } from '../components/Suggest'
+import { ContactCard } from './Faq'
 import { ChevronLeft, External } from '../components/Icons'
 
 export const DISCLAIMER = [
@@ -21,7 +22,7 @@ export function About() {
         <h1>About</h1>
         <p class="lede">
           A free, open-source app for learning and performing ruqyah shar'iyyah on yourself, using the Qur'an and the
-          authentic Sunnah. No ads, no accounts, no tracking, no paid features, ever. Everything stays on your device.
+          authentic Sunnah. No ads, no tracking, no paid features, ever. Everything stays on your device. You only need an account if you want to ask a question in the app.
         </p>
       </header>
 
@@ -122,6 +123,7 @@ export function About() {
           Source code <External />
         </a>
       </p>
+      <ContactCard />
       <SuggestLink page="about" />
     </div>
   )

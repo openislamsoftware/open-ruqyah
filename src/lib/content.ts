@@ -27,6 +27,7 @@ export interface Evidence {
 export interface Collection { id: string; title: string; description?: string; items: string[] }
 export interface GuideStep { id: string; title: string; html: string; items: string[]; repeat?: string }
 export interface Article { slug: string; title: string; summary: string; order: number; review: Review; evidence: string[]; html: string }
+export interface FaqItem { id: string; question: string; html: string; evidence: string[] }
 export interface Reciter { id: string; name: string; baseUrl: string; bitrate: string; source: string }
 export interface Reviewer { id: string; name: string; credentials?: string; link?: string }
 
@@ -41,6 +42,7 @@ interface Content {
   collections: Collection[]
   guide: { title: string; intro: string; review: Review; steps: GuideStep[] }
   articles: Article[]
+  faq: { title: string; intro: string; review: Review; questions: FaqItem[] }
   reciters: Reciter[]
   audioManifest: Record<string, Record<string, number>>
   reviewers: Reviewer[]
@@ -82,6 +84,8 @@ export function allPages(): [string, string][] {
     ...content.guide.steps.map((s, i): [string, string] => [`guide/${s.id}`, `Guide step ${i + 1}: ${s.title}`]),
     ['learn', 'Learn: list of lessons'],
     ...content.articles.map((a): [string, string] => [`learn/${a.slug}`, `Lesson: ${a.title}`]),
+    ['faq', 'Common questions: overview or a new question'],
+    ...content.faq.questions.map((q): [string, string] => [`faq/${q.id}`, `Question: ${q.question}`]),
     ['about', 'About, sources and licences'],
     ['new', 'Something new (not on any page yet)'],
   ]

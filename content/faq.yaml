@@ -1,0 +1,169 @@
+# Common questions. Each answer must only repeat what the app already says
+# elsewhere (evidence.yaml, the guide, the library), with the same citations,
+# and list the evidence entries it relies on. Links to other pages use the
+# app's own addresses: #/guide/<step>, #/learn/<slug>, #/dua/<id>, #/quran/<id>.
+# Ids are part of each question's address, so do not rename them casually.
+
+title: Common questions
+intro: >-
+  Short answers to what people ask most about ruqyah, each with its sources. If your question
+  is not here, ask in the app or write to us.
+review: { status: source-checked }
+
+questions:
+  - id: do-it-yourself
+    question: Can I do ruqyah on myself, or do I need a raqi?
+    answer: |
+      You can do it yourself. The Prophet ﷺ recited the Mu'awwidhat over himself when he was ill
+      and blew lightly (Bukhari 5016), and did the same every night at bedtime (Bukhari 5017).
+      Al-Nawawi reports that Imam Malik did ruqyah on himself (*Sharh Muslim* 14/182), and Ibn
+      'Uthaymin says there is no harm in it (*Majmu' Fatawa* 17/466). Your own sincere
+      supplication is not less effective because you are not a "specialist".
+
+      The [guided self-ruqyah](#/guide) walks you through it step by step.
+    evidence: [ibn-uthaymin-self-ruqyah, hadith-muawwidhat]
+
+  - id: what-to-recite
+    question: What should I recite?
+    answer: |
+      Start with what the Sunnah names:
+
+      - **Al-Fatihah.** The Prophet ﷺ approved a Companion's ruqyah with it: "How did you know
+        it is a ruqyah?" (Bukhari 2276, Muslim 2201).
+      - **Ayat al-Kursi** at bedtime (Bukhari 2311, 5010) and **the last two verses of
+        al-Baqarah** at night: "they will suffice him" (Bukhari 5009, Muslim 808).
+      - **Al-Ikhlas, al-Falaq and an-Nas**, blown into the palms and wiped over the body
+        (Bukhari 5017).
+      - **The supplications the Prophet ﷺ taught** for cure, in the [Ruqyah](#/) tab.
+
+      No special objects, candles, written charms or times are required.
+    evidence: [hadith-fatihah-ruqyah, hadith-ayat-al-kursi, hadith-baqarah-end, hadith-muawwidhat]
+
+  - id: is-it-allowed
+    question: Is ruqyah allowed, and what makes it permissible?
+    answer: |
+      Yes. "There is no harm in ruqyah as long as it contains no shirk" (Muslim 2200). Ibn Hajar
+      reports that the scholars agree ruqyah is permissible when three conditions come together
+      (*Fath al-Bari* 10/195):
+
+      1. It is with the speech of Allah, or His names and attributes.
+      2. It is in Arabic, or in another language whose meaning is known.
+      3. One believes it has no effect by itself, only through Allah.
+
+      Read more in [What ruqyah shar'iyyah is](#/learn/what-is-ruqyah).
+    evidence: [muslim-no-harm-without-shirk, ibn-hajar-three-conditions]
+
+  - id: do-i-have-sihr
+    question: Can the app, or a raqi, tell me if I have sihr, the evil eye or jinn?
+    answer: |
+      This app does not diagnose. Many symptoms that people online attribute to the evil eye,
+      sihr or jinn (tiredness, poor sleep, headaches, low mood, anxiety, family conflict) have
+      common medical and psychological causes, and a symptom list cannot tell you what is
+      happening to you.
+
+      Be wary of anyone who claims to know hidden matters, such as who did sihr to you or where
+      it is buried: "Whoever goes to a fortune-teller and asks him about anything, no prayer of
+      his is accepted for forty nights" (Muslim 2230).
+
+      You do not need to know or suspect anything to recite the Qur'an over yourself. See
+      [Ruqyah and medical care](#/learn/ruqyah-and-medicine).
+    evidence: [muslim-arraf]
+
+  - id: medicine
+    question: Should I stop my medicine or therapy while doing ruqyah?
+    answer: |
+      No. Medicine and ruqyah are not alternatives, and a Muslim can use both. "Allah has not
+      sent down any disease except that He has also sent down a cure for it" (Bukhari 5678), and
+      the Prophet ﷺ said "Seek treatment" (Abu Dawud 3855; at-Tirmidhi 2038 graded it hasan
+      sahih).
+
+      Keep seeing your doctor, keep taking prescribed treatment, and speak to a mental health
+      professional for low mood, anxiety or trauma.
+    evidence: [bukhari-every-disease-cure, hadith-seek-treatment]
+
+  - id: strong-reaction
+    question: What do I do if someone shakes, shouts or faints during ruqyah?
+    answer: |
+      Stay calm, keep reciting, and seek refuge in Allah. A reaction is not a diagnosis:
+      seizures and loss of control can have bodily causes (Ibn Hajar, *Fath al-Bari* 10/114).
+      Never hit, choke or hold anyone down by force.
+
+      **Stop and call your local emergency number** if someone faints and does not come round,
+      has a seizure lasting more than five minutes, struggles to breathe, is injured, becomes
+      violent or confused, or talks of harming themselves.
+
+      The full step, with its sources, is
+      [If something happens during ruqyah](#/guide/if-something-happens).
+    evidence: [hadith-seek-treatment]
+
+  - id: talk-to-jinn
+    question: Should I talk to the jinn, or ask it who did the sihr?
+    answer: |
+      No. Do not ask it about anything unseen and do not accuse anyone because of what it says.
+      The Permanent Committee rules that such reports may be lies and must not be believed
+      (*Fatawa*, 2nd coll., 1/92-93), and that seeking help from jinn in anything is shirk,
+      because seeking help is worship due to Allah alone (fatwa 16171).
+
+      You do not need to talk to it. The Prophet ﷺ said "Get out, enemy of Allah" (Ibn Majah
+      3548, sahih per al-Busiri and al-Albani), and al-Albani advised saying nothing beyond that
+      (*al-Silsilah al-Sahihah* 6/1010).
+    evidence: [lajnah-no-help-from-jinn, muslim-arraf]
+
+  - id: aamils
+    question: Can I go to an aamil?
+    answer: |
+      Scholars differ. Some Deobandi muftis allow going to an aamil who claims jinn helpers on
+      strict conditions: no shirk, no asking the jinn about the unseen, and no belief that the
+      aamil is the real cause of the cure (Darul Uloom Deoband; Jamia Banuri Town). Others forbid
+      using jinn outright (Darul Ifta Birmingham; the Permanent Committee, fatwa 16171), and
+      Banuri Town itself advises trying not to go to aamils at all.
+
+      Our advice: stick to the authentic ruqyah of the Qur'an and Sunnah, which you can do
+      yourself, and avoid aamils. See the
+      [warning signs in a practitioner](#/learn/misconceptions).
+    evidence: [lajnah-no-help-from-jinn]
+
+  - id: amulets
+    question: Are amulets (ta'wiz) allowed if they only contain Qur'an?
+    answer: |
+      Ibn Mas'ud narrated: "Indeed ruqa, amulets and love charms are shirk" (Abu Dawud 3883).
+      Some scholars, such as Anwar Shah Kashmiri, permit an amulet containing only Qur'an or
+      authentic words, while others forbid all amulets, as Ibn Mas'ud did.
+
+      Our advice: stick to what is authentic, recite it yourself, and avoid amulets. Recitation
+      is what the Prophet ﷺ did and taught.
+    evidence: [abudawud-ruqa-tamaim-shirk]
+
+  - id: sihr-verses
+    question: What should I recite for sihr?
+    answer: |
+      Classical scholars name Ayat al-Kursi and the surahs that begin with "Qul" (Ibn Hajar,
+      *Fath al-Bari* 10/233; Ibn Kathir on 2:102). Shaykh Ibn Baz adds the verses about Musa and
+      the magicians in al-A'raf, Yunus and Ta-Ha, and describes reciting into water with seven
+      crushed green lote (*sidr*) leaves (*Majmu' Fatawa* 3/279-280).
+
+      The Musa verses are optional, and you do not need to suspect sihr to recite the Qur'an.
+      See [Optional: verses recited for sihr](#/guide/sihr-verses).
+    evidence: [ibn-baz-sihr-treatment]
+
+  - id: payment
+    question: Is it allowed to pay someone for ruqyah?
+    answer: |
+      In principle, yes. The Prophet ﷺ approved Companions accepting sheep for a ruqyah with
+      al-Fatihah: "The most deserving thing for which you take a wage is the Book of Allah"
+      (Bukhari 5737). Scholars also warn against exploiting people or turning ruqyah into a
+      trade.
+
+      Be cautious of anyone who demands large or open-ended payments or keeps you dependent with
+      endless sessions. Nobody answering in this app will ever ask you for money.
+    evidence: [bukhari-wage-for-ruqyah]
+
+  - id: asking-others
+    question: Is it wrong to ask someone else to do ruqyah for me?
+    answer: |
+      It is permitted. The 70,000 who enter Paradise without reckoning are described as those who
+      "do not ask for ruqyah" (Bukhari 5705). Ibn Taymiyyah explains that this praises not
+      *asking others* to recite over you, as a higher level of reliance on Allah; performing
+      ruqyah on yourself or others is good, and the Prophet ﷺ did both (*Qa'idah Jalilah*,
+      pp. 57-58).
+    evidence: [ibn-taymiyyah-la-yastarqun]

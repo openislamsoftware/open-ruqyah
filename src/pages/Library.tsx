@@ -11,6 +11,16 @@ export function Library() {
         <h1>Learn</h1>
         <p class="lede">Short lessons on ruqyah from the Qur'an, the Sunnah and the scholars.</p>
       </header>
+      <nav class="group" aria-label="Questions">
+        <a class="group-row" href="#/faq">
+          <span class="row-text">
+            <h3>Common questions</h3>
+            <p class="muted">Short answers, with sources, to what people ask most.</p>
+          </span>
+          <ChevronRight />
+        </a>
+      </nav>
+      <h2 class="section-title">Lessons</h2>
       <div class="group">
         {content.articles.map((a) => (
           <a class="group-row" href={`#/learn/${a.slug}`} key={a.slug}>

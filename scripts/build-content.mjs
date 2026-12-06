@@ -230,6 +230,35 @@ for (const f of articleFiles) {
 }
 articles.sort((a, b) => a.order - b.order)
 
+// ---------- common questions ----------
+const faq = await readYaml('faq.yaml')
+req(faq, 'title', 'faq'); req(faq, 'intro', 'faq')
+checkReview(faq.review, 'faq', reviewers)
+const faqIds = new Set()
+const linkOk = (href) => {
+  if (!href.startsWith('#/')) return /^https:\/\//.test(href)
+  const [section, id] = href.slice(2).split('/')
+  if (section === '' || (section === 'guide' && !id) || section === 'ask') return true
+  if (section === 'guide') return stepIds.has(id)
+  if (section === 'learn') return !id || articleFiles.includes(`${id}.md`)
+  if (section === 'dua' || section === 'quran') return ids.has(id)
+  if (section === 'faq') return !id || faq.questions.some((q) => q.id === id)
+  return false
+}
+for (const q of faq.questions ?? []) {
+  const where = `faq/${q.id}`
+  req(q, 'id', where); req(q, 'question', where); req(q, 'answer', where)
+  if (!/^[a-z0-9-]+$/.test(q.id ?? '')) fail(where, 'id must be lowercase letters, digits and dashes')
+  if (faqIds.has(q.id)) fail(where, 'duplicate id')
+  faqIds.add(q.id)
+  if (!Array.isArray(q.evidence) || q.evidence.length === 0) fail(where, 'needs evidence (ids from evidence.yaml)')
+  for (const ev of q.evidence ?? []) if (!evidence[ev]) fail(where, `unknown evidence "${ev}"`)
+  for (const [, href] of (q.answer ?? '').matchAll(/\]\(([^)]+)\)/g)) if (!linkOk(href)) fail(where, `broken link "${href}"`)
+  lintText(q.answer ?? '', where)
+  q.html = marked.parse(q.answer ?? '')
+  delete q.answer
+}
+
 // ---------- audio ----------
 const reciters = await readYaml('reciters.yaml')
 const audioManifest = JSON.parse(await readFile(join(vendor, 'audio-manifest.json'), 'utf8'))
@@ -259,6 +288,7 @@ const out = {
   collections,
   guide,
   articles,
+  faq,
   reciters,
   audioManifest,
   reviewers: reviewersList,

@@ -56,6 +56,14 @@ The app is for Muslims of every school, so it gives:
 - When a point is the project's own practical guidance, say so.
 - Keep lessons short.
 
+## Common questions
+
+`content/faq.yaml` holds short answers to common questions. An answer may only repeat what the
+app already says elsewhere (evidence entries, guide steps and lessons), with the same
+citations, and must list the evidence entries it relies on. Disagreement among scholars is
+stated as it is in the lesson it comes from. Links to other pages are checked when the content
+is built.
+
 ## What the project does not accept
 
 - Symptom checklists, "signs you are affected", or anything that diagnoses possession, sihr or

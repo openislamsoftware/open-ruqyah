@@ -5,7 +5,7 @@ the Qur'an and the authentic Sunnah.
 
 **Use it:** https://openislamsoftware.github.io/open-ruqyah/ (on a phone, add it to your home screen to install it)
 
-- **Free forever.** No ads, subscriptions, premium features, accounts, tracking or analytics.
+- **Free forever.** No ads, subscriptions, premium features, tracking or analytics. An account is only needed to ask a question in the app.
 - **Offline first.** After the first visit, everything works without internet. Recitation
   audio is optional and is downloaded only when you ask.
 - **Referenced.** Every passage and supplication shows its source, its grading and who graded

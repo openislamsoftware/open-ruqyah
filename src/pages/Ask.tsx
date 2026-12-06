@@ -270,6 +270,13 @@ function AskHome() {
           </span>
           <ChevronRight />
         </a>
+        <a class="group-row" href="#/faq">
+          <span class="row-text">
+            <h3>Common questions</h3>
+            <p class="muted">Short answers, with sources, to what people ask most.</p>
+          </span>
+          <ChevronRight />
+        </a>
         <a class="group-row" href="#/ask/faq">
           <span class="row-text">
             <h3>Questions others have asked</h3>

@@ -9,7 +9,7 @@ export const APP_VERSION = __APP_VERSION__
  * in and get replies by email, and used for content suggestions from people
  * without a GitHub account. Leave empty to hide the email options.
  */
-export const CONTACT_EMAIL = ''
+export const CONTACT_EMAIL = 'openruqyahadmin@gmail.com'
 
 /**
  * The PocketBase server behind "Ask a question" (see server/README.md). Leave

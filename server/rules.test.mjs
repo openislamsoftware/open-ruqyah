@@ -3,7 +3,9 @@ const URL = process.env.PB || 'http://127.0.0.1:8099'
 let pass = 0, fail = 0
 const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)) }
 const denied = async (p, m) => { try { await p; ok(false, m + ' (allowed)') } catch (e) { ok(true, m) } }
-const su = new PocketBase(URL); const [suEmail, suPass] = (process.env.PB_SU || 'root@local.test:testpass1234').split(':'); await su.collection('_superusers').authWithPassword(suEmail, suPass)
+const [suEmail, suPass] = (process.env.PB_SU ?? '').split(':')
+if (!suEmail || !suPass) throw new Error("Set PB_SU='email:password' for a superuser on a throwaway server")
+const su = new PocketBase(URL); await su.collection('_superusers').authWithPassword(suEmail, suPass)
 const mk = async (email, name) => {
   const pb = new PocketBase(URL)
   const u = await pb.collection('users').create({ email, password: 'password123', passwordConfirm: 'password123', name, role: 'admin' })

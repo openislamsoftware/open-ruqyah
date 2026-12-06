@@ -2044,3 +2044,43 @@ input[type='range']:active::-webkit-slider-thumb {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* ---------- common questions ---------- */
+.faq-item {
+  scroll-margin-top: 1rem;
+}
+.faq-item > summary {
+  cursor: pointer;
+}
+.faq-item .prose {
+  margin-top: 0.5rem;
+}
+.faq-sources {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--hairline);
+}
+.faq-sources .evidence-line {
+  margin: 0;
+}
+.contact-card {
+  display: grid;
+  gap: 0.6rem;
+}
+.contact-card h2 {
+  margin: 0;
+}
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.contact-actions .btn {
+  overflow-wrap: anywhere;
+}
+.faq-item > summary::after {
+  flex-shrink: 0;
+  margin-left: auto;
+}
