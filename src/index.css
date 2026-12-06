@@ -315,8 +315,8 @@ main {
   position: relative;
   pointer-events: auto;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  width: min(100%, 23.5rem);
+  grid-template-columns: repeat(var(--tabs, 4), 1fr);
+  width: min(100%, 27rem);
   height: var(--tabbar-h);
   padding: 5px;
   border-radius: 999px;
@@ -330,7 +330,7 @@ main {
   top: 5px;
   bottom: 5px;
   left: 5px;
-  width: calc((100% - 10px) / 4);
+  width: calc((100% - 10px) / var(--tabs, 4));
   border-radius: 999px;
   background: var(--tint);
   transform: translateX(calc(var(--tab-i, 0) * 100%));
@@ -1254,6 +1254,8 @@ details[open] summary::after {
 }
 .field input[type='text'],
 .field input[type='url'],
+.field input[type='email'],
+.field input[type='password'],
 .field select,
 .field textarea {
   width: 100%;
@@ -1883,4 +1885,162 @@ input[type='range']:active::-webkit-slider-thumb {
   gap: 0.25rem;
   min-height: 32px;
   text-decoration: none;
+}
+
+/* ---------- ask a question ---------- */
+.ask-points {
+  margin: 0 0 1.25rem;
+  padding: 0.9rem 1rem 0.9rem 2rem;
+  border-radius: var(--r-group);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  line-height: 1.5;
+}
+.ask-points li + li {
+  margin-top: 0.45rem;
+}
+.crisis {
+  margin: 0.75rem 0 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--r-group);
+  background: var(--amber-bg);
+  color: var(--amber-text);
+  line-height: 1.5;
+}
+.segmented {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  margin: 0 0 1rem;
+  border-radius: 12px;
+  background: var(--surface-2);
+  overflow-x: auto;
+}
+.segmented > * {
+  flex: 1;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: 9px;
+  background: none;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.segmented > .on {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-card);
+}
+.status {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+.status-open {
+  background: var(--amber-bg);
+  color: var(--amber-text);
+}
+.status-answered {
+  background: var(--green-bg);
+  color: var(--green-text);
+}
+.thread-title {
+  font-size: 1.6rem;
+}
+.staff-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+}
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0.5rem 0 1rem;
+}
+.msg {
+  max-width: 92%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 18px 18px 18px 6px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+.msg-mine {
+  align-self: flex-end;
+  border-radius: 18px 18px 6px 18px;
+  background: var(--tint);
+}
+.msg-who {
+  margin: 0 0 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.msg-role {
+  color: var(--primary);
+}
+.msg-body {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--font-serif);
+  line-height: 1.55;
+}
+.reply-box {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.reply-box textarea {
+  width: 100%;
+}
+.faq {
+  display: grid;
+  gap: 0.5rem;
+}
+.faq-item {
+  padding: 0.25rem 1rem 0.75rem;
+  border-radius: var(--r-group);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+.faq-item > summary {
+  min-height: 44px;
+  padding-top: 0.6rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.btn-danger {
+  background: var(--error);
+  color: #fff;
+}
+.link-btn {
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--primary);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }

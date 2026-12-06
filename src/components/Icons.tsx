@@ -92,6 +92,12 @@ export const BookIcon = ({ size = 24 }: P) => (
     <path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.2.4 8 1.7 1.8-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.2.4-8 1.7zM12 6.5v13" />
   </Svg>
 )
+export const AskIcon = ({ size = 24 }: P) => (
+  <Svg size={size}>
+    <path d="M4.5 6.8A2.8 2.8 0 0 1 7.3 4h9.4a2.8 2.8 0 0 1 2.8 2.8v6.4a2.8 2.8 0 0 1-2.8 2.8H11l-4.2 3.4V16h.1-.6a2.8 2.8 0 0 1-2.8-2.8z" />
+    <path d="M9.8 8.6a2.3 2.3 0 0 1 4.4.9c0 1.5-2.2 1.8-2.2 3M12 14.6h.01" />
+  </Svg>
+)
 export const MoreIcon = ({ size = 24 }: P) => (
   <Svg size={size}>
     <circle cx="12" cy="12" r="8.5" />
