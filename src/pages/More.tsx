@@ -77,7 +77,7 @@ export function More() {
         <h2>Reading</h2>
         <label class="field">
           <span>
-            Arabic text size <span class="muted small">({Math.round(s.arabicSize * 100) / 100}×)</span>
+            Arabic text size <span class="muted small">({Math.round((s.arabicSize / 1.9) * 100)}%)</span>
           </span>
           <input
             type="range"
