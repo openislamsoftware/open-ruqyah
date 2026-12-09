@@ -1,0 +1,17 @@
+id: dua-intimacy
+title: Before intimacy with your spouse
+arabic: بِاسْمِ اللهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا
+transliteration: Bismillah, Allahumma jannibnash-shaytana wa jannibish-shaytana ma razaqtana.
+translation: >-
+  In the name of Allah. O Allah, keep Shaytan away from us, and keep Shaytan away from what You
+  provide us.
+instructions: Say it before intimacy with your spouse.
+context: >-
+  Ibn 'Abbas reports that the Prophet ﷺ said that if a man says this when he intends to go to
+  his wife, and a child is decreed for them, Shaytan will never harm that child.
+sources:
+  - { collection: Sahih al-Bukhari, number: "141", url: "https://shamela.ws/book/1681/254" }
+  - { collection: Sahih Muslim, number: "1434", url: "https://shamela.ws/book/711/4186" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+tags: [protection]
+review: { status: source-checked }

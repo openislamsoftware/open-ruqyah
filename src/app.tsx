@@ -4,7 +4,8 @@ import { content } from './lib/content'
 import { load, save, useSettings } from './lib/storage'
 import { Home } from './pages/Home'
 import { CollectionPage, DuaPage, PassagePage } from './pages/Items'
-import { GuideIndex, GuideStep } from './pages/Guide'
+import { GuideIndex, GuideStep, ProgrammeIndex, ProgrammeStep } from './pages/Guide'
+import { BooksPage } from './pages/Books'
 import { ArticlePage, Library } from './pages/Library'
 import { More } from './pages/More'
 import { Contribute } from './pages/Contribute'
@@ -18,8 +19,8 @@ import { LazyAsk } from './pages/LazyAsk'
 
 const TABS = [
   { href: '#/', label: 'Ruqyah', match: ['', 'c', 'quran', 'dua'], Icon: StarMark },
-  { href: '#/guide', label: 'Guide', match: ['guide'], Icon: StepsIcon },
-  { href: '#/learn', label: 'Learn', match: ['learn', 'faq'], Icon: BookIcon },
+  { href: '#/guide', label: 'Guide', match: ['guide', 'programme'], Icon: StepsIcon },
+  { href: '#/learn', label: 'Learn', match: ['learn', 'faq', 'books'], Icon: BookIcon },
   ...(API_URL ? [{ href: '#/ask', label: 'Ask', match: ['ask'], Icon: AskIcon }] : []),
   { href: '#/more', label: 'More', match: ['more', 'contribute', 'about'], Icon: MoreIcon },
 ]
@@ -82,6 +83,10 @@ function Page() {
       return <DuaPage id={b} />
     case 'guide':
       return b ? <GuideStep id={b} /> : <GuideIndex />
+    case 'programme':
+      return b ? <ProgrammeStep id={b} /> : <ProgrammeIndex />
+    case 'books':
+      return <BooksPage />
     case 'learn':
       return b ? <ArticlePage slug={b} /> : <Library />
     case 'more':

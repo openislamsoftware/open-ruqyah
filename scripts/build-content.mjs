@@ -211,6 +211,40 @@ for (const s of guide.steps) {
 }
 checkReview(guide.review, 'guide', reviewers)
 
+// ---------- 45-day programme (same shape as the guide, plus sources per part) ----------
+const programme = await readYaml('programme.yaml')
+for (const k of ['title', 'summary', 'intro']) req(programme, k, 'programme')
+checkReview(programme.review, 'programme', reviewers)
+const partIds = new Set()
+for (const s of programme.steps) {
+  const where = `programme/${s.id}`
+  req(s, 'id', where); req(s, 'title', where); req(s, 'body', where)
+  if (partIds.has(s.id)) fail(where, 'duplicate part id')
+  partIds.add(s.id)
+  if (!/^[a-z0-9-]+$/.test(s.id)) fail(where, 'part id must be lowercase letters, digits and dashes')
+  for (const item of s.items ?? []) if (!ids.has(item)) fail(where, `unknown item "${item}"`)
+  for (const ev of s.evidence ?? []) if (!evidence[ev]) fail(where, `unknown evidence "${ev}"`)
+  s.items = (s.items ?? []).filter((i) => included.has(i))
+  s.evidence = s.evidence ?? []
+  lintText(s.body, where)
+  s.html = marked.parse(s.body)
+  delete s.body
+}
+
+// ---------- books to learn from ----------
+const books = await readYaml('books.yaml')
+for (const k of ['title', 'intro']) req(books, k, 'books')
+checkReview(books.review, 'books', reviewers)
+for (const sec of books.sections ?? []) {
+  const where = `books/${sec.id}`
+  req(sec, 'id', where); req(sec, 'title', where)
+  if (!Array.isArray(sec.books) || !sec.books.length) fail(where, 'needs at least one book')
+  for (const b of sec.books ?? []) {
+    for (const k of ['title', 'author', 'language', 'url', 'covers']) req(b, k, `${where}/${b.title}`)
+    if (!/^https:\/\//.test(b.url ?? '')) fail(`${where}/${b.title}`, 'url must be https')
+  }
+}
+
 // ---------- library ----------
 const articleFiles = (await readdir(join(content, 'library'))).filter((f) => f.endsWith('.md')).sort()
 const articles = []
@@ -242,6 +276,8 @@ const linkOk = (href) => {
   if (section === 'guide') return stepIds.has(id)
   if (section === 'learn') return !id || articleFiles.includes(`${id}.md`)
   if (section === 'dua' || section === 'quran') return ids.has(id)
+  if (section === 'programme') return !id || partIds.has(id)
+  if (section === 'books') return true
   if (section === 'faq') return !id || faq.questions.some((q) => q.id === id)
   return false
 }
@@ -287,6 +323,8 @@ const out = {
   evidence,
   collections,
   guide,
+  programme,
+  books,
   articles,
   faq,
   reciters,

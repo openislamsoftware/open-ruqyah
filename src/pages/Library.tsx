@@ -19,6 +19,13 @@ export function Library() {
           </span>
           <ChevronRight />
         </a>
+        <a class="group-row" href="#/books">
+          <span class="row-text">
+            <h3>Books to learn from</h3>
+            <p class="muted">How to pray in each school, and books on belief.</p>
+          </span>
+          <ChevronRight />
+        </a>
       </nav>
       <h2 class="section-title">Lessons</h2>
       <div class="group">

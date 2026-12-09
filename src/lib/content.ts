@@ -25,8 +25,10 @@ export interface Evidence {
   sources: Source[]; grading?: Grading; opinions?: Opinion[]
 }
 export interface Collection { id: string; title: string; description?: string; items: string[] }
-export interface GuideStep { id: string; title: string; html: string; items: string[]; repeat?: string }
+export interface GuideStep { id: string; title: string; html: string; items: string[]; repeat?: string; evidence?: string[] }
 export interface Article { slug: string; title: string; summary: string; order: number; review: Review; evidence: string[]; html: string }
+export interface Book { title: string; title_ar?: string; author: string; died?: string; translator?: string; language: string; url: string; format?: string; covers: string; note?: string }
+export interface BookSection { id: string; title: string; note?: string; books: Book[] }
 export interface FaqItem { id: string; question: string; html: string; evidence: string[] }
 export interface Reciter { id: string; name: string; baseUrl: string; bitrate: string; source: string }
 export interface Reviewer { id: string; name: string; credentials?: string; link?: string }
@@ -41,6 +43,8 @@ interface Content {
   evidence: Record<string, Evidence>
   collections: Collection[]
   guide: { title: string; intro: string; review: Review; steps: GuideStep[] }
+  programme: { title: string; summary: string; intro: string; review: Review; steps: GuideStep[] }
+  books: { title: string; intro: string; review: Review; sections: BookSection[] }
   articles: Article[]
   faq: { title: string; intro: string; review: Review; questions: FaqItem[] }
   reciters: Reciter[]
@@ -86,6 +90,9 @@ export function allPages(): [string, string][] {
     ...content.articles.map((a): [string, string] => [`learn/${a.slug}`, `Lesson: ${a.title}`]),
     ['faq', 'Common questions: overview or a new question'],
     ...content.faq.questions.map((q): [string, string] => [`faq/${q.id}`, `Question: ${q.question}`]),
+    ['programme', '45-day programme: overview'],
+    ...content.programme.steps.map((s, i): [string, string] => [`programme/${s.id}`, `Programme part ${i + 1}: ${s.title}`]),
+    ['books', 'Books to learn from'],
     ['about', 'About, sources and licences'],
     ['new', 'Something new (not on any page yet)'],
   ]

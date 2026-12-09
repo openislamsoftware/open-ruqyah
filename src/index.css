@@ -2084,3 +2084,13 @@ input[type='range']:active::-webkit-slider-thumb {
   flex-shrink: 0;
   margin-left: auto;
 }
+
+/* ---------- books ---------- */
+.book-row .row-text > * + * {
+  margin-top: 0.15rem;
+}
+.book-ar {
+  font-family: var(--font-ar);
+  font-size: 1.05rem;
+  color: var(--muted, inherit);
+}

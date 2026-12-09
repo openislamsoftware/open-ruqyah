@@ -308,3 +308,183 @@
     - {"scholar": "Khalil Ahmad Saharanpuri", "died": "1346 AH", "era": "contemporary", "says": "Quoting Ibn Raslan: this hadith is the strongest proof that payment for ruqyah and medicine is allowed, as al-Shafi'i, Malik, Abu Hanifah and Ahmad held.", "quote": "الحديث أعظم دليل على أن يجوز الأجرة على الرقي والطب", "work": "Badhl al-Majhud (on Abu Dawud)", "ref": "11/628", "url": "https://shamela.ws/book/14601/7250"}
     - {"scholar": "Anwar Shah Kashmiri", "died": "1353 AH", "era": "contemporary", "says": "Payment for ruqyah is halal because it is not an act of worship.", "quote": "الأجرة على التعوُّذ، والرُّقْيَة، وهي حلالٌ لعدم كونها عبادةً", "work": "Fayd al-Bari", "ref": "3/515", "url": "https://shamela.ws/book/98124/1577"}
     - {"scholar": "Jamia Banuri Town, Karachi", "died": "contemporary", "era": "contemporary", "says": "Taking a reasonable fee is permissible, with conditions (no shirk, known meaning, no fraud).", "quote": "اس پر معقول معاوضہ لینا چند شرائط کے ساتھ جائز ہے", "work": "Fatwa 143908200777", "ref": "10 May 2018", "url": "https://www.banuri.edu.pk/readquestion/143908200777/10-05-2018"}
+
+# ---------- added for the 45-day programme and the longer ruqyah ----------
+
+- id: quran-is-cure
+  kind: scholar
+  title: Any part of the Qur'an may be recited as a cure
+  summary: >-
+    Allah says: "And We send down of the Qur'an that which is healing and mercy for the
+    believers" (al-Isra 17:82). Ibn al-Qayyim explains that "of" here describes the Qur'an as a
+    whole, not "some of" it: "The Qur'an is the complete cure for all diseases of the heart and
+    body, and the diseases of this world and the Hereafter." Al-Qurtubi reports that scholars
+    understood the verse as healing for hearts, and also for outward illnesses by ruqyah and
+    seeking refuge, citing Abu Sa'id's ruqyah with al-Fatihah.
+  sources:
+    - { collection: "Zad al-Ma'ad (Ibn al-Qayyim)", number: "4/322", url: "https://shamela.ws/book/21713/1833" }
+    - { collection: "Tafsir al-Qurtubi", number: "10/316", url: "https://shamela.ws/book/20855/4033" }
+
+- id: jinn-magic-evil-eye-verses
+  kind: scholar
+  title: The longer ruqyah selection
+  summary: >-
+    "The Jinn, Magic and the Evil Eye" by Dr. 'Abdullah al-Tayyar and Shaykh Sami al-Mubarak,
+    with an introduction by Shaykh Ibn Baz, lists the verses to recite after al-Fatihah, Ayat
+    al-Kursi and the end of al-Baqarah: Al 'Imran 3:1-10, al-A'raf 7:54-57 and 117-119, al-Isra
+    17:45-51, Yunus 10:79-82, Ta-Ha 20:65-69, al-Mu'minun 23:115-118, as-Saffat 37:1-18,
+    ar-Rahman 55:28-34, al-Hashr 59:21-24, al-Mulk 67:1-4 and al-Qalam 68:51-52. Its chapter on
+    protection cites Fussilat 41:36, an-Nahl 16:98-100 and al-Mu'minun 23:97-98, and its chapter
+    on sihr cites al-Baqarah 2:102.
+  sources:
+    - { collection: "The Jinn, Magic and the Evil Eye (tr. Ahsan Hanif, Al-Hidaayah, 2008)", number: "pp. 125-135", url: "https://dar-us-salam.com/english/hereafter-the-unseen/ra23-the-jinn-magic-and-the-evil-eye.html", note: "the ruqyah verses" }
+    - { collection: "The Jinn, Magic and the Evil Eye", number: "pp. 55-58", note: "seeking refuge" }
+    - { collection: "The Jinn, Magic and the Evil Eye", number: "p. 169", note: "al-Baqarah 2:102" }
+
+- id: muslim-baqarah-house
+  kind: hadith
+  title: Surat al-Baqarah in the home
+  arabic: إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ
+  summary: >-
+    "Do not make your houses graves. Shaytan flees from the house in which Surat al-Baqarah is
+    recited" (Muslim 780). And: "Recite Surat al-Baqarah, for taking it is a blessing, leaving
+    it is a regret, and al-batalah cannot withstand it" (Muslim 804). Mu'awiyah ibn Sallam, a
+    narrator in the chain, said: "It has reached me that al-batalah are the magicians."
+  sources:
+    - { collection: Sahih Muslim, number: "780", url: "https://shamela.ws/book/711/2135" }
+    - { collection: Sahih Muslim, number: "804", url: "https://shamela.ws/book/711/2197" }
+  grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+
+- id: black-seed
+  kind: hadith
+  title: Black seed
+  summary: >-
+    "In the black seed there is healing for every disease except death" (Bukhari 5688, Muslim
+    2215). Ibn Shihab, a narrator, explained that the black seed is al-shuniz.
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5688", url: "https://shamela.ws/book/1681/8513" }
+    - { collection: Sahih Muslim, number: "2215", url: "https://shamela.ws/book/711/6875" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: honey
+  kind: hadith
+  title: Honey
+  summary: >-
+    Allah says of honey: "In it is healing for people" (an-Nahl 16:69). A man told the Prophet ﷺ
+    his brother had a stomach complaint, and he said three times, "Give him honey to drink",
+    then: "Allah has spoken the truth and your brother's stomach has lied." He drank it and
+    recovered.
+  sources:
+    - { collection: Sahih al-Bukhari, number: "5684", url: "https://shamela.ws/book/1681/8506" }
+  grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+
+- id: olive-oil
+  kind: hadith
+  title: Olive oil
+  arabic: كُلُوا الزَّيْتَ وَادَّهِنُوا بِهِ؛ فَإِنَّهُ مِنْ شَجَرَةٍ مُبَارَكَةٍ
+  summary: >-
+    "Eat olive oil and anoint yourselves with it, for it comes from a blessed tree." At-Tirmidhi
+    notes that 'Abd al-Razzaq narrated it inconsistently, sometimes connected and sometimes
+    mursal; al-Hakim and al-Dhahabi graded it sahih.
+  sources:
+    - { collection: "Jami' at-Tirmidhi", number: "1851", url: "https://shamela.ws/book/7895/3239" }
+    - { collection: "Jami' at-Tirmidhi", number: "1852", url: "https://shamela.ws/book/7895/3241", note: "from Abu Usayd" }
+  grading: { grade: sahih, by: "al-Hakim, with al-Dhahabi agreeing" }
+  opinions:
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Does not grade it; notes that 'Abd al-Razzaq narrated it inconsistently.", "work": "Jami' al-Tirmidhi", "ref": "no. 1851", "url": "https://shamela.ws/book/7895/3239"}
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim; al-Dhahabi agreed.", "work": "al-Mustadrak", "ref": "no. 7142", "url": "https://shamela.ws/book/2266/7952"}
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Abu Usayd's report: its chain is sahih, and it has another supporting report; al-Dhahabi: sahih.", "work": "al-Mustadrak", "ref": "no. 3504", "url": "https://shamela.ws/book/2266/3642"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 1851", "url": "https://shamela.ws/book/1435/3211"}
+
+- id: zamzam
+  kind: hadith
+  title: Zamzam water
+  summary: >-
+    The Prophet ﷺ said of Zamzam: "It is blessed; it is food that nourishes" (Muslim 2473).
+    Al-Bazzar adds "and a healing for sickness", which al-Mundhiri graded sahih. The narration
+    "Zamzam water is for whatever it is drunk for" (Ibn Majah 3062) is hasan by its routes
+    according to Ibn al-Qayyim, al-Mundhiri and Ibn Hajar; al-Busiri weakened it.
+  sources:
+    - { collection: Sahih Muslim, number: "2473", url: "https://shamela.ws/book/711/7589" }
+    - { collection: "Musnad al-Bazzar", number: "3929", url: "https://shamela.ws/book/12981/4306", note: "\"and a healing for sickness\"" }
+    - { collection: Sunan Ibn Majah, number: "3062", url: "https://shamela.ws/book/98138/2164", note: "\"for whatever it is drunk for\"" }
+  grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+  opinions:
+    - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Al-Bazzar's addition \"and a healing for sickness\": narrated with a sahih chain.", "quote": "رواه البزار باسناد صحيح", "work": "al-Targhib wa al-Tarhib", "ref": "Zamzam", "url": "https://shamela.ws/book/13223/812"}
+    - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "\"For whatever it is drunk for\": this chain is hasan.", "quote": "وهذا إسناد حسن", "work": "al-Targhib wa al-Tarhib", "ref": "Zamzam", "url": "https://shamela.ws/book/13223/814"}
+    - {"scholar": "Ibn Qayyim al-Jawziyyah", "died": "751 AH", "era": "classical", "says": "\"For whatever it is drunk for\" is hasan; calling it sahih or fabricated both go too far.", "quote": "فالحديث إذا حسن", "work": "Zad al-Ma'ad", "ref": "4/361", "url": "https://shamela.ws/book/21713/1872"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Discusses its routes: the narrators are reliable except 'Abdullah ibn al-Mu'ammal, and it has supporting reports.", "work": "Fath al-Bari", "ref": "3/493", "url": "https://shamela.ws/book/1673/2160"}
+    - {"scholar": "al-Busiri", "died": "840 AH", "era": "classical", "says": "Weak, because of 'Abdullah ibn al-Mu'ammal.", "quote": "هذا إسناد ضعيف لضعف عبد الله بن المؤمل", "work": "Misbah al-Zujajah", "ref": "on Ibn Majah 3062", "url": "https://shamela.ws/book/1198/4197"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "\"For whatever it is drunk for\": sahih.", "work": "Sahih Sunan Ibn Majah", "ref": "no. 3062", "url": "https://shamela.ws/book/1198/4197"}
+
+- id: adhan-shaytan-flees
+  kind: hadith
+  title: Shaytan flees from the adhan
+  summary: >-
+    "When the call to prayer is made, Shaytan turns and flees so that he does not hear it"
+    (Bukhari 608, Muslim 389). In Muslim, Abu Salih told his son Suhayl, after someone unseen
+    called out to his companion: "If you hear a voice, call the adhan", citing this hadith. That
+    advice is Abu Salih's own application of the hadith.
+  sources:
+    - { collection: Sahih al-Bukhari, number: "608", url: "https://shamela.ws/book/1681/1006" }
+    - { collection: Sahih Muslim, number: "389", url: "https://shamela.ws/book/711/1026" }
+    - { collection: Sahih Muslim, number: "389", url: "https://shamela.ws/book/711/1028", note: "Abu Salih's advice" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: dua-times
+  kind: hadith
+  title: Times when du'a is answered
+  summary: >-
+    "Du'a between the adhan and the iqamah is not rejected" (Abu Dawud 521, at-Tirmidhi 212,
+    graded hasan by at-Tirmidhi). "The closest a servant is to his Lord is while he is in sujud,
+    so make much du'a" (Muslim 482). Allah descends in the last third of every night and says,
+    "Who is calling on Me, that I may answer him?" (Bukhari 1145). After the tashahhud, "let him
+    choose the supplication most pleasing to him" (Bukhari 835).
+  sources:
+    - { collection: Sunan Abi Dawud, number: "521", url: "https://shamela.ws/book/117359/521" }
+    - { collection: "Jami' at-Tirmidhi", number: "212", url: "https://shamela.ws/book/7895/371" }
+    - { collection: Sahih Muslim, number: "482", url: "https://shamela.ws/book/711/1289" }
+    - { collection: Sahih al-Bukhari, number: "1145", url: "https://shamela.ws/book/1681/1857" }
+    - { collection: Sahih al-Bukhari, number: "835", url: "https://shamela.ws/book/1681/1372" }
+  grading: { grade: hasan, by: "at-Tirmidhi (hasan) for the adhan and iqamah; the rest in al-Bukhari and Muslim" }
+  opinions:
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Du'a between the adhan and iqamah: hasan.", "quote": "حديث أنس حديث حسن", "work": "Jami' al-Tirmidhi", "ref": "no. 212", "url": "https://shamela.ws/book/7895/371"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 212", "url": "https://shamela.ws/book/1435/375"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih through other routes; this chain is weak because of Zayd al-'Ammi.", "quote": "حديث صحيح، وهذا إسناد ضعيف لضعف زيد العمي", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 521", "url": "https://shamela.ws/book/117359/521"}
+
+- id: images-angels
+  kind: hadith
+  title: Images in the home
+  summary: >-
+    "The angels do not enter a house in which there is a dog or an image" (Bukhari 3225, Muslim
+    2106). Scholars differ over whether photographs fall under this.
+  sources:
+    - { collection: Sahih al-Bukhari, number: "3225", url: "https://shamela.ws/book/1681/5073" }
+    - { collection: Sahih Muslim, number: "2106", url: "https://shamela.ws/book/711/6571" }
+  grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+
+- id: ruqyah-into-water
+  kind: scholar
+  title: Reciting into water and oil
+  summary: >-
+    Imam Ahmad's son Salih reported that when he was ill, his father would take a cup of water,
+    recite over it, and tell him to drink from it and wash his face and hands; his son 'Abdullah
+    saw him recite into water, drink it and pour some over himself (Ibn Muflih). Shaykh Ibn Baz:
+    "There is no harm in reciting into water and oil in treating the sick, the bewitched and the
+    insane, but reciting over the sick person directly while blowing on him is better."
+  sources:
+    - { collection: "al-Adab al-Shar'iyyah (Ibn Muflih)", number: "2/456", url: "https://shamela.ws/book/21582/908" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "9/409", url: "https://shamela.ws/book/21537/4622" }
+
+- id: ibn-baz-congregation
+  kind: scholar
+  title: Prayer in congregation, and praying behind an imam
+  summary: >-
+    Shaykh Ibn Baz held that men must pray in congregation in the mosque. On the imam, he held
+    that prayer behind an innovator is valid as long as the innovation does not amount to
+    disbelief, and that one may not pray behind someone who calls on other than Allah (such as
+    "Help us, O Jilani"); if no other imam is found, pray at home.
+  sources:
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "30/103-105", url: "https://shamela.ws/book/21537/15907" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "12/118", url: "https://shamela.ws/book/21537/6159", note: "behind an innovator" }
+    - { collection: "Majmu' Fatawa Ibn Baz", number: "12/110", url: "https://shamela.ws/book/21537/6148", note: "behind one who calls on other than Allah" }

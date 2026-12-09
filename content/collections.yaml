@@ -25,3 +25,25 @@
   title: Daily protection
   description: Morning, evening and bedtime words of protection, including for children.
   items: [bismillah-alladhi-la-yadurru, audhu-bi-kalimatillah, ayat-al-kursi, baqarah-end, al-ikhlas, al-falaq, an-nas, uidhukuma]
+
+- id: longer
+  title: Longer ruqyah
+  description: >-
+    A fuller session: the core surahs, then the verses recited after them in The Jinn, Magic
+    and the Evil Eye.
+  items: [al-fatihah, ayat-al-kursi, baqarah-end, al-imran-1-10, araf-54-57, isra-45-51, araf-117-119, yunus-79-82, taha-65-69, muminun-115-118, saffat-1-18, rahman-28-34, hashr-21-24, mulk-1-4, qalam-51-52, al-ikhlas, al-falaq, an-nas]
+
+- id: jinn
+  title: Verses about jinn and sihr
+  description: Verses about the jinn, sihr and the weakness of Shaytan's plot, often recited in ruqyah.
+  items: [jinn-1-9, ahqaf-29-32, rahman-28-34, baqarah-102, baqarah-163-164, isra-70, nisa-76]
+
+- id: refuge
+  title: Seeking refuge
+  description: Verses and supplications for seeking refuge in Allah from Shaytan.
+  items: [fussilat-36, nahl-98-100, muminun-97-98, audhu-bi-kalimatillah, audhu-min-ghadabihi]
+
+- id: daily-worship
+  title: Daily worship
+  description: Forgiveness, remembrance and everyday supplications from the 45-day programme.
+  items: [sayyid-al-istighfar, tahlil-100, ayat-al-kursi, dua-toilet, dua-intimacy]

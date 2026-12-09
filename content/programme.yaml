@@ -1,0 +1,371 @@
+# The Open Ruqyah 45-day programme. Same shape as guide.yaml: each part has an id
+# (part of its page address), a title, a Markdown body, optional `items` (passages
+# or duas shown inline) and optional `evidence` (ids from evidence.yaml).
+#
+# This is practical advice from experienced raqis as well as the Sunnah. Anything
+# that is not from the Qur'an or an authentic hadith is marked *Programme advice*,
+# and safety notes are added where a step carries a medical risk.
+
+title: The 45-day ruqyah programme
+summary: A daily plan for at least 45 days, with what to recite, what to use and what to avoid.
+intro: >-
+  A daily programme for at least 45 days from Open Ruqyah. It joins the Qur'an and Sunnah
+  with practical advice from experienced raqis. Points marked "Programme advice" are that
+  practical advice, not rulings from the Qur'an or a hadith. This app does not diagnose:
+  keep seeing your doctor while you follow it.
+review: { status: source-checked }
+
+steps:
+  - id: foundation
+    title: Before you start
+    body: |
+      Build a strong foundation in your faith and daily practice first.
+
+      ### Strengthen your belief (aqeedah)
+
+      - Sound belief is the most important foundation. Learn it from a trusted book: the
+        [Books to learn from](#/books) page links to *al-'Aqidah al-Tahawiyyah*, accepted by
+        every Sunni school, and *Kitab al-Tawhid* by Shaykh Muhammad ibn 'Abd al-Wahhab.
+      - Avoid ta'wiz (amulets), charms, talismans and anything connected to them. Ibn Mas'ud
+        narrated: "Indeed ruqa, amulets and love charms are shirk" (Abu Dawud 3883).
+      - Avoid shrines (dargahs) and every practice that involves shirk.
+      - Avoid aamils. Seeking help from jinn is shirk (Permanent Committee, fatwa 16171).
+      - Do not rely on wazifas in place of the Qur'an and the authentic Sunnah. *Programme
+        advice.*
+
+      ### Live as a practising Muslim
+
+      - Pray all five daily prayers on time.
+      - Learn to pray according to the authentic Sunnah. See [Books to learn from](#/books)
+        for a prayer guide from your school.
+      - Observe hijab and modesty, lower your gaze and keep appropriate conduct (an-Nur
+        24:30-31).
+      - Stay away from everything haram.
+
+      ### Keep your home suitable
+
+      - Avoid music and films. *Programme advice.*
+      - Avoid pictures and objects of human figures, such as dolls, paintings and
+        photographs. The Prophet ﷺ said angels do not enter a house with images (Bukhari
+        3225, Muslim 2106); scholars differ over photographs. *Programme advice.*
+      - Do not keep pictures or objects of the Ka'bah or "Jannati Darwazah". *Programme
+        advice.*
+      - Avoid hanging Qur'anic verses only as decoration when nobody recites or engages with
+        them. *Programme advice.*
+    evidence: [abudawud-ruqa-tamaim-shirk, lajnah-no-help-from-jinn, images-angels]
+
+  - id: daily
+    title: Your daily worship
+    body: |
+      Make repentance, worship and remembrance of Allah part of every day.
+
+      ### Repentance and seeking forgiveness
+
+      - Seeking forgiveness from Allah is of the utmost importance. Make sincere tawbah for
+        your sins.
+      - Recite *Sayyid al-Istighfar* as often as you can through the day (below).
+
+      ### Tahajjud and du'a
+
+      - Try to pray tahajjud regularly. Allah descends in the last third of every night and
+        says: "Who is calling on Me, that I may answer him?" (Bukhari 1145).
+      - Make sincere du'a in sujud: "The closest a servant is to his Lord is while he is in
+        sujud, so make much du'a" (Muslim 482).
+      - Ask Allah for healing, forgiveness, protection and relief.
+
+      ### Surat al-Baqarah
+
+      - Recite the whole of Surat al-Baqarah at least once every three days; once a day is
+        better. *Programme advice* for how often.
+      - "Shaytan flees from the house in which Surat al-Baqarah is recited" (Muslim 780), and
+        "al-batalah cannot withstand it" (Muslim 804). A narrator of the hadith explained
+        al-batalah as the magicians.
+
+      ### Morning and evening adhkar
+
+      - Recite the complete morning and evening adhkar every day. They are for protection and
+        stay part of your routine; they are not the ruqyah treatment itself. See
+        [Daily protection](#/c/protection).
+      - Pay particular attention to *La ilaha illallahu wahdahu la sharika lah...* (below):
+        whoever says it 100 times in a day has protection from Shaytan that day until evening
+        (Bukhari 3293, Muslim 2691). The programme says it 100 times twice a day, after Fajr
+        and after Maghrib. *Programme advice* for the timing.
+      - Recite Ayat al-Kursi before sleeping, for protection through the night (Bukhari 5010).
+    items: [sayyid-al-istighfar, tahlil-100, ayat-al-kursi]
+    evidence: [muslim-baqarah-house, hadith-ayat-al-kursi]
+
+  - id: treatment
+    title: Your daily ruqyah
+    body: |
+      ### Recite every day
+
+      - Recite the ruqyah at least once every day: follow the [guided self-ruqyah](#/guide)
+        or the [longer ruqyah](#/c/longer) collection.
+      - Recite, blow into your hands and wipe them over your body, as the Prophet ﷺ did
+        (Bukhari 5017).
+      - If you cannot do ruqyah on yourself, a family member may do it for you.
+      - Keep going consistently.
+
+      ### Ruqyah water
+
+      Recite the verses over water and blow into it. Imam Ahmad recited into water for his sick
+      son, and Shaykh Ibn Baz said there is no harm in reciting into water and oil, though
+      reciting directly over the person is better.
+
+      - Blow into the water at regular intervals, or after every few verses. *Programme
+        advice.*
+      - Drink from it through the day, and also use it for bathing. *Programme advice.*
+
+      ### Other things you can recite over
+
+      If you can afford them and they are easy to find, you can also recite over and use:
+
+      - **Olive oil.** "Eat olive oil and anoint yourselves with it, for it comes from a blessed
+        tree" (at-Tirmidhi 1851).
+      - **Black seed oil (kalonji).** "In the black seed there is healing for every disease
+        except death" (Bukhari 5688, Muslim 2215).
+      - **Honey.** "In it is healing for people" (an-Nahl 16:69; see Bukhari 5684).
+      - **Black seeds.**
+
+      **Using the oil.** Choose whichever oil is cheaper and easier to find. Recite over it and
+      blow into it, then apply it where you feel pain. You may keep reciting while you apply
+      it. *Programme advice.*
+
+      ### Honey and black seed drink
+
+      Mix 2 tablespoons of honey and a pinch of black seeds into 250 ml of water, and drink it
+      three times a day. *Programme advice.*
+
+      ### Zamzam water
+
+      If you have Zamzam water, drink it with the intention of healing. There is no need to
+      blow ruqyah into Zamzam water. *Programme advice.* The Prophet ﷺ said of Zamzam: "It is
+      blessed; it is food that nourishes" (Muslim 2473), and in al-Bazzar's narration, "and a
+      healing for sickness".
+
+      ### Bathing with sidr leaves
+
+      1. Take 21 sidr (lote tree) leaves and crush them.
+      2. Add them to ruqyah water.
+      3. Drink three large sips.
+      4. Pour the rest into the bucket you will bathe with, and add more water.
+      5. Bathe as usual with it.
+
+      *Programme advice.* Shaykh Ibn Baz described seven green sidr leaves, drinking three
+      times and bathing with the rest (*Majmu' Fatawa* 3/279-280).
+
+      ### Musk
+
+      If you can afford musk, you may use it during ruqyah and let the person receiving ruqyah
+      smell it. *Programme advice.*
+
+      ### Around the house
+
+      - Spray ruqyah water through the house, covering every room. *Programme advice.*
+      - You may also cook with ruqyah water and olive oil. If you are not used to olive oil,
+        start with a little. *Programme advice.*
+    evidence: [hadith-muawwidhat, ruqyah-into-water, olive-oil, black-seed, honey, zamzam, ibn-baz-sihr-treatment]
+
+  - id: during
+    title: During ruqyah
+    body: |
+      ### Listening to ruqyah
+
+      - Listen to ruqyah regularly as part of your routine. The programme suggests at least
+        two hours a day, with headphones at a high volume. *Programme advice.*
+
+      > **Safety note.** Long listening at high volume on headphones can permanently damage
+      > hearing. Keep the volume at a level where you could still hear someone next to you,
+      > and take breaks.
+
+      ### If there is pain during ruqyah
+
+      - Watch whether the person feels pain in a particular place during ruqyah.
+      - Massage that place firmly while reciting. If you can afford it, use olive oil that has
+        been recited over. *Programme advice.*
+      - **Never hit or beat the person.**
+      - Notice which verses seem to cause the most discomfort. *Programme advice.*
+
+      ### Discomfort during ruqyah
+
+      Do not be frightened if the person experiences vomiting, diarrhoea, headache, dizziness,
+      body pain, jerking, anger, crying or general discomfort. *Programme advice.*
+
+      > **Safety note.** Get medical help if vomiting or diarrhoea is severe or does not stop,
+      > or if there is blood, chest pain, difficulty breathing, fainting, or signs of
+      > dehydration (very little urine, confusion).
+
+      ### If the jinn speaks
+
+      - Never hold conversations with the jinn.
+      - If it speaks, tell it again and again to leave in the name of Allah. The Prophet ﷺ
+        said: "Get out, enemy of Allah" (Ibn Majah 3548).
+      - If you cannot handle the situation, give the adhan 10 to 15 times and stop the session
+        straight away. The adhan makes Shaytan flee (Bukhari 608, Muslim 389). *Programme
+        advice* for the number of times.
+      - Leave the person for 15 to 30 minutes so that they come back to themselves.
+        *Programme advice.*
+      - Contact a raqi through the [Ask](#/ask) tab straight away for guidance.
+
+      > **Safety note.** Stay close enough to see the person while you wait. If they are
+      > unconscious, lie them on their side and check that they are breathing. Call your local
+      > emergency number if they do not wake, are not breathing normally, are injured, or have
+      > a seizure.
+
+      See also [If something happens during ruqyah](#/guide/if-something-happens).
+    evidence: [adhan-shaytan-flees, lajnah-no-help-from-jinn]
+
+  - id: stomach
+    title: Stomach problems
+    body: |
+      ### Senna tea
+
+      If you have stomach pain during ruqyah, or dreams or visions suggesting there is
+      something in your stomach, the programme recommends senna tea. *Programme advice.* The
+      narrations praising senna are weak: Ibn Majah 3457 (a very weak chain, according to
+      al-Busiri and al-Dhahabi) and at-Tirmidhi 2081 (which at-Tirmidhi calls gharib).
+
+      **Ingredients**
+
+      1. Two spoonfuls of ground senna makki (leaves in small pieces, not powder).
+      2. One teaspoon of dried sidr leaves.
+      3. 1.5 litres of water.
+
+      **Preparation**
+
+      1. Put the senna and sidr leaves in a pan and add the water.
+      2. Stir while reciting each of these passages seven times: al-A'raf 7:117-122, Yunus
+         10:81-82 and Ta-Ha 20:68-70.
+      3. Pour the mixture into a bottle and keep it in the fridge.
+
+      **How to take it**
+
+      1. Take it over two days, on an empty stomach.
+      2. On the first morning, pour half the bottle into a pan and boil it for 15 minutes on a
+         low flame.
+      3. Let it cool a little and drink it without straining or adding anything.
+      4. Do the same with the other half the next morning.
+      5. Wait 20 minutes before eating.
+
+      **Also**
+
+      - Do not take the honey and black seed drink on days you take senna tea.
+      - If you get a lot of loose motions, drink oral rehydration salts (electrolytes).
+      - If your body cannot cope with the loose motions, stop the senna and rely only on
+        recitation, even though it may be slower.
+
+      > **Safety note.** Senna is a strong laxative. Do not use it without a doctor's advice
+      > for children, in pregnancy or while breastfeeding, with bowel conditions (such as
+      > Crohn's disease, colitis or a blockage), kidney or heart problems, or if you take
+      > water tablets or heart medicines. Stop and get medical help if you have severe
+      > cramps, blood in your stool, dizziness or fainting.
+
+  - id: seizures
+    title: If someone loses consciousness or has a seizure
+    body: |
+      > **Safety first.** A seizure that lasts more than five minutes, one seizure after
+      > another, difficulty breathing, an injury, or not waking up is a medical emergency.
+      > Call your local emergency number straight away. Do not wait. While you wait, move hard
+      > objects away, cushion the head, turn them on their side, and put nothing in their
+      > mouth.
+
+      If the person loses consciousness or has a seizure during ruqyah, the programme's
+      original instructions are:
+
+      1. Recite Ayat al-Kursi repeatedly until the person responds.
+      2. Ask the jinn why it has come.
+      3. If the jinn does not answer after 10 minutes of asking, take the person to the
+         nearest healthcare provider to be stabilised.
+      4. Contact a raqi in person to handle the case.
+      5. If the person is frightened, hold further sessions under the supervision of a raqi
+         in person.
+
+      If the jinn speaks during a seizure, tell it to leave using the words in [During
+      ruqyah](#/programme/during). If you cannot handle the situation, give the adhan 10 to
+      15 times, stop the session straight away, leave the person for 15 to 30 minutes, and
+      contact a raqi through the [Ask](#/ask) tab.
+
+      *Programme advice.* Note that the [guide in this app](#/guide/if-something-happens)
+      advises not questioning the jinn at all: the Permanent Committee rules that what it
+      says may be lies and must not be believed.
+
+  - id: precautions
+    title: Religious precautions and daily habits
+    body: |
+      ### Stay away from haram
+
+      Make a conscious effort to avoid everything haram, especially:
+
+      - masturbation;
+      - pornography;
+      - erotic reading;
+      - unnecessary conversations with non-mahrams;
+      - zina;
+      - being intimate with your spouse without first saying the du'a for it (below).
+
+      ### Never miss your morning and evening adhkar
+
+      Make them a fixed part of every day. Pay particular attention to *La ilaha illallahu
+      wahdahu la sharika lah...* 100 times after Fajr and after Maghrib.
+
+      ### Prayer in the mosque for men
+
+      Men should pray in congregation in the mosque. Shaykh Ibn Baz held that praying in
+      congregation in the mosque is obligatory for men. The programme makes an exception if
+      you are certain that the imam's aqeedah is incorrect. *Programme advice* for the
+      exception. Ibn Baz himself held that prayer behind an innovator is valid unless the
+      innovation amounts to disbelief, and that one may not pray behind someone who calls on
+      other than Allah.
+
+      ### The du'a for the toilet
+
+      Always say the du'a before entering the toilet (below).
+    items: [tahlil-100, dua-intimacy, dua-toilet]
+    evidence: [ibn-baz-congregation]
+
+  - id: duration
+    title: How long the programme lasts
+    body: |
+      ### At least 45 days
+
+      Follow the programme for at least 45 days, keeping up the daily worship and the daily
+      ruqyah. *Programme advice.*
+
+      ### If recovery takes longer
+
+      - In the programme's experience, about 85% of cases are resolved within 45 days. This is
+        the programme's own estimate, not a study, and recovery is from Allah alone.
+      - If things do not improve, remember that everything happens by the decree (qadar) of
+        Allah.
+      - Keep seeking forgiveness and making sincere tawbah.
+      - Sometimes ruqyah continues for several years, for reasons such as old sihr, a
+        stubborn jinn, or sihr done through extremely impure means. *Programme advice.*
+      - Sincerity is essential. The more sincere you are, the better and faster the results.
+        *Programme advice.*
+
+      ### Increase your good deeds
+
+      Alongside your daily ruqyah, try to:
+
+      - pray more Sunnah and nafl prayers;
+      - fast more often;
+      - give more in charity;
+      - remember Allah more;
+      - keep making sincere du'a and seeking forgiveness.
+
+  - id: dua-times
+    title: The best times for du'a
+    body: |
+      Make du'a often, especially at these times:
+
+      1. **Between the adhan and the iqamah.** "Du'a between the adhan and the iqamah is not
+         rejected" (Abu Dawud 521, at-Tirmidhi 212).
+      2. **While drinking Zamzam.** *Programme advice*, based on the narration "Zamzam water is
+         for whatever it is drunk for" (Ibn Majah 3062), which Ibn al-Qayyim, al-Mundhiri and
+         Ibn Hajar held to be hasan and al-Busiri weakened.
+      3. **In sujud.** "The closest a servant is to his Lord is while he is in sujud, so make
+         much du'a" (Muslim 482).
+      4. **In tahajjud,** in the last third of the night (Bukhari 1145).
+      5. **In the final tashahhud, before the salam.** "Then let him choose the supplication
+         most pleasing to him" (Bukhari 835).
+    evidence: [dua-times, zamzam]

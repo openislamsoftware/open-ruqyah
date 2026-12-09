@@ -127,3 +127,219 @@
   evidence:
     - ref: ibn-baz-sihr-treatment
   review: { status: source-checked }
+
+# ---- Longer ruqyah: the selection in "The Jinn, Magic and the Evil Eye" (pp. 125-135),
+# ---- recited after al-Fatihah, Ayat al-Kursi and the end of al-Baqarah.
+
+- id: al-imran-1-10
+  title: Al 'Imran 3:1-10 ("Allah, there is no god but He")
+  surah: 3
+  from: 1
+  to: 10
+  basis: general
+  summary: The opening of Al 'Imran, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: araf-54-57
+  title: Al-A'raf 7:54-57 ("Your Lord is Allah, who created the heavens")
+  surah: 7
+  from: 54
+  to: 57
+  basis: general
+  summary: Verses on Allah's creation and command, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: isra-45-51
+  title: Al-Isra 17:45-51 ("When you recite the Qur'an")
+  surah: 17
+  from: 45
+  to: 51
+  basis: general
+  summary: Verses on the barrier between the Qur'an and those who reject it, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: muminun-115-118
+  title: Al-Mu'minun 23:115-118 ("Did you think We created you in vain?")
+  surah: 23
+  from: 115
+  to: 118
+  basis: general
+  summary: The closing verses of al-Mu'minun, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: saffat-1-18
+  title: As-Saffat 37:1-18 ("By those ranged in rows")
+  surah: 37
+  from: 1
+  to: 18
+  basis: general
+  summary: Verses on the guarding of the heavens from every rebellious devil, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: rahman-28-34
+  title: Ar-Rahman 55:28-34 ("O assembly of jinn and men")
+  surah: 55
+  from: 28
+  to: 34
+  basis: general
+  summary: Verses addressing jinn and mankind together, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: hashr-21-24
+  title: Al-Hashr 59:21-24 ("Had We sent down this Qur'an on a mountain")
+  surah: 59
+  from: 21
+  to: 24
+  basis: general
+  summary: The closing verses of al-Hashr with Allah's names, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: mulk-1-4
+  title: Al-Mulk 67:1-4 ("Blessed is He in whose hand is the dominion")
+  surah: 67
+  from: 1
+  to: 4
+  basis: general
+  summary: The opening of al-Mulk, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: qalam-51-52
+  title: Al-Qalam 68:51-52 ("They would almost strike you with their eyes")
+  surah: 68
+  from: 51
+  to: 52
+  basis: general
+  summary: Verses often recited for the evil eye, part of a longer selection recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+# ---- Further verses about jinn, sihr and seeking refuge.
+
+- id: baqarah-102
+  title: Al-Baqarah 2:102 ("They cannot harm anyone except by Allah's permission")
+  surah: 2
+  from: 102
+  to: 102
+  basis: general
+  summary: The verse about sihr in the time of Sulayman, which states that sihr harms no one except by Allah's permission.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: baqarah-163-164
+  title: Al-Baqarah 2:163-164 ("Your God is one God")
+  surah: 2
+  from: 163
+  to: 164
+  basis: general
+  summary: Verses on Allah's oneness and the signs in creation, often recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+  review: { status: source-checked }
+
+- id: jinn-1-9
+  title: Al-Jinn 72:1-9 ("A group of jinn listened")
+  surah: 72
+  from: 1
+  to: 9
+  basis: general
+  summary: The jinn who heard the Qur'an and believed, often recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+  review: { status: source-checked }
+
+- id: ahqaf-29-32
+  title: Al-Ahqaf 46:29-32 ("We sent a group of jinn to you")
+  surah: 46
+  from: 29
+  to: 32
+  basis: general
+  summary: The jinn who listened to the Qur'an and warned their people, often recited in ruqyah.
+  evidence:
+    - ref: quran-is-cure
+  review: { status: source-checked }
+
+- id: isra-70
+  title: Al-Isra 17:70 ("We have honoured the children of Adam")
+  surah: 17
+  from: 70
+  to: 70
+  basis: general
+  summary: The verse on the honour Allah gave to mankind, recited in some ruqyah selections.
+  evidence:
+    - ref: quran-is-cure
+  review: { status: source-checked }
+
+- id: nisa-76
+  title: An-Nisa 4:76 ("The plot of Shaytan is ever weak")
+  surah: 4
+  from: 76
+  to: 76
+  basis: general
+  summary: The verse stating that the plot of Shaytan is weak, recited in some ruqyah selections.
+  evidence:
+    - ref: quran-is-cure
+  review: { status: source-checked }
+
+- id: fussilat-36
+  title: Fussilat 41:36 ("Seek refuge in Allah")
+  surah: 41
+  from: 36
+  to: 36
+  basis: general
+  summary: Allah's command to seek refuge in Him when a prompting from Shaytan comes.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: nahl-98-100
+  title: An-Nahl 16:98-100 ("He has no power over those who believe")
+  surah: 16
+  from: 98
+  to: 100
+  basis: general
+  summary: Seek refuge before reciting the Qur'an; Shaytan has no power over those who believe and rely on their Lord.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+- id: muminun-97-98
+  title: Al-Mu'minun 23:97-98 ("My Lord, I seek refuge in You")
+  surah: 23
+  from: 97
+  to: 98
+  basis: general
+  summary: A supplication from the Qur'an seeking refuge from the promptings of the devils and from their coming near.
+  evidence:
+    - ref: quran-is-cure
+    - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }

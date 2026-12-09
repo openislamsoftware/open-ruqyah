@@ -1,0 +1,21 @@
+id: tahlil-100
+title: La ilaha illallah wahdahu, one hundred times
+arabic: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli
+  shay'in qadir.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise, and He has power over all things.
+repeat: 100
+instructions: Say it one hundred times in the day.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said whoever says this one hundred times in a day has
+  the reward of freeing ten slaves, a hundred good deeds are written for him and a hundred bad
+  deeds erased, and it is a protection for him from Shaytan that day until evening.
+sources:
+  - { collection: Sahih al-Bukhari, number: "3293", url: "https://shamela.ws/book/1681/5142" }
+  - { collection: Sahih Muslim, number: "2691", url: "https://shamela.ws/book/711/8195" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+tags: [protection]
+review: { status: source-checked }

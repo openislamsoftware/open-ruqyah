@@ -1,0 +1,27 @@
+id: audhu-min-ghadabihi
+title: Refuge from fear and the whisperings of devils
+arabic: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ
+transliteration: >-
+  A'udhu bi kalimatillahit-tammati min ghadabihi wa 'iqabihi wa sharri 'ibadih, wa min
+  hamazatish-shayatini wa an yahdurun.
+translation: >-
+  I seek refuge in the perfect words of Allah from His anger and His punishment, and from the
+  evil of His servants, and from the whisperings of the devils and from their coming to me.
+instructions: Say it when you are frightened, including when you wake up frightened from sleep.
+context: >-
+  'Amr ibn Shu'ayb, from his father, from his grandfather, reports that the Prophet ﷺ said:
+  when one of you is frightened in his sleep, let him say this, and they will not harm him. This
+  is at-Tirmidhi's wording; Abu Dawud's does not have "and His punishment". The report in the
+  same narration that 'Abdullah ibn 'Amr wrote it down and hung it on young children is not part
+  of the Prophet's ﷺ words, and al-Albani excluded it from his grading.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3528", url: "https://shamela.ws/book/7895/5983" }
+  - { collection: Sunan Abi Dawud, number: "3893", url: "https://shamela.ws/book/117359/3281" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan gharib); al-Hakim (sahih al-isnad)" }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هذا حديث حسن غريب", "work": "Jami' al-Tirmidhi", "ref": "no. 3528", "url": "https://shamela.ws/book/7895/5983"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Its chain is sahih.", "quote": "هذا حديث صحيح الإسناد", "work": "al-Mustadrak", "ref": "no. 2010", "url": "https://shamela.ws/book/2266/2053"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan, except the report about 'Abdullah writing it down.", "quote": "حسن دون قوله فكان عبد الله", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3528", "url": "https://shamela.ws/book/1435/5819"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih through its supporting reports; this chain is weak because Ibn Ishaq narrates with 'an.", "quote": "حديث صحيح لغيره، وهذا إسناد ضعيف", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 3893", "url": "https://shamela.ws/book/117359/3281"}
+tags: [protection]
+review: { status: source-checked }
