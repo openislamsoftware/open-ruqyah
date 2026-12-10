@@ -3,9 +3,8 @@ import { ReviewBadge } from '../components/Badges'
 import { SuggestLink } from '../components/Suggest'
 import { ChevronLeft, External } from '../components/Icons'
 
-// Books to learn from: how to pray in each school, and creed. We only link to
-// copies that are free from the author, translator or publisher; nothing is
-// rehosted here.
+// Books to learn from: creed. We only link to copies that are free from the
+// author, translator or publisher; nothing is rehosted here.
 
 function BookRow({ b }: { b: Book }) {
   return (
