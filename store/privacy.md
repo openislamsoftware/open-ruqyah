@@ -40,8 +40,9 @@ may add a question and its answer to the public Common questions list, with name
 Why: only to let you sign in, receive replies and manage your account. We do not use it for anything else, we do not
 sell it, and we do not share it with anyone outside the project, except where the law requires it.
 
-The server keeps short-lived technical logs of requests (including IP address) to keep the service secure and
-working; they are deleted automatically after a few days.
+The server is run by Wired Dynamics (Pty) Ltd for the Open Ruqyah project and is hosted on Oracle Cloud in
+Johannesburg, South Africa. It keeps short-lived technical logs of requests (including IP address) to keep the service
+secure and working; they are deleted automatically after 5 days.
 
 All traffic between the app and the server is encrypted (HTTPS).
 
