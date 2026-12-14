@@ -5,6 +5,17 @@ import { App } from '@capacitor/app'
 const root = document.documentElement
 root.classList.add('native', `native-${Capacitor.getPlatform()}`)
 
+// The app draws under the status bar (viewport-fit=cover). A strip in the page
+// colour behind the clock and battery keeps scrolled text from running under them.
+const style = document.createElement('style')
+style.textContent =
+  '.native-statusbar{position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:2147483000;pointer-events:none}'
+document.head.appendChild(style)
+const strip = document.createElement('div')
+strip.className = 'native-statusbar'
+strip.setAttribute('aria-hidden', 'true')
+document.body.appendChild(strip)
+
 // Status bar icons follow the app's own theme setting (Settings > Appearance),
 // not only the phone's.
 const dark = () => {

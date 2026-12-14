@@ -1,4 +1,5 @@
 import { defineConfig, mergeConfig, type Plugin, type PluginOption, type UserConfig } from 'vite'
+import { readFileSync } from 'node:fs'
 import base from './vite.config'
 
 // Build for the Android and iOS apps (Capacitor). The same app as the web
@@ -26,6 +27,9 @@ const boot: Plugin = {
   },
 }
 
+// About shows the store version (android/app/build.gradle versionName), not package.json's.
+const storeVersion = readFileSync(new URL('./android/app/build.gradle', import.meta.url), 'utf8').match(/versionName "([^"]+)"/)?.[1]
+
 const cfg = base as UserConfig
 const plugins = flat(cfg.plugins).filter(
   (p) => !(p && typeof p === 'object' && 'name' in p && String(p.name).startsWith('vite-plugin-pwa')),
@@ -33,5 +37,8 @@ const plugins = flat(cfg.plugins).filter(
 
 export default mergeConfig(
   { ...cfg, plugins },
-  defineConfig({ plugins: [noServiceWorker, boot], build: { outDir: 'dist-native', emptyOutDir: true } }),
+  defineConfig({
+    plugins: [noServiceWorker, boot],
+    ...(storeVersion ? { define: { __APP_VERSION__: JSON.stringify(storeVersion) } } : {}),
+    build: { outDir: 'dist-native', emptyOutDir: true } }),
 )
