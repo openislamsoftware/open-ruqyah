@@ -59,10 +59,12 @@ function StorageUsage() {
     navigator.storage?.persisted?.().then(setPersisted)
   }, [])
   if (!usage) return null
+  // The Android and iOS apps keep their files, so the browser wording is for the web only.
+  const isNative = document.documentElement.classList.contains('native')
   return (
     <p class="group-note">
       This app is using {usage} on your device.
-      {persisted === false ? ' Your browser may clear it if space runs low; installing the app (Add to Home Screen) helps keep it.' : ''}
+      {persisted === false && !isNative ? ' Your browser may clear it if space runs low; installing the app (Add to Home Screen) helps keep it.' : ''}
     </p>
   )
 }
