@@ -80,6 +80,7 @@ def screenshots():
         files = sorted(raw.glob('*.png'))
         for i, f in enumerate(files):
             dst = HERE / 'screenshots' / plat / f.name
+            dst.parent.mkdir(parents=True, exist_ok=True)
             if i == 0:
                 caption(f, dst, 'Free, offline and open source')
             else:
