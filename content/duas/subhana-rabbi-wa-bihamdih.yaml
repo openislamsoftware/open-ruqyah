@@ -1,0 +1,21 @@
+id: subhana-rabbi-wa-bihamdih
+title: '"Subhana Rabbi wa bi-hamdih", the words most beloved to Allah'
+arabic: سُبْحَانَ رَبِّي وَبِحَمْدِهِ، سُبْحَانَ رَبِّي وَبِحَمْدِهِ
+transliteration: Subhana Rabbi wa bi-hamdih, subhana Rabbi wa bi-hamdih.
+translation: Glory be to my Lord and praise be to Him. Glory be to my Lord and praise be to Him.
+context: >-
+  Abu Dharr asked the Messenger of Allah ﷺ, "May my father and mother be your ransom, which
+  words are most beloved to Allah?" He said: what Allah chose for His angels, "Glory be to my
+  Lord and praise be to Him", saying it twice.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3593", url: "https://shamela.ws/book/7895/6099", note: "at-Tirmidhi: hasan sahih" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi (hasan sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3593 (Bashshar's edition). The phrase is said twice in the
+  narration as the Prophet's answer; it is not given as a set number to repeat. Muslim (2731)
+  narrates the same question from Abu Dharr with the answer سُبْحَانَ اللهِ وَبِحَمْدِهِ.
+tags: [praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3593", "url": "https://shamela.ws/book/7895/6099"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3593", "url": "https://shamela.ws/book/1435/5932"}

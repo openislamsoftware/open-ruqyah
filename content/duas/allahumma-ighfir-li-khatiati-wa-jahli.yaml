@@ -1,0 +1,23 @@
+id: allahumma-ighfir-li-khatiati-wa-jahli
+title: '"O Allah, forgive my wrongdoing and my ignorance"'
+arabic: اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي هَزْلِي وَجِدِّي، وَخَطَايَ وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي
+transliteration: Allahummagh-fir li khati'ati wa jahli, wa israfi fi amri, wa ma anta a'lamu bihi minni. Allahummagh-fir li hazli wa jiddi, wa khata'i wa 'amdi, wa kullu dhalika 'indi.
+translation: >-
+  O Allah, forgive me my wrongdoing and my ignorance, my excess in my affairs, and what You know
+  better than I do. O Allah, forgive me what I did in jest and in earnest, by mistake and on
+  purpose; all of that is in me.
+context: >-
+  Abu Musa al-Ash'ari reports that the Prophet ﷺ used to supplicate with these words.
+sources:
+  - { collection: Sahih al-Bukhari, number: "6399", url: "https://shamela.ws/book/1681/9602" }
+  - { collection: Sahih al-Bukhari, number: "6398", url: "https://shamela.ws/book/1681/9601", note: "longer wording" }
+  - { collection: Sahih Muslim, number: "2719", url: "https://shamela.ws/book/711/8262", note: "longer wording" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 6399 (Sultaniyya print), which writes خَطَايَ. Bukhari 6398 begins
+  رَبِّ اغْفِرْ لِي, has فِي أَمْرِي كُلِّهِ and اغْفِرْ لِي خَطَايَايَ وَعَمْدِي، وَجَهْلِي وَهَزْلِي, and
+  continues اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ
+  الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. Muslim 2719 has the longer form
+  too, with جِدِّي، وَهَزْلِي، وَخَطَئِي، وَعَمْدِي.
+tags: [forgiveness]
+review: { status: source-checked }

@@ -1,0 +1,26 @@
+id: subhana-dhil-jabarut
+title: Glorifying Allah in bowing and prostration
+arabic: سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ
+transliteration: Subhana dhil-jabaruti wal-malakuti wal-kibriya'i wal-'azamah.
+translation: Glory be to the Owner of all might, all dominion, all grandeur and all greatness.
+instructions: Said in bowing (ruku') and in prostration (sujud), as the Prophet ﷺ did in a long night prayer.
+context: >-
+  'Awf ibn Malik al-Ashja'i reports that he prayed with the Prophet ﷺ one night. He recited
+  al-Baqarah, stopping to ask at every verse of mercy and to seek refuge at every verse of
+  punishment, then bowed for as long as he had stood, saying this in his bowing, and said the
+  same in his prostration.
+sources:
+  - { collection: Sunan Abi Dawud, number: "873", url: "https://shamela.ws/book/1726/1173" }
+  - { collection: "Sunan Abi Dawud (al-Arna'ut edition)", number: "873", url: "https://shamela.ws/book/117359/775" }
+grading: { grade: sahih, by: "al-Nawawi (sahih); Ibn Hajar (hasan); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 873 (Muhyi al-Din 'Abd al-Hamid's edition) and matches the
+  al-Arna'ut edition. Al-Nasa'i (1049) and at-Tirmidhi in al-Shama'il also narrate it, all
+  through Mu'awiyah ibn Salih.
+tags: [praise, salah]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Sahih; narrated by Abu Dawud, al-Nasa'i and at-Tirmidhi in al-Shama'il with sahih chains.", "quote": "هذا حديث صحيح رواه أبو داود والنسائي في سننهما، والترمذي في كتاب الشمائل بأسانيد صحيحة", "work": "al-Adhkar (quoted in Nata'ij al-Afkar)", "ref": "2/72", "url": "https://shamela.ws/book/30108/620"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan. He disagrees with calling it sahih, since 'Asim ibn Humayd is not a narrator of the Sahihs and all routes go through Mu'awiyah ibn Salih.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "2/74-75", "url": "https://shamela.ws/book/30108/622"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 873", "url": "https://shamela.ws/book/1726/1173"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Strong chain.", "quote": "إسناده قوي", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 873", "url": "https://shamela.ws/book/117359/775"}

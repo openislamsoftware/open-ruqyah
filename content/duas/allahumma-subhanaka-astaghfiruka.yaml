@@ -1,0 +1,23 @@
+id: allahumma-subhanaka-astaghfiruka
+title: '"Glory be to You and praise; I ask Your forgiveness"'
+arabic: سُبْحَانَكَ وَبِحَمْدِكَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
+transliteration: Subhanaka wa bihamdika, astaghfiruka wa atubu ilayk.
+translation: Glory be to You, and praise. I ask Your forgiveness and turn to You in repentance.
+context: >-
+  'A'ishah reports that before he died the Messenger of Allah ﷺ often said this. She asked him
+  about these words he had begun to say, and he said a sign had been set for him in his community:
+  when he saw it he would say them. The sign was Surat al-Nasr ("When the help of Allah and the
+  victory come...").
+sources:
+  - { collection: Sahih Muslim, number: "484", url: "https://shamela.ws/book/711/1292" }
+  - { collection: Sahih Muslim, number: "484", url: "https://shamela.ws/book/711/1294", note: "third-person wording" }
+  - { collection: Sahih Muslim, number: "484", url: "https://shamela.ws/book/711/1291", note: "in bowing and prostration" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows the route of al-A'mash in Muslim 484. Another route has the third-person
+  wording سُبْحَانَ اللهِ وَبِحَمْدِهِ أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ, and others have
+  سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ اللَّهُمَّ اغْفِرْ لِي, said in bowing and prostration.
+  The popular wording "subhanakallahumma wa bihamdika astaghfiruka..." is not the wording in these
+  routes.
+tags: [forgiveness, praise]
+review: { status: source-checked }

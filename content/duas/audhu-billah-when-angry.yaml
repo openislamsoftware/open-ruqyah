@@ -1,0 +1,21 @@
+id: audhu-billah-when-angry
+title: Seeking refuge in Allah when angry
+arabic: أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+transliteration: A'udhu billahi minash-shaytanir-rajim.
+translation: I seek refuge in Allah from Shaytan the outcast.
+instructions: Say it when anger rises.
+context: >-
+  Sulayman ibn Surad reports that two men insulted each other in front of the Prophet ﷺ, and
+  one of them grew so angry that his face turned red. The Prophet ﷺ said, "I know a word
+  which, if he said it, what he feels would leave him: if he said, 'I seek refuge in Allah
+  from Shaytan the outcast.'"
+sources:
+  - { collection: Sahih al-Bukhari, number: "6115", url: "https://shamela.ws/book/1681/9157" }
+  - { collection: Sahih al-Bukhari, number: "3282", url: "https://shamela.ws/book/1681/5132" }
+  - { collection: Sahih Muslim, number: "2610", url: "https://shamela.ws/book/711/7942" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows al-Bukhari 6115; Muslim 2610 has the same words. In al-Bukhari 3282 the
+  Prophet ﷺ says "a'udhu billahi minash-shaytan" without "ar-rajim".
+tags: [whispers, protection]
+review: { status: source-checked }

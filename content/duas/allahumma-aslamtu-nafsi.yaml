@@ -1,0 +1,30 @@
+id: allahumma-aslamtu-nafsi
+title: '"O Allah, I submit myself to You" (last words before sleep)'
+arabic: اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَا وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ
+transliteration: >-
+  Allahumma aslamtu nafsi ilayk, wa fawwadtu amri ilayk, wa wajjahtu wajhi ilayk, wa alja'tu
+  zahri ilayk, raghbatan wa rahbatan ilayk, la malja'a wa la manja minka illa ilayk. Amantu bi
+  kitabikal-ladhi anzalt, wa bi nabiyyikal-ladhi arsalt.
+translation: >-
+  O Allah, I have submitted myself to You, entrusted my affairs to You, turned my face to You
+  and leaned my back on You, in hope of You and in fear of You. There is no refuge and no escape
+  from You except to You. I believe in Your Book which You sent down and in Your Prophet whom You
+  sent.
+instructions: >-
+  When you go to bed. In Muslim's report: make wudu as for prayer, lie on your right side, and
+  make these your last words.
+context: >-
+  Al-Bara' ibn 'Azib reports that the Prophet ﷺ advised a man: when you go to lie down, say
+  this, and if you die, you die upon the fitrah (the natural faith). When al-Bara' repeated it
+  back saying "and Your Messenger whom You sent", the Prophet ﷺ corrected him: "and Your Prophet
+  whom You sent".
+sources:
+  - { collection: Sahih al-Bukhari, number: "6313", url: "https://shamela.ws/book/1681/9464" }
+  - { collection: Sahih Muslim, number: "2710", url: "https://shamela.ws/book/711/8242", note: "wudu, the right side, and making these the last words" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows al-Bukhari 6313 (Sultaniyya print). Muslim 2710 begins "Allahumma inni
+  aslamtu wajhi ilayk" (I have submitted my face to You) and does not have "wa wajjahtu wajhi
+  ilayk".
+tags: [sleep]
+review: { status: source-checked }

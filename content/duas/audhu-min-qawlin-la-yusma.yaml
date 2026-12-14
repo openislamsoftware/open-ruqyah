@@ -1,0 +1,24 @@
+id: audhu-min-qawlin-la-yusma
+title: Refuge from a heart that is not humble and knowledge that does not benefit
+arabic: اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ قَوْلٍ لَا يُسْمَعُ، وَعَمَلٍ لَا يُرْفَعُ، وَقَلْبٍ لَا يَخْشَعُ، وَعِلْمٍ لَا يَنْفَعُ
+transliteration: Allahumma inni a'udhu bika min qawlin la yusma', wa 'amalin la yurfa', wa qalbin la yakhsha', wa 'ilmin la yanfa'.
+translation: >-
+  O Allah, I seek refuge in You from words that are not heard, deeds that are not raised up
+  to You, a heart that is not humble and knowledge that does not benefit.
+context: Anas ibn Malik reports that the Prophet ﷺ used to say this.
+sources:
+  - { collection: Musnad Ahmad, number: "13003", url: "https://shamela.ws/book/25794/10030" }
+  - { collection: Sahih Ibn Hibban, number: "83", url: "https://shamela.ws/book/1729/206" }
+grading: { grade: sahih, by: "Ibn Hibban (in his Sahih); al-Arna'ut (sahih isnad on Muslim's conditions)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 13003 (al-Risalah edition). Ibn Hibban 83 has the same four
+  phrases in a different order, beginning with knowledge that does not benefit. Other
+  narrations from Anas and Abu Hurayrah (al-Hakim 356, 1958) have "a soul that is never
+  satisfied" and "a supplication that is not heard"; Muslim (2722) has a similar
+  supplication from Zayd ibn Arqam.
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 83", "url": "https://shamela.ws/book/1729/206"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Narrates Anas's similar wording (knowledge, heart, soul, supplication) and notes that Muslim has it from Zayd ibn Arqam; al-Dhahabi: on Muslim's conditions.", "quote": "وهذا على شرط مسلم", "work": "al-Mustadrak with al-Dhahabi's Talkhis", "ref": "no. 356", "url": "https://shamela.ws/book/2266/345"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih on the conditions of Muslim.", "quote": "إسناده صحيح على شرط مسلم", "work": "Musnad Ahmad (his edition)", "ref": "no. 13003", "url": "https://shamela.ws/book/25794/10030"}

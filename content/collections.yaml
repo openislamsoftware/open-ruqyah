@@ -1,5 +1,8 @@
-# Collections shown on the Ruqyah tab. Items are ids from quran/passages.yaml or
-# duas/*.yaml, in display order. Items still marked `draft` are skipped.
+# Collections. Items are ids from quran/passages.yaml or duas/*.yaml, in display order.
+# Items still marked `draft` are skipped.
+#
+# group: ruqyah (default; listed on the Ruqyah tab) or duas (listed on the Duas page).
+# A collection has `items`, or `sections`, each with a `title`, an optional `note` and `items`.
 
 - id: core
   title: Core ruqyah
@@ -11,16 +14,6 @@
   description: Supplications the Prophet ﷺ and Jibril used for the sick.
   items: [hand-on-pain, adhhib-al-bas, anas-ruqyah, jibril-ruqyah, jibril-ruqyah-2, asalullah-al-azim]
 
-- id: evil-eye
-  title: Evil eye and envy
-  description: Recitations that seek refuge from the eye and the envier.
-  items: [jibril-ruqyah, jibril-ruqyah-2, al-falaq, an-nas, uidhukuma]
-
-- id: sihr
-  title: Verses recited for sihr
-  description: The passages Shaykh Ibn Baz advised reciting to treat sihr.
-  items: [araf-117-119, yunus-79-82, taha-65-69, al-kafirun, ayat-al-kursi, al-ikhlas, al-falaq, an-nas]
-
 - id: protection
   title: Daily protection
   description: Morning, evening and bedtime words of protection, including for children.
@@ -29,21 +22,175 @@
 - id: longer
   title: Longer ruqyah
   description: >-
-    A fuller session: the core surahs, then the verses recited after them in The Jinn, Magic
-    and the Evil Eye.
-  items: [al-fatihah, ayat-al-kursi, baqarah-end, al-imran-1-10, araf-54-57, isra-45-51, araf-117-119, yunus-79-82, taha-65-69, muminun-115-118, saffat-1-18, rahman-28-34, hashr-21-24, mulk-1-4, qalam-51-52, al-ikhlas, al-falaq, an-nas]
-
-- id: jinn
-  title: Verses about jinn and sihr
-  description: Verses about the jinn, sihr and the weakness of Shaytan's plot, often recited in ruqyah.
-  items: [jinn-1-9, ahqaf-29-32, rahman-28-34, baqarah-102, baqarah-163-164, isra-70, nisa-76]
-
-- id: refuge
-  title: Seeking refuge
-  description: Verses and supplications for seeking refuge in Allah from Shaytan.
-  items: [fussilat-36, nahl-98-100, muminun-97-98, audhu-bi-kalimatillah, audhu-min-ghadabihi]
+    A full session in one place: the core surahs, the verses recited after them in The Jinn,
+    Magic and the Evil Eye, the passages for sihr and the evil eye, verses about the jinn, and
+    seeking refuge from Shaytan.
+  sections:
+    - title: The core surahs
+      items: [al-fatihah, ayat-al-kursi, baqarah-end]
+    - title: From The Jinn, Magic and the Evil Eye
+      note: >-
+        The verses the book lists after the core surahs. Its list also has the three passages
+        about Musa and the magicians, given in the next section.
+      items: [al-imran-1-10, araf-54-57, isra-45-51, muminun-115-118, saffat-1-18, rahman-28-34, hashr-21-24, mulk-1-4, qalam-51-52]
+    - title: For sihr
+      note: >-
+        The passages Shaykh Ibn Baz advised reciting to treat sihr, together with Ayat al-Kursi
+        (above) and the last three surahs (at the end).
+      items: [araf-117-119, yunus-79-82, taha-65-69, al-kafirun]
+    - title: For the evil eye and envy
+      note: Recited with al-Falaq and an-Nas, at the end.
+      items: [jibril-ruqyah, jibril-ruqyah-2, uidhukuma]
+    - title: About the jinn and sihr
+      note: Verses about the jinn, sihr and the weakness of Shaytan's plot, often recited in ruqyah.
+      items: [jinn-1-9, ahqaf-29-32, baqarah-102, baqarah-163-164, isra-70, nisa-76]
+    - title: Seeking refuge from Shaytan
+      items: [fussilat-36, nahl-98-100, muminun-97-98, audhu-bi-kalimatillah, audhu-min-ghadabihi]
+    - title: The last three surahs
+      items: [al-ikhlas, al-falaq, an-nas]
 
 - id: daily-worship
   title: Daily worship
   description: Forgiveness, remembrance and everyday supplications from the 45-day programme.
   items: [sayyid-al-istighfar, tahlil-100, ayat-al-kursi, dua-toilet, dua-intimacy]
+
+# ---------- Duas page (group: duas) ----------
+
+- id: morning-evening
+  group: duas
+  title: "Morning and evening"
+  description: "Remembrance for the start and the end of each day."
+  sections:
+    - title: "Morning and evening"
+      items: [allahumma-salli-ala-muhammad, ayat-al-kursi, al-ikhlas, al-falaq, an-nas, hasbiyallahu-sab-marrat-abu-ad-darda, asbahna-ala-fitrat-al-islam, amsayna-wa-amsal-mulku, radhitu-billahi-rabba, audhu-bi-kalimatillah, bismillah-alladhi-la-yadurru, allahumma-afini-fi-badani, ya-hayyu-ya-qayyum, allahumma-alim-al-ghayb, allahumma-inni-asalukal-afiyah, sayyid-al-istighfar, la-ilaha-illallah-morning-evening, subhanallah-wa-bihamdihi-100, astaghfirullah]
+    - title: "Morning only"
+      items: [subhanallah-adada-khalqihi, allahumma-bika-asbahna, sami-a-sami-un]
+    - title: "Evening only"
+      items: [allahumma-bika-amsayna]
+
+- id: sleep
+  group: duas
+  title: "Sleep and waking"
+  description: "At bedtime, on waking in the night, after a bad dream and on waking up."
+  sections:
+    - title: "At bedtime"
+      items: [baqarah-end, ayat-al-kursi, bismika-rabbi-wadatu-janbi, allahumma-aslamtu-nafsi, al-ikhlas, al-falaq, an-nas, tasbih-33-33-34, alhamdulillahi-alladhi-atamana, alhamdulillahi-alladhi-kafani, alhamdulillahi-kafani-bi-izzatika, allahumma-alim-al-ghayb, bismillah-wadatu-janbi-ighfir-dhanbi, bedtime-tahlil-tasbih, allahumma-khalaqta-nafsi, allahumma-rabbas-samawat, bismika-amutu-wa-ahya, qini-adhabaka, al-mulk, as-sajdah, al-isra, az-zumar, al-kafirun, waking-at-night]
+    - title: "After a bad dream"
+      items: [audhu-billah-bad-dream, ruya-saliha-sadiqah, audhu-min-ghadabihi, audhu-bi-kalimatillah-allati-la-yujawizuhunna]
+    - title: "On waking up"
+      items: [alhamdulillah-alladhi-ahyana, alhamdulillah-alladhi-afani-fi-jasadi, al-imran-190-200, allahumma-ijal-fi-qalbi-nura, al-falaq, an-nas, allahumma-ighfir-li-wahdini-warzuqni, allahumma-lakal-hamd-anta-qayyim]
+
+- id: protection-duas
+  group: duas
+  title: "Protection"
+  description: "Seeking refuge in Allah from every harm: Shaytan, the evil eye, sihr and enemies."
+  sections:
+    - title: "From every harm"
+      items: [audhu-min-diq-ad-dunya, audhu-min-jahd-al-bala, audhu-min-zawal-nimatik, audhu-min-al-faqr, audhu-min-al-ju, audhu-min-al-ajz-wal-qaswah, audhu-min-al-baras, audhu-min-sharri-sami, allahumma-ati-nafsi-taqwaha, audhu-an-akuna-fi-nafsi-aziman, rabbi-qini-shuhha-nafsi, audhu-min-qawlin-la-yusma, audhu-min-al-ajz-wal-kasal, audhu-min-sharri-ma-amiltu, audhu-min-munkarat-al-akhlaq, allahumma-aslih-li-dini, audhu-min-fitnat-as-sadr, audhu-bika-min-jari-as-su, audhu-min-yawm-as-su, audhu-min-arba, tahlil-100, allahumma-laka-aslamtu, allahumma-in-kunta-katabtana-ashqiya, audhu-min-al-hadm, allahumma-in-kunta-katabta-alayya-shiqwah]
+    - title: "From Shaytan and his whispers"
+      items: [fussilat-36, amantu-billah, radda-kaydahu-ilal-waswasah, hadid-3, muminun-97-98, istiftah-night-prayer, audhu-billah-when-angry, al-baqarah, dua-toilet, audhu-billahil-azim-mosque, dua-entering-mosque, allahumma-isimni-min-ash-shaytan, dua-leaving-mosque, la-ilaha-illallah-after-oath, tahlil-100, subhanallah-wa-bihamdihi-100, dua-intimacy]
+    - title: "From the evil eye and envy"
+      note: "The verses about envy are shown for their meaning; the supplications are the ones the Prophet ﷺ and Jibril used."
+      items: [baqarah-109, nisa-54, kahf-39, qalam-51-52, taha-25-28, ash-sharh, al-ikhlas, al-falaq, an-nas, audhu-bi-kalimatillah, uidhukuma, jibril-ruqyah, jibril-ruqyah-2, turbatu-ardina, imsah-al-bas, adhhib-al-bas, adhhib-anhu-harraha, istiftah-night-prayer]
+    - title: "From sihr"
+      note: "Ayat al-Kursi, al-Baqarah and the passages Shaykh Ibn Baz advised reciting to treat sihr, with the other recitations listed for it."
+      items: [ayat-al-kursi, baqarah-end, al-baqarah, audhu-bi-wajhillahil-azim-kab, araf-117-119, yunus-79-82, taha-65-69]
+    - title: "From enemies"
+      items: [allahumma-ayyidhu-bi-ruh-al-qudus, allahumma-ikfinihim, allahumma-inna-najaluka-fi-nuhurihim, ghafir-27, allahumma-mattini-bi-sami, kun-li-jaran-ibn-masud, allahu-aazzu-min-khalqihi-jamian]
+
+- id: sickness
+  group: duas
+  title: "Illness and visiting the sick"
+  description: "For healing, and what to say when visiting someone who is ill."
+  sections:
+    - title: "For healing"
+      items: [isra-82, yunus-57, al-fatihah, anbiya-83-84, hand-on-pain, asalullah-al-azim, adhhib-al-bas, imsah-al-bas]
+    - title: "Visiting the sick"
+      items: [allahumma-afihi-ishfihi, la-bas-tahur, asalullah-al-azim, adhhib-al-bas, alhamdulillah-alladhi-afani, inna-lillahi-ajurni]
+
+- id: shifa
+  group: duas
+  title: "A fuller collection for healing"
+  description: "Praise, trust, patience and supplication, in the order the collection gives them, for anyone seeking a cure."
+  sections:
+    - title: "Begin by praising Allah"
+      items: [subhanallah-wa-bihamdihi-100, subhana-rabbi-wa-bihamdih, subhanallah-walhamdulillah, allahu-akbar-kabira, kalimat-al-karb-ali, kalimat-ali-maghfirah, dua-al-karb, tahlil-100, dua-entering-market, la-ilaha-illallah-wallahu-akbar]
+    - title: "Send blessings on the Prophet ﷺ"
+      items: [allahumma-salli-ala-muhammad, salawat-an-nabiyy-al-ummi, salawat-azwajihi-wa-dhurriyyatihi, salawat-ibrahimiyyah]
+    - title: "Call on Allah by His beautiful names"
+      items: [araf-180, ya-dhal-jalali-wal-ikram, ya-hayyu-ya-qayyum, ismullah-al-azam-al-mannan, allahumma-antas-salam, ismullah-al-azam-al-ahad-as-samad, allahumma-rabbas-samawat, hashr-21-24]
+    - title: "Think well of Allah"
+      items: [anbiya-87-88, shuara-62, hud-61, yusuf-53, hud-90, ibrahim-39, hud-57, naml-40, baqarah-20, yusuf-21, zumar-36, hadid-4, tawbah-40, maryam-4, naml-62, fatir-2, shura-30, taghabun-11, hadid-22-23]
+    - title: "Entrust your affairs to Allah"
+      items: [ahzab-3, nisa-70, nisa-45, furqan-31, baqarah-137, ghafir-44, mumtahanah-4, hud-56, tawbah-51, imran-173-174, tawbah-129, hadid-4, talaq-2-3, hud-6]
+    - title: "The reward of patience"
+      items: [baqarah-153, imran-146, hud-115, zumar-10, araf-126, baqarah-250]
+    - title: "When worried or sad"
+      items: [ash-sharh, yusuf-87, yusuf-86, yunus-107, allahu-allahu-rabbi-la-sharika-lah, allahu-allahu-rabbi, anbiya-87-88, la-hawla-dawa-min-tisatin-wa-tisin, rabbi-ainni-wa-la-tuin-alayya, la-sahla-illa-ma-jaaltahu, allahumma-inni-abduka, allahumma-ijal-hammi-al-akhirah]
+    - title: "Against doubts and whispers"
+      items: [fussilat-36, sad-41, nahl-98-100, muminun-97-98, istiftah-night-prayer, audhu-billahil-azim-mosque, audhu-min-ghadabihi, radda-kaydahu-ilal-waswasah, hadid-3, amantu-billah, an-nas]
+    - title: "Ask for Allah's mercy and bounty"
+      items: [talaq-7, hijr-56, imran-74, nisa-32, allahumma-inni-asalukal-huda, allahumma-asaluka-rahmatan-tahdi-biha-qalbi, asaluka-min-fadlika-wa-rahmatik, allahumma-ahsin-aqibatana, dawat-al-makrub]
+    - title: "Ask Allah for well-being"
+      items: [sal-allaha-al-afwa-wal-afiyah, asalukal-muafah, innaka-afuwwun, allahumma-ighfir-li-warhamni, allahumma-afini-fi-badani, audhu-min-zawal-nimatik, allahumma-inni-asalukal-afiyah]
+    - title: "Seek forgiveness often"
+      items: [naml-46, astaghfirullah-wa-atubu-ilayh, astaghfirullah-al-hayy-al-qayyum, anbiya-87-88, qasas-16, rabbighfir-li-wa-tub-alayya, dua-between-two-prostrations, bismillah-wadatu-janbi-ighfir-dhanbi, allahumma-ighfir-li-dhunubi-wa-khatayaya-anishni, sayyid-al-istighfar, allahumma-ighfir-li-khatiati-wa-jahli]
+    - title: "Seek refuge from every evil"
+      items: [audhu-bi-kalimatillah, uidhukuma, bismillah-alladhi-la-yadurru, dua-toilet, audhu-min-al-baras, audhu-min-jahd-al-bala, audhu-min-al-hamm-wal-hazan, audhu-min-yawm-as-su, audhu-bi-ridaka-min-sakhatik, audhu-bi-wajhillahil-azim-kab, audhu-bi-kalimatillah-la-yujawizuhunna, allahumma-ikfinihim, allahumma-inna-najaluka-fi-nuhurihim, la-hawla-wa-la-quwwata-illa-billah]
+    - title: "Humility in supplication"
+      items: [allahumma-innaka-tasmau-kalami]
+    - title: "Healing is in Allah's hand"
+      items: [shuara-80, tawbah-14, isra-82, yunus-57]
+    - title: "Supplications for healing"
+      items: [subhana-dhil-jabarut, al-fatihah, al-ikhlas, al-falaq, an-nas, anbiya-83-84, najm-58, dukhan-12, anqus-min-al-marad, asalullah-al-azim, adhhib-al-bas-anta-at-tabib, imsah-al-bas, adhhib-al-bas, anas-ruqyah, hand-on-pain, jibril-ruqyah-2, jibril-ruqyah, turbatu-ardina, ayat-al-kursi, baqarah-end]
+    - title: "For the evil eye"
+      items: [adhhib-anhu-harraha, baqarah-109, nisa-54, kahf-39, qalam-51-52, taha-25-28, ash-sharh]
+    - title: "For sihr"
+      items: [taha-65-69, yunus-79-82, muminun-115-118, yasin-58, saffat-79, saffat-109, saffat-120, saffat-130, qadr-5, baqarah-137, isra-45-51, yasin-9]
+
+- id: forgiveness
+  group: duas
+  title: "Seeking forgiveness"
+  items: [nuh-10-12, allahumma-ighfir-li-dhanbi, rabbighfir-li-khatiati, allahumma-subhanaka-astaghfiruka, rabbighfir-li-wa-tub-alayya, allahumma-ighfir-li-warhamni, astaghfirullah-al-hayy-al-qayyum, astahdika-li-arshadi-amri, allahumma-ighfir-li-ma-akhtatu, bismillah-wadatu-janbi-ighfir-dhanbi, allahumma-ighfir-li-khatiati-wa-jahli, rabbi-ainni-wa-la-tuin-alayya, kalimat-ali-maghfirah, sayyid-al-istighfar, allahumma-asaluka-ath-thabat, kaffarat-al-majlis]
+
+- id: distress
+  group: duas
+  title: "Distress, sorrow and hardship"
+  description: "For worry, grief and difficulty, and supplications the Prophet ﷺ said are answered."
+  sections:
+    - title: "Relief from sorrow and distress"
+      items: [la-ilaha-illallah-yawman-min-dahrih, la-hawla-wa-la-quwwata-illa-billah, hasbunallahu-wa-nimal-wakil, yusuf-86, allahumma-ighfir-li-warhamni, dawat-dhin-nun, la-sahla-illa-ma-jaaltahu, allahu-allahu-rabbi, ya-hayyu-ya-qayyum, ighfir-lana-wa-lahu-wa-arihna-minhu, dua-al-karb, audhu-min-al-hamm-wal-hazan, dawat-al-makrub, kalimat-al-karb-ali, allahumma-inni-abduka, salawat-ibrahimiyyah]
+    - title: "Supplications that are answered"
+      items: [subhanallah-walhamdulillah, dawat-dhin-nun, ismullah-al-azam-al-mannan, ismullah-al-azam-al-ahad-as-samad, waking-at-night]
+
+- id: prayer
+  group: duas
+  title: "After prayer and istikharah"
+  description: "Remembrance after the obligatory prayers, and the prayer for guidance."
+  sections:
+    - title: "After the prayer"
+      items: [takbir-tasbih-ascending-descending, astaghfirullah, allahumma-antas-salam, allahumma-ainni-ala-dhikrika, rabbi-qini-adhabak, tasbih-33-33-34, tahlil-10-after-fajr, la-mania-lima-atayt, la-ilaha-illallah-mukhlisina, allahumma-ighfir-li-ma-qaddamtu, allahumma-ighfir-li-dhanbi-wa-yassir-li-amri, audhu-bika-min-al-jubn, audhu-min-arba, allahu-akbar-kabiran-adad-ash-shaf, ayat-al-kursi, al-ikhlas, al-falaq, an-nas, allahumma-ijal-fi-qalbi-nura, subhanallah-wa-la-ilaha-illallah-100-after-fajr, ilman-nafian]
+    - title: "Istikharah"
+      items: [istikharah]
+
+- id: travel
+  group: duas
+  title: "Travel"
+  description: "Setting out, riding, the journey, arriving and returning."
+  items: [astawdiukumullah, astawdiullaha-dinak, zawwadakallahu-at-taqwa, bismillah-when-mount-stumbles, riding-dua, zukhruf-13-14, takbir-tasbih-ascending-descending, travel-dua, hud-41, sami-a-sami-un, isra-80, dua-entering-town, muminun-29, audhu-bi-kalimatillah, alhamdulillah-alladhi-afani, dua-entering-market, tawban-tawban]
+
+- id: deceased
+  group: duas
+  title: "The deceased and the graves"
+  description: "Supplications in the funeral prayer and when visiting the graves."
+  sections:
+    - title: "For the deceased"
+      items: [janazah-ihtaja-ila-rahmatik, janazah-fi-dhimmatik, allahumma-ighfir-li-abi-salamah, janazah-ighfir-li-hayyina, janazah-ighfir-lahu-warhamhu, allahumma-aidhhu-min-adhab-al-qabr, ijalhu-lana-faratan-wa-salafan]
+    - title: "Visiting the graves"
+      items: [graveyard-salam-aishah, graveyard-salam-baqi, graveyard-salam-buraydah]
+
+- id: tranquillity
+  group: duas
+  title: "Verses of tranquillity"
+  description: "The verses in which Allah sends down tranquillity (sakinah) on His Messenger and the believers."
+  items: [baqarah-248, tawbah-26, tawbah-40, fath-4, fath-18, fath-26]

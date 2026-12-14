@@ -1,0 +1,24 @@
+id: allahu-allahu-rabbi-la-sharika-lah
+title: '"Allah, Allah is my Lord": when alarmed'
+arabic: اللهُ اللهُ رَبِّي، لَا شَرِيكَ لَهُ
+transliteration: Allahu Allahu Rabbi, la sharika lah.
+translation: Allah, Allah is my Lord; He has no partner.
+instructions: When something alarms or frightens you.
+context: >-
+  Thawban, the freed slave of the Prophet ﷺ, reports that when something alarmed the Prophet
+  ﷺ he would say this.
+sources:
+  - { collection: "al-Sunan al-Kubra (al-Nasa'i)", number: "10418", url: "https://shamela.ws/book/8361/14257" }
+  - { collection: "'Amal al-Yawm wal-Laylah (al-Nasa'i)", number: "657", url: "https://shamela.ws/book/6772/284" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows al-Nasa'i's al-Sunan al-Kubra 10418. Ibn al-Sunni's narration, quoted by
+  al-Nawawi in al-Adhkar (no. 353), reads "Huwallah, Allahu Rabbi la sharika lah", and one
+  narration of al-Tabarani reads "Huwallahu Rabbi la ushriku bihi shay'a". A similar wording,
+  "Allahu Allahu Rabbi la ushriku bihi shay'a", was taught to Asma' bint 'Umays for times of
+  distress (Abu Dawud 1525).
+tags: [distress, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan; al-Nasa'i narrates it from Duhaym.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/95", "url": "https://shamela.ws/book/30108/1487"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Jami' al-Saghir", "ref": "no. 4728 (al-Sahihah 2070)", "url": "https://shamela.ws/book/10757/795"}

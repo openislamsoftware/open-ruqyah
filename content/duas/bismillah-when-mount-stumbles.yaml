@@ -1,0 +1,31 @@
+id: bismillah-when-mount-stumbles
+title: '"Bismillah" when your mount or vehicle stumbles'
+arabic: بِسْمِ اللَّهِ
+transliteration: Bismillah.
+translation: In the name of Allah.
+instructions: >-
+  Said when your mount stumbles, instead of cursing the devil. People apply it to a car or any
+  ride that slips or breaks down; the narration itself speaks of a riding animal.
+context: >-
+  Abu al-Malih reports from a man who was riding behind the Prophet ﷺ when their animal
+  stumbled. The man said, "May the devil be ruined!" The Prophet ﷺ said: do not say that, for
+  when you say it he swells until he is like a house and says, "By my strength!" Say instead,
+  "In the name of Allah", for when you say that he shrinks until he is like a fly.
+sources:
+  - { collection: Sunan Abi Dawud, number: "4982", url: "https://shamela.ws/book/1726/6816" }
+  - { collection: Sunan Abi Dawud (al-Arna'ut ed.), number: "4982", url: "https://shamela.ws/book/117359/4225" }
+  - { collection: al-Mustadrak, number: "7792", url: "https://shamela.ws/book/2266/8642" }
+grading: { grade: sahih, by: "al-Hakim and al-Dhahabi (sahih); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 4982 (Muhyi al-Din 'Abd al-Hamid's edition); al-Arna'ut's
+  edition prints بِاسْمِ اللهِ. In al-Hakim's narration the devil "shrinks back" (خَنَسَ) until
+  he is like a fly, and the rider is named as Usamah ibn Malik, father of Abu al-Malih.
+  Al-Nawawi gives it under "What to say when one's mount stumbles" in al-Adhkar.
+tags: [travel, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "no. 7792", "url": "https://shamela.ws/book/2266/8642"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Sahih.", "quote": "صحيح", "work": "al-Talkhis", "ref": "no. 7792", "url": "https://shamela.ws/book/2266/8642"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Gives it as what to say when one's mount stumbles.", "work": "al-Adhkar", "ref": "no. 930", "url": "https://shamela.ws/book/1956/306"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 4982", "url": "https://shamela.ws/book/1726/6816"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih, though narrators differ over whether Abu Tamimah heard it from the rider directly.", "quote": "حديث صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 4982", "url": "https://shamela.ws/book/117359/4225"}

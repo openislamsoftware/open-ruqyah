@@ -11,6 +11,7 @@ import { More } from './pages/More'
 import { Contribute } from './pages/Contribute'
 import { About, DISCLAIMER } from './pages/About'
 import { FaqPage } from './pages/Faq'
+import { DuasPage } from './pages/Duas'
 import { NotFound } from './pages/NotFound'
 import { UpdateBanner } from './components/UpdateBanner'
 import { AskIcon, BookIcon, MoreIcon, StarMark, StepsIcon } from './components/Icons'
@@ -18,7 +19,7 @@ import { API_URL } from './config'
 import { LazyAsk } from './pages/LazyAsk'
 
 const TABS = [
-  { href: '#/', label: 'Ruqyah', match: ['', 'c', 'quran', 'dua'], Icon: StarMark },
+  { href: '#/', label: 'Ruqyah', match: ['', 'c', 'quran', 'dua', 'duas'], Icon: StarMark },
   { href: '#/guide', label: 'Guide', match: ['guide', 'programme'], Icon: StepsIcon },
   { href: '#/learn', label: 'Learn', match: ['learn', 'faq', 'books'], Icon: BookIcon },
   ...(API_URL ? [{ href: '#/ask', label: 'Ask', match: ['ask'], Icon: AskIcon }] : []),
@@ -81,6 +82,8 @@ function Page() {
       return <PassagePage id={b} />
     case 'dua':
       return <DuaPage id={b} />
+    case 'duas':
+      return <DuasPage />
     case 'guide':
       return b ? <GuideStep id={b} /> : <GuideIndex />
     case 'programme':

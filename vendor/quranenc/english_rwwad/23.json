@@ -30,15 +30,15 @@
    "aya": "4",
    "arabic_text": "وَٱلَّذِينَ هُمۡ لِلزَّكَوٰةِ فَٰعِلُونَ",
    "translation": "and those who give zakah[1],",
-   "footnotes": "[1] Zakah (lit.,) purification and growth. Paying alms purifies and increases wealth."
+   "footnotes": "[1] Zakah (lit., purification) and growth. Paying alms purifies and increases wealth."
   },
   {
    "id": "2678",
    "sura": "23",
    "aya": "5",
    "arabic_text": "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
-   "translation": "and those who guard their sexual desires[2],",
-   "footnotes": "[2] i.e., illegal sexual acts."
+   "translation": "and those who guard their private parts[1],",
+   "footnotes": "[1] i.e., guard them against unlawful sexual acts."
   },
   {
    "id": "2679",
@@ -85,32 +85,32 @@
    "sura": "23",
    "aya": "11",
    "arabic_text": "ٱلَّذِينَ يَرِثُونَ ٱلۡفِرۡدَوۡسَ هُمۡ فِيهَا خَٰلِدُونَ",
-   "translation": "who will inherit Paradise[3]; they will abide therein forever.",
-   "footnotes": "[3] Al-Firdaws: the highest rank in Paradise."
+   "translation": "who will inherit Paradise[1]; they will abide therein forever.",
+   "footnotes": "[1] Al-Firdaws: the highest rank in Paradise."
   },
   {
    "id": "2685",
    "sura": "23",
    "aya": "12",
    "arabic_text": "وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ مِن سُلَٰلَةٖ مِّن طِينٖ",
-   "translation": "We created man[4] from an extract of clay,",
-   "footnotes": "[4] i.e., Adam (عليه السلام)."
+   "translation": "We created man[1] from an extract of clay,",
+   "footnotes": "[1] i.e., Adam (عليه السلام)."
   },
   {
    "id": "2686",
    "sura": "23",
    "aya": "13",
    "arabic_text": "ثُمَّ جَعَلۡنَٰهُ نُطۡفَةٗ فِي قَرَارٖ مَّكِينٖ",
-   "translation": "then We placed him as a sperm-drop[5] in a safe place,",
-   "footnotes": "[5] i.e., a zygote."
+   "translation": "then We placed him as a sperm-drop[1] in a safe place,",
+   "footnotes": "[1] i.e., a zygote."
   },
   {
    "id": "2687",
    "sura": "23",
    "aya": "14",
    "arabic_text": "ثُمَّ خَلَقۡنَا ٱلنُّطۡفَةَ عَلَقَةٗ فَخَلَقۡنَا ٱلۡعَلَقَةَ مُضۡغَةٗ فَخَلَقۡنَا ٱلۡمُضۡغَةَ عِظَٰمٗا فَكَسَوۡنَا ٱلۡعِظَٰمَ لَحۡمٗا ثُمَّ أَنشَأۡنَٰهُ خَلۡقًا ءَاخَرَۚ فَتَبَارَكَ ٱللَّهُ أَحۡسَنُ ٱلۡخَٰلِقِينَ",
-   "translation": "then We made the sperm drop into a clinging clot, then We made the clinging clot into a lump, then We made the lump into bones, and We clothed the bones with flesh, and then We developed it into another creation[6]. So Blessed is Allah, the Best of Creators.",
-   "footnotes": "[6] After breathing the spirit into the embryo."
+   "translation": "then We made the sperm-drop into a clinging clot, then We made the clinging clot into a lump, then We made the lump into bones, and We clothed the bones with flesh, and then We developed it into another creation[1]. So Blessed is Allah, the Best of Creators.",
+   "footnotes": "[1] After breathing the spirit into the embryo."
   },
   {
    "id": "2688",
@@ -157,7 +157,7 @@
    "sura": "23",
    "aya": "20",
    "arabic_text": "وَشَجَرَةٗ تَخۡرُجُ مِن طُورِ سَيۡنَآءَ تَنۢبُتُ بِٱلدُّهۡنِ وَصِبۡغٖ لِّلۡأٓكِلِينَ",
-   "translation": "and [olive] tree that grows at Mount Sinai, producing oil and condiment for those who eat.",
+   "translation": "and an [olive] tree that grows at Mount Sinai, producing oil and condiment for those who eat.",
    "footnotes": ""
   },
   {
@@ -197,8 +197,8 @@
    "sura": "23",
    "aya": "25",
    "arabic_text": "إِنۡ هُوَ إِلَّا رَجُلُۢ بِهِۦ جِنَّةٞ فَتَرَبَّصُواْ بِهِۦ حَتَّىٰ حِينٖ",
-   "translation": "He is just a madman, so bear with him for a while[7].”",
-   "footnotes": "[7] Perhaps he may recover from his insanity or his affair may become clear to people."
+   "translation": "He is just a madman, so bear with him for a while[1].”",
+   "footnotes": "[1] Perhaps he may recover from his insanity or his affair may become clear to people."
   },
   {
    "id": "2699",
@@ -213,8 +213,8 @@
    "sura": "23",
    "aya": "27",
    "arabic_text": "فَأَوۡحَيۡنَآ إِلَيۡهِ أَنِ ٱصۡنَعِ ٱلۡفُلۡكَ بِأَعۡيُنِنَا وَوَحۡيِنَا فَإِذَا جَآءَ أَمۡرُنَا وَفَارَ ٱلتَّنُّورُ فَٱسۡلُكۡ فِيهَا مِن كُلّٖ زَوۡجَيۡنِ ٱثۡنَيۡنِ وَأَهۡلَكَ إِلَّا مَن سَبَقَ عَلَيۡهِ ٱلۡقَوۡلُ مِنۡهُمۡۖ وَلَا تُخَٰطِبۡنِي فِي ٱلَّذِينَ ظَلَمُوٓاْ إِنَّهُم مُّغۡرَقُونَ",
-   "translation": "So We inspired him [saying], “Make the Ark under Our Eyes and according to Our directions. Then when Our command comes and the oven bursts with water[8], take on board a pair of each species and your family, except those against whom the decree has already been passed. And do not plead with Me concerning those who have done wrong, for they will surely be drowned.”",
-   "footnotes": "[8] Or the fountains of the earth gush forth."
+   "translation": "So We inspired him [saying], “Make the Ark under Our Eyes and according to Our directions. Then when Our command comes and the oven bursts with water[1], take on board a pair of each species and your family, except those against whom the decree has already been passed. And do not plead with Me concerning those who have done wrong, for they will surely be drowned.”",
+   "footnotes": "[1] Or the fountains of the earth gush forth."
   },
   {
    "id": "2701",
@@ -229,7 +229,7 @@
    "sura": "23",
    "aya": "29",
    "arabic_text": "وَقُل رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ",
-   "translation": "And say: “My Lord, make my landing a blessed landing, for You provide the best landing’”.",
+   "translation": "And say, “My Lord, make my landing a blessed landing, for You provide the best landing.”",
    "footnotes": ""
   },
   {
@@ -245,16 +245,16 @@
    "sura": "23",
    "aya": "31",
    "arabic_text": "ثُمَّ أَنشَأۡنَا مِنۢ بَعۡدِهِمۡ قَرۡنًا ءَاخَرِينَ",
-   "translation": "Then We raised up after them another generation[9],",
-   "footnotes": "[9] i.e., the people of ‘Aad."
+   "translation": "Then We raised up after them another generation[1],",
+   "footnotes": "[1] i.e., the people of ‘Ād."
   },
   {
    "id": "2705",
    "sura": "23",
    "aya": "32",
    "arabic_text": "فَأَرۡسَلۡنَا فِيهِمۡ رَسُولٗا مِّنۡهُمۡ أَنِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥٓۚ أَفَلَا تَتَّقُونَ",
-   "translation": "and We sent to them a messenger[10] from among themselves [saying], “Worship Allah; you have no god other than Him. Will you not then fear Him?”",
-   "footnotes": "[10] i.e., Prophet Hūd, who was sent to the people of ‘Aad."
+   "translation": "and We sent to them a messenger[1] from among themselves [saying], “Worship Allah; you have no god other than Him. Will you not then fear Him?”",
+   "footnotes": "[1] i.e., Prophet Hūd, who was sent to the people of ‘Ād."
   },
   {
    "id": "2706",
@@ -285,8 +285,8 @@
    "sura": "23",
    "aya": "36",
    "arabic_text": "۞ هَيۡهَاتَ هَيۡهَاتَ لِمَا تُوعَدُونَ",
-   "translation": "Far-fetched, utterly far-fetched is what you are promised![11]",
-   "footnotes": "[11] i.e., How distant and improbable is the resurrection!"
+   "translation": "Far-fetched, utterly far-fetched is what you are promised[1]!",
+   "footnotes": "[1] i.e., How distant and improbable is the resurrection!"
   },
   {
    "id": "2710",
@@ -325,8 +325,8 @@
    "sura": "23",
    "aya": "41",
    "arabic_text": "فَأَخَذَتۡهُمُ ٱلصَّيۡحَةُ بِٱلۡحَقِّ فَجَعَلۡنَٰهُمۡ غُثَآءٗۚ فَبُعۡدٗا لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ",
-   "translation": "So the huge blast[12] overtook them in all justice, and We swept them away like scum[13]. So away with the wrongdoing people!",
-   "footnotes": "[12] i.e., a piercing cry.\n [13] Ghutha’ literally means the froth thrown out by flood waters on the banks."
+   "translation": "So the huge blast[1] overtook them in all justice, and We swept them away like scum[2]. So away with the wrongdoing people!",
+   "footnotes": "[1] i.e., a piercing cry.\n [2] Ghutha’ literally means the froth thrown out by flood waters on the banks."
   },
   {
    "id": "2715",
@@ -349,23 +349,23 @@
    "sura": "23",
    "aya": "44",
    "arabic_text": "ثُمَّ أَرۡسَلۡنَا رُسُلَنَا تَتۡرَاۖ كُلَّ مَا جَآءَ أُمَّةٗ رَّسُولُهَا كَذَّبُوهُۖ فَأَتۡبَعۡنَا بَعۡضَهُم بَعۡضٗا وَجَعَلۡنَٰهُمۡ أَحَادِيثَۚ فَبُعۡدٗا لِّقَوۡمٖ لَّا يُؤۡمِنُونَ",
-   "translation": "Then We sent Our messengers in succession: every time a messenger came to his people, they rejected him. So We destroyed them, one after the others, and made them mere tales[14]. Away with the people who refuse to believe[15]!",
-   "footnotes": "[14] i.e., history or lessons for people.\n [15] i.e., those who refuse to believe in the messengers."
+   "translation": "Then We sent Our messengers in succession: every time a messenger came to his people, they rejected him. So We destroyed them, one after another, and made them mere tales[1]. Away with the people who refuse to believe[2]!",
+   "footnotes": "[1] i.e., history or lessons for people.\n [2] i.e., those who refuse to believe in the messengers."
   },
   {
    "id": "2718",
    "sura": "23",
    "aya": "45",
    "arabic_text": "ثُمَّ أَرۡسَلۡنَا مُوسَىٰ وَأَخَاهُ هَٰرُونَ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ",
-   "translation": "Then We sent Moses and his brother Aaron with Our signs[16] and compelling proof[17]",
-   "footnotes": "[16] Allah sent them both with nine clear signs or miracles: the staff turning into a snake, the bright hand, famine, shortage of crops, floods, locusts, lice, frogs, and blood.\n [17] i.e., compelling proof that they were Allah’s messengers."
+   "translation": "Then We sent Moses and his brother Aaron with Our signs[1] and compelling proof[2]",
+   "footnotes": "[1] Allah sent them both with nine clear signs or miracles: the staff turning into a snake, the bright hand, famine, shortage of crops, floods, locusts, lice, frogs, and blood.\n [2] i.e., compelling proof that they were Allah’s messengers."
   },
   {
    "id": "2719",
    "sura": "23",
    "aya": "46",
    "arabic_text": "إِلَىٰ فِرۡعَوۡنَ وَمَلَإِيْهِۦ فَٱسۡتَكۡبَرُواْ وَكَانُواْ قَوۡمًا عَالِينَ",
-   "translation": "to Pharaoh and his chiefs, but they showed arrogance and were haughty people.",
+   "translation": "to Pharaoh and his chiefs, but they showed arrogance and were a haughty people.",
    "footnotes": ""
   },
   {
@@ -389,40 +389,40 @@
    "sura": "23",
    "aya": "49",
    "arabic_text": "وَلَقَدۡ ءَاتَيۡنَا مُوسَى ٱلۡكِتَٰبَ لَعَلَّهُمۡ يَهۡتَدُونَ",
-   "translation": "We gave Moses the Scripture so that they[18] might be guided.",
-   "footnotes": "[18] i.e., the Children of Israel."
+   "translation": "We gave Moses the Scripture so that they[1] might be guided.",
+   "footnotes": "[1] i.e., the Children of Israel."
   },
   {
    "id": "2723",
    "sura": "23",
    "aya": "50",
    "arabic_text": "وَجَعَلۡنَا ٱبۡنَ مَرۡيَمَ وَأُمَّهُۥٓ ءَايَةٗ وَءَاوَيۡنَٰهُمَآ إِلَىٰ رَبۡوَةٖ ذَاتِ قَرَارٖ وَمَعِينٖ",
-   "translation": "We made the son of Mary and his mother a sign[19] and sheltered them on a hillside – a place of rest and a flowing stream[20].",
-   "footnotes": "[19] The miraculous birth of Jesus is clear proof of Allah's Omnipotence that Mary gave birth to him without male interference.\n [20] Other Prophets were rejected for being human beings; whereas, people went to two extremes regarding Jesus: some considered him as divine, while some others went to the other extreme by accusing Mary of unchastity, although they were witnesses of the miraculous birth of Jesus and had heard him speak in the cradle."
+   "translation": "We made the son of Mary and his mother a sign[1] and sheltered them on a hillside – a place of rest and a flowing stream[2].",
+   "footnotes": "[1] The miraculous birth of Jesus is clear proof of Allah’s Omnipotence that Mary gave birth to him without male interference.\n [2] Other Prophets were rejected for being human beings; whereas, people went to two extremes regarding Jesus: some considered him as divine, while some others went to the other extreme by accusing Mary of unchastity, although they were witnesses of the miraculous birth of Jesus and had heard him speak in the cradle."
   },
   {
    "id": "2724",
    "sura": "23",
    "aya": "51",
    "arabic_text": "يَٰٓأَيُّهَا ٱلرُّسُلُ كُلُواْ مِنَ ٱلطَّيِّبَٰتِ وَٱعۡمَلُواْ صَٰلِحًاۖ إِنِّي بِمَا تَعۡمَلُونَ عَلِيمٞ",
-   "translation": "O messengers[21], eat from the lawful things[22] and act righteously, for I am All-Knowing of what you do.",
-   "footnotes": "[21] In this verse, all of the messengers have been addressed together, which indicates that they all belonged to the same community and their message was one. [22] They must be wholesome and earned in lawful ways."
+   "translation": "O messengers[1], eat from the lawful things[2] and act righteously, for I am All-Knowing of what you do.",
+   "footnotes": "[1] In this verse, all of the messengers have been addressed together, which indicates that they all belonged to the same community and their message was one.\n [2] They must be wholesome and earned in lawful ways."
   },
   {
    "id": "2725",
    "sura": "23",
    "aya": "52",
    "arabic_text": "وَإِنَّ هَٰذِهِۦٓ أُمَّتُكُمۡ أُمَّةٗ وَٰحِدَةٗ وَأَنَا۠ رَبُّكُمۡ فَٱتَّقُونِ",
-   "translation": "Indeed, this religion of yours is one religion[23], and I am your Lord, so fear Me.",
-   "footnotes": "[23] i.e., the religion of Islam, which is submission to the will of Allah."
+   "translation": "Indeed, this religion of yours is one religion[1], and I am your Lord, so fear Me.",
+   "footnotes": "[1] i.e., the religion of Islam, which is submission to the will of Allah."
   },
   {
    "id": "2726",
    "sura": "23",
    "aya": "53",
    "arabic_text": "فَتَقَطَّعُوٓاْ أَمۡرَهُم بَيۡنَهُمۡ زُبُرٗاۖ كُلُّ حِزۡبِۭ بِمَا لَدَيۡهِمۡ فَرِحُونَ",
-   "translation": "But people split up their religion into factions, each faction rejoicing in what it has[24].",
-   "footnotes": "[24] Of beliefs, opinions, and customs."
+   "translation": "But people split up their religion into factions, each faction rejoicing in what it has[1].",
+   "footnotes": "[1] Of beliefs, opinions, and customs."
   },
   {
    "id": "2727",
@@ -445,16 +445,16 @@
    "sura": "23",
    "aya": "56",
    "arabic_text": "نُسَارِعُ لَهُمۡ فِي ٱلۡخَيۡرَٰتِۚ بَل لَّا يَشۡعُرُونَ",
-   "translation": "that We hasten to them all that is good? No, but they do not perceive it[25].",
-   "footnotes": "[25] They do not perceive that the good things given to them in this world are but a trial for them to increase in sin and disobedience."
+   "translation": "that We hasten to them all that is good? No, but they do not perceive it[1].",
+   "footnotes": "[1] They do not perceive that the good things given to them in this world are but a trial for them to increase in sin and disobedience."
   },
   {
    "id": "2730",
    "sura": "23",
    "aya": "57",
    "arabic_text": "إِنَّ ٱلَّذِينَ هُم مِّنۡ خَشۡيَةِ رَبِّهِم مُّشۡفِقُونَ",
-   "translation": "Those who are in awe for fear of their Lord[26],",
-   "footnotes": "[26] In spite of their faith and righteousness, they are in awe of their Lord."
+   "translation": "Those who are in awe for fear of their Lord[1],",
+   "footnotes": "[1] In spite of their faith and righteousness, they are in awe of their Lord."
   },
   {
    "id": "2731",
@@ -477,8 +477,8 @@
    "sura": "23",
    "aya": "60",
    "arabic_text": "وَٱلَّذِينَ يُؤۡتُونَ مَآ ءَاتَواْ وَّقُلُوبُهُمۡ وَجِلَةٌ أَنَّهُمۡ إِلَىٰ رَبِّهِمۡ رَٰجِعُونَ",
-   "translation": "and those who do whatever [good] they do with their hearts fearful[27], knowing that they will return to their Lord –",
-   "footnotes": "[27] That their deeds may not be acceptable."
+   "translation": "and those who do whatever [good] they do with their hearts fearful[1], knowing that they will return to their Lord –",
+   "footnotes": "[1] That their deeds may not be acceptable."
   },
   {
    "id": "2734",
@@ -493,24 +493,24 @@
    "sura": "23",
    "aya": "62",
    "arabic_text": "وَلَا نُكَلِّفُ نَفۡسًا إِلَّا وُسۡعَهَاۚ وَلَدَيۡنَا كِتَٰبٞ يَنطِقُ بِٱلۡحَقِّ وَهُمۡ لَا يُظۡلَمُونَ",
-   "translation": "We do not burden a soul more than what it can bear. We have a Record [of their deeds][28] that tells the truth, and none will be wronged[29].",
-   "footnotes": "[28] It records every word he utters and every act he does. [29] By wrongfully punishing someone or diminishing the reward of those who did good."
+   "translation": "We do not burden a soul more than what it can bear. We have a Record [of their deeds][1] that tells the truth, and none will be wronged[2].",
+   "footnotes": "[1] It records every word he utters and every act he does.\n [2] By wrongfully punishing someone or diminishing the reward of those who did good."
   },
   {
    "id": "2736",
    "sura": "23",
    "aya": "63",
    "arabic_text": "بَلۡ قُلُوبُهُمۡ فِي غَمۡرَةٖ مِّنۡ هَٰذَا وَلَهُمۡ أَعۡمَٰلٞ مِّن دُونِ ذَٰلِكَ هُمۡ لَهَا عَٰمِلُونَ",
-   "translation": "But their hearts are oblivious to this[30], and they have other [evil] deeds that they are doing.",
-   "footnotes": "[30] They are heedless of the fact that everything they say or do is recorded in a Record, or that they are heedless of the Qur’an."
+   "translation": "But their hearts are oblivious to this[1], and they have other [evil] deeds that they are doing.",
+   "footnotes": "[1] They are heedless of the fact that everything they say or do is recorded in a Record, or that they are heedless of the Qur’an."
   },
   {
    "id": "2737",
    "sura": "23",
    "aya": "64",
    "arabic_text": "حَتَّىٰٓ إِذَآ أَخَذۡنَا مُتۡرَفِيهِم بِٱلۡعَذَابِ إِذَا هُمۡ يَجۡـَٔرُونَ",
-   "translation": "But as soon as We seize their affluent ones with punishment[31], they start crying for help.",
-   "footnotes": "[31] On the Day of Judgment."
+   "translation": "But as soon as We seize their affluent ones with punishment[1], they start crying for help.",
+   "footnotes": "[1] On the Day of Judgment."
   },
   {
    "id": "2738",
@@ -533,7 +533,7 @@
    "sura": "23",
    "aya": "67",
    "arabic_text": "مُسۡتَكۡبِرِينَ بِهِۦ سَٰمِرٗا تَهۡجُرُونَ",
-   "translation": "feeling proud of this [Sacred House], spending night in evil talks [about the Qur’an].”",
+   "translation": "feeling proud of this [Sacred House], spending the night in evil talk [about the Qur’an].”",
    "footnotes": ""
   },
   {
@@ -557,7 +557,7 @@
    "sura": "23",
    "aya": "70",
    "arabic_text": "أَمۡ يَقُولُونَ بِهِۦ جِنَّةُۢۚ بَلۡ جَآءَهُم بِٱلۡحَقِّ وَأَكۡثَرُهُمۡ لِلۡحَقِّ كَٰرِهُونَ",
-   "translation": "Or do they say, “There is madness in him?” Rather, he has come to them with the truth, but most of them are averse to the truth.",
+   "translation": "Or do they say, “There is madness in him”? Rather, he has come to them with the truth, but most of them are averse to the truth.",
    "footnotes": ""
   },
   {
@@ -565,7 +565,7 @@
    "sura": "23",
    "aya": "71",
    "arabic_text": "وَلَوِ ٱتَّبَعَ ٱلۡحَقُّ أَهۡوَآءَهُمۡ لَفَسَدَتِ ٱلسَّمَٰوَٰتُ وَٱلۡأَرۡضُ وَمَن فِيهِنَّۚ بَلۡ أَتَيۡنَٰهُم بِذِكۡرِهِمۡ فَهُمۡ عَن ذِكۡرِهِم مُّعۡرِضُونَ",
-   "translation": "Were the Truth to follow their desires, the heavens and earth, and all those who are therein would have been ruined. In fact, We have given them their Reminder, but they are averse to their Reminder.",
+   "translation": "Were the Truth to follow their desires, the heavens and earth, and all those who are therein would be ruined. In fact, We have given them their Reminder, but they are averse to their Reminder.",
    "footnotes": ""
   },
   {
@@ -573,8 +573,8 @@
    "sura": "23",
    "aya": "72",
    "arabic_text": "أَمۡ تَسۡـَٔلُهُمۡ خَرۡجٗا فَخَرَاجُ رَبِّكَ خَيۡرٞۖ وَهُوَ خَيۡرُ ٱلرَّٰزِقِينَ",
-   "translation": "Or do you ask them for some reward[32]? But the reward of your Lord is best[33], and He is the Best of Providers.",
-   "footnotes": "[32] Which did not actually happen.\n [33] This was another proof of the Prophet’s prophethood, for he was conveying the message without demanding any recompense for it; rather, he staked his peaceful life and relationships with his people for accomplishing his mission."
+   "translation": "Or do you ask them for some reward[1]? But the reward of your Lord is best[2], and He is the Best of Providers.",
+   "footnotes": "[1] Which did not actually happen.\n [2] This was another proof of the Prophet’s prophethood, for he was conveying the message without demanding any recompense for it; rather, he staked his peaceful life and relationships with his people for accomplishing his mission."
   },
   {
    "id": "2746",
@@ -597,8 +597,8 @@
    "sura": "23",
    "aya": "75",
    "arabic_text": "۞ وَلَوۡ رَحِمۡنَٰهُمۡ وَكَشَفۡنَا مَا بِهِم مِّن ضُرّٖ لَّلَجُّواْ فِي طُغۡيَٰنِهِمۡ يَعۡمَهُونَ",
-   "translation": "Even if We were to show them mercy and relieve their adversity[34], they would still persist in their transgression, wandering blindly.",
-   "footnotes": "[34] It refers to the famine which occurred in Makkah some time after the advent of prophethood."
+   "translation": "Even if We were to show them mercy and relieve their adversity[1], they would still persist in their transgression, wandering blindly.",
+   "footnotes": "[1] It refers to the famine which occurred in Makkah some time after the advent of prophethood."
   },
   {
    "id": "2749",
@@ -621,8 +621,8 @@
    "sura": "23",
    "aya": "78",
    "arabic_text": "وَهُوَ ٱلَّذِيٓ أَنشَأَ لَكُمُ ٱلسَّمۡعَ وَٱلۡأَبۡصَٰرَ وَٱلۡأَفۡـِٔدَةَۚ قَلِيلٗا مَّا تَشۡكُرُونَ",
-   "translation": "It is He Who gave you hearing, sight and hearts. How little you give thanks[35]!",
-   "footnotes": "[35] The disbelievers, instead of showing gratefulness for the blessings of eyes, ears, mind, and heart; show ingratitude to their Creator."
+   "translation": "It is He Who gave you hearing, sight and hearts. How little you give thanks[1]!",
+   "footnotes": "[1] The disbelievers, instead of showing gratefulness for the blessings of eyes, ears, mind, and heart; show ingratitude to their Creator."
   },
   {
    "id": "2752",
@@ -637,24 +637,24 @@
    "sura": "23",
    "aya": "80",
    "arabic_text": "وَهُوَ ٱلَّذِي يُحۡيِۦ وَيُمِيتُ وَلَهُ ٱخۡتِلَٰفُ ٱلَّيۡلِ وَٱلنَّهَارِۚ أَفَلَا تَعۡقِلُونَ",
-   "translation": "It is He Who gives life and causes death, and to Him belongs the alternation of night and day[36]. Do you not understand?",
-   "footnotes": "[36] The One Who possesses all these powers is the only One worthy of worship without any partners with Him."
+   "translation": "It is He Who gives life and causes death, and to Him belongs the alternation of night and day[1]. Do you not understand?",
+   "footnotes": "[1] The One Who possesses all these powers is the only One worthy of worship without any partners with Him."
   },
   {
    "id": "2754",
    "sura": "23",
    "aya": "81",
    "arabic_text": "بَلۡ قَالُواْ مِثۡلَ مَا قَالَ ٱلۡأَوَّلُونَ",
-   "translation": "But[37] they say the like of what the earlier peoples said.",
-   "footnotes": "[37] Instead of using their understanding and reason."
+   "translation": "But[1] they say the like of what the earlier peoples said.",
+   "footnotes": "[1] Instead of using their understanding and reason."
   },
   {
    "id": "2755",
    "sura": "23",
    "aya": "82",
    "arabic_text": "قَالُوٓاْ أَءِذَا مِتۡنَا وَكُنَّا تُرَابٗا وَعِظَٰمًا أَءِنَّا لَمَبۡعُوثُونَ",
-   "translation": "They say, “Is it that when we die and become dust and bones, will we really be resurrected[38]?",
-   "footnotes": "[38] The One Who created the earth and everything on it from nothing, it is easy for Him to re-create them once again."
+   "translation": "They say, “When we die and become dust and bones, will we really be resurrected[1]?",
+   "footnotes": "[1] For the One Who created the earth and everything on it from nothing, it is easy to re-create them once again."
   },
   {
    "id": "2756",
@@ -717,23 +717,23 @@
    "sura": "23",
    "aya": "90",
    "arabic_text": "بَلۡ أَتَيۡنَٰهُم بِٱلۡحَقِّ وَإِنَّهُمۡ لَكَٰذِبُونَ",
-   "translation": "In fact, We brought them the truth, but they are certainly liars[39].",
-   "footnotes": "[39] For claiming that Allah has partners and offspring, and that there is no life after death."
+   "translation": "In fact, We brought them the truth, but they are certainly liars[1].",
+   "footnotes": "[1] For claiming that Allah has partners and offspring, and that there is no life after death."
   },
   {
    "id": "2764",
    "sura": "23",
    "aya": "91",
    "arabic_text": "مَا ٱتَّخَذَ ٱللَّهُ مِن وَلَدٖ وَمَا كَانَ مَعَهُۥ مِنۡ إِلَٰهٍۚ إِذٗا لَّذَهَبَ كُلُّ إِلَٰهِۭ بِمَا خَلَقَ وَلَعَلَا بَعۡضُهُمۡ عَلَىٰ بَعۡضٖۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ",
-   "translation": "Allah has never begotten a son, nor is there any god besides Him. Otherwise, each god would have taken away what he had created, and each would have tried to gain supremacy over the other[40]. Glory be to Allah far above what they ascribe to Him!",
-   "footnotes": "[40] Then there would have been serious conflicts and wars among different sovereigns and gods."
+   "translation": "Allah has never begotten a son, nor is there any god besides Him. Otherwise, each god would have taken away what he had created, and each would have tried to gain supremacy over the other[1]. Glory be to Allah far above what they ascribe to Him!",
+   "footnotes": "[1] Then there would have been serious conflicts and wars among different sovereigns and gods."
   },
   {
    "id": "2765",
    "sura": "23",
    "aya": "92",
    "arabic_text": "عَٰلِمِ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ فَتَعَٰلَىٰ عَمَّا يُشۡرِكُونَ",
-   "translation": "Knower of the unseen and the seen. Exalted is He far above what they associate with Him!",
+   "translation": "[He is] the Knower of the unseen and the seen. Exalted is He far above what they associate with Him!",
    "footnotes": ""
   },
   {
@@ -741,16 +741,16 @@
    "sura": "23",
    "aya": "93",
    "arabic_text": "قُل رَّبِّ إِمَّا تُرِيَنِّي مَا يُوعَدُونَ",
-   "translation": "Say, “My Lord, if You show me what they[41] are warned of,",
-   "footnotes": "[41] i.e., the pagans of Makkah."
+   "translation": "Say, “My Lord, if You show me what they[1] are warned of,",
+   "footnotes": "[1] i.e., the pagans of Makkah."
   },
   {
    "id": "2767",
    "sura": "23",
    "aya": "94",
    "arabic_text": "رَبِّ فَلَا تَجۡعَلۡنِي فِي ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
-   "translation": "my Lord, then do not include me among the wrongdoing people[42].”",
-   "footnotes": "[42] Allah’s punishment should be dreaded by all; when it comes, it does not only destroy the wicked but may also involve the righteous."
+   "translation": "my Lord, then do not include me among the wrongdoing people[1].”",
+   "footnotes": "[1] Allah’s punishment should be dreaded by all; when it comes, it does not only destroy the wicked but may also involve the righteous."
   },
   {
    "id": "2768",
@@ -765,8 +765,8 @@
    "sura": "23",
    "aya": "96",
    "arabic_text": "ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ ٱلسَّيِّئَةَۚ نَحۡنُ أَعۡلَمُ بِمَا يَصِفُونَ",
-   "translation": "Repel evil with what is best; We know well what they claim[43].",
-   "footnotes": "[43] That there are other gods besides Allah, and that the Prophet is a liar, a poet, etc."
+   "translation": "Repel evil with what is best; We know well what they claim[1].",
+   "footnotes": "[1] That there are other gods besides Allah, and that the Prophet is a liar, a poet, etc."
   },
   {
    "id": "2770",
@@ -797,16 +797,16 @@
    "sura": "23",
    "aya": "100",
    "arabic_text": "لَعَلِّيٓ أَعۡمَلُ صَٰلِحٗا فِيمَا تَرَكۡتُۚ كَلَّآۚ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَاۖ وَمِن وَرَآئِهِم بَرۡزَخٌ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
-   "translation": "so that I may do righteous deeds in what I left behind.” No, it is only a word he utters. And behind them is a barrier until the Day they are resurrected[44]",
-   "footnotes": "[44] i.e., Once they die, there will be no chance of returning to the world, and they shall remain in that state until the Day of Resurrection."
+   "translation": "so that I may do righteous deeds in what I left behind.” No, it is only a word he utters. And behind them is a barrier until the Day they are resurrected[1].",
+   "footnotes": "[1] i.e., Once they die, there will be no chance of returning to the world, and they shall remain in that state until the Day of Resurrection."
   },
   {
    "id": "2774",
    "sura": "23",
    "aya": "101",
    "arabic_text": "فَإِذَا نُفِخَ فِي ٱلصُّورِ فَلَآ أَنسَابَ بَيۡنَهُمۡ يَوۡمَئِذٖ وَلَا يَتَسَآءَلُونَ",
-   "translation": "When the Trumpet is blown[45], there will be no kinship ties between them on that Day, nor will they ask about one another[46].",
-   "footnotes": "[45] When the Trumpet is blown on the Day of Resurrection by an angel, everyone on earth will die. Then it will be blown a second time, and all will raise for Judgment. See 39:68.\n [46] For everyone will be worried and anxious about his own plight."
+   "translation": "When the Trumpet is blown[1], there will be no kinship ties between them on that Day, nor will they ask about one another[2].",
+   "footnotes": "[1] When the Trumpet is blown on the Day of Resurrection by an angel, everyone on earth will die. Then it will be blown a second time, and all will raise for Judgment. See 39:68.\n [2] For everyone will be worried and anxious about his own plight."
   },
   {
    "id": "2775",
@@ -829,8 +829,8 @@
    "sura": "23",
    "aya": "104",
    "arabic_text": "تَلۡفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمۡ فِيهَا كَٰلِحُونَ",
-   "translation": "The Fire will scorch their faces, leaving them disfigured[47].",
-   "footnotes": "[47] Kālih means a face whose skin has been removed by scorching until the jaws are exposed."
+   "translation": "The Fire will scorch their faces, leaving them disfigured[1].",
+   "footnotes": "[1] Kālih means a face whose skin has been removed by scorching until the jaws are exposed."
   },
   {
    "id": "2778",
@@ -861,15 +861,15 @@
    "sura": "23",
    "aya": "108",
    "arabic_text": "قَالَ ٱخۡسَـُٔواْ فِيهَا وَلَا تُكَلِّمُونِ",
-   "translation": "Allah will say, “Stay therein despised and do not speak to Me[48].",
-   "footnotes": "[48] i.e., Do not plead your case with Me."
+   "translation": "Allah will say, “Stay therein despised and do not speak to Me[1].",
+   "footnotes": "[1] i.e., Do not plead your case with Me."
   },
   {
    "id": "2782",
    "sura": "23",
    "aya": "109",
    "arabic_text": "إِنَّهُۥ كَانَ فَرِيقٞ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
-   "translation": "There was a group of My slaves who used to pray, ‘Our Lord, we believe, so forgive us and have mercy upon us, and You are the Most Merciful of those who show mercy.’",
+   "translation": "There was a group of My slaves who used to pray, ‘Our Lord, we believe, so forgive us and have mercy upon us, and You are the Best of those who show mercy.’",
    "footnotes": ""
   },
   {
@@ -877,7 +877,7 @@
    "sura": "23",
    "aya": "110",
    "arabic_text": "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا حَتَّىٰٓ أَنسَوۡكُمۡ ذِكۡرِي وَكُنتُم مِّنۡهُمۡ تَضۡحَكُونَ",
-   "translation": "But you took them in mockery until they made you forget My remembrance, and you used to laugh at them.",
+   "translation": "But you took them as objects of ridicule until they made you forget My remembrance, and you used to laugh at them.",
    "footnotes": ""
   },
   {
@@ -901,16 +901,16 @@
    "sura": "23",
    "aya": "113",
    "arabic_text": "قَالُواْ لَبِثۡنَا يَوۡمًا أَوۡ بَعۡضَ يَوۡمٖ فَسۡـَٔلِ ٱلۡعَآدِّينَ",
-   "translation": "They will say, “We stayed for a day or part of a day; ask those who keep count.”[49]",
-   "footnotes": "[49] Compared to the duration and misery of their stay in Hell, their life in this world will seem extremely short to them."
+   "translation": "They will say, “We stayed for a day or part of a day; ask those who keep count.”[1]",
+   "footnotes": "[1] Compared to the duration and misery of their stay in Hell, their life in this world will seem extremely short to them."
   },
   {
    "id": "2787",
    "sura": "23",
    "aya": "114",
    "arabic_text": "قَٰلَ إِن لَّبِثۡتُمۡ إِلَّا قَلِيلٗاۖ لَّوۡ أَنَّكُمۡ كُنتُمۡ تَعۡلَمُونَ",
-   "translation": "Allah will say, “You only stayed for a while, if only you had known[50].",
-   "footnotes": "[50] That the life of this world was transitory and was a test, but you did not realize it."
+   "translation": "Allah will say, “You only stayed for a while, if only you had known[1].",
+   "footnotes": "[1] That the life of this world was transitory and was a test, but you did not realize it."
   },
   {
    "id": "2788",
@@ -925,23 +925,23 @@
    "sura": "23",
    "aya": "116",
    "arabic_text": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡكَرِيمِ",
-   "translation": "Exalted is Allah, the True Sovereign[51]! None has the right to be worshiped except Him, the Lord of the Honorable Throne.",
-   "footnotes": "[51] The One Who owns everything in existence."
+   "translation": "Exalted is Allah, the True Sovereign[1]! None has the right to be worshiped except Him, the Lord of the Honorable Throne.",
+   "footnotes": "[1] The One Who owns everything in existence."
   },
   {
    "id": "2790",
    "sura": "23",
    "aya": "117",
    "arabic_text": "وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ",
-   "translation": "Whoever invokes another god besides Allah, for which he has no proof, his reckoning will be with his Lord[52]. Indeed, the disbelievers will never succeed.",
-   "footnotes": "[52] i.e., he cannot escape His accountability."
+   "translation": "Whoever invokes another god besides Allah, for which he has no proof, his reckoning will be with his Lord[1]. Indeed, the disbelievers will never succeed.",
+   "footnotes": "[1] i.e., he cannot escape His accountability."
   },
   {
    "id": "2791",
    "sura": "23",
    "aya": "118",
    "arabic_text": "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
-   "translation": "Say, “My Lord, forgive and have mercy, and you are the Best of those who show mercy.”",
+   "translation": "Say, “My Lord, forgive and have mercy, and You are the Best of those who show mercy.”",
    "footnotes": ""
   }
  ]

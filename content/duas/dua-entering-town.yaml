@@ -1,0 +1,34 @@
+id: dua-entering-town
+title: On seeing a town you are about to enter
+arabic: اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ، وَرَبَّ الْأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، فَإِنَّا نَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ، وَخَيْرَ أَهْلِهَا، وَنَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ أَهْلِهَا، وَشَرِّ مَا فِيهَا
+transliteration: >-
+  Allahumma Rabbas-samawatis-sab'i wa ma azlaln, wa Rabbal-aradinas-sab'i wa ma aqlaln, wa
+  Rabbash-shayatini wa ma adlaln, wa Rabbar-riyahi wa ma dharayn, fa inna nas'aluka khayra
+  hadhihil-qaryati wa khayra ahliha, wa na'udhu bika min sharriha wa sharri ahliha wa sharri
+  ma fiha.
+translation: >-
+  O Allah, Lord of the seven heavens and all they shade, Lord of the seven earths and all
+  they carry, Lord of the devils and all they lead astray, Lord of the winds and all they
+  scatter: we ask You for the good of this town and the good of its people, and we seek
+  refuge in You from its evil, the evil of its people and the evil of what is in it.
+instructions: When you see a town or city you intend to enter.
+context: >-
+  Suhayb reports that whenever the Prophet ﷺ saw a town he meant to enter, he said this on
+  seeing it.
+sources:
+  - { collection: "al-Mustadrak (al-Hakim)", number: "2488", url: "https://shamela.ws/book/2266/2580" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1634", url: "https://shamela.ws/book/2266/1665" }
+  - { collection: Sahih Ibn Hibban, number: "2709", url: "https://shamela.ws/book/1729/3922" }
+grading: { grade: hasan, by: "al-Hakim (sahih isnad) with al-Dhahabi; Ibn Hibban (in his Sahih); Ibn Hajar (hasan, cited by al-Arna'ut)" }
+notes: >-
+  The Arabic follows al-Mustadrak 2488, where al-Dhahabi agrees it is sahih. Ibn Hibban's
+  wording puts the winds before the devils and begins "nas'aluka" without "fa inna". The
+  narrations say "qaryah" (town); the same is said for any town or city. Al-Nasa'i (al-Sunan
+  al-Kubra / 'Amal al-Yawm wa al-Laylah) and Ibn Khuzaymah also narrate it.
+tags: [travel, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "nos. 1634, 2488", "url": "https://shamela.ws/book/2266/2580"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Sahih.", "quote": "صحيح", "work": "Talkhis al-Mustadrak", "ref": "no. 2488", "url": "https://shamela.ws/book/2266/2580"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 2709", "url": "https://shamela.ws/book/1729/3922"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan, as Ibn Hajar said (quoted in al-Futuhat al-Rabbaniyyah).", "quote": "إسناده حسن كما قال الحافظ", "work": "Sahih Ibn Hibban (his edition)", "ref": "no. 2709", "url": "https://shamela.ws/book/1729/3922"}

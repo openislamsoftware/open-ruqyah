@@ -1,0 +1,35 @@
+id: asbahna-ala-fitrat-al-islam
+title: '"We have reached the morning upon the fitrah of Islam"'
+arabic: أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ
+transliteration: >-
+  Asbahna 'ala fitratil-Islam, wa 'ala kalimatil-ikhlas, wa 'ala dini nabiyyina Muhammadin
+  ﷺ, wa 'ala millati abina Ibrahima hanifan musliman, wa ma kana minal-mushrikin.
+translation: >-
+  We have reached the morning upon the natural way of Islam, upon the word of sincere faith,
+  upon the religion of our Prophet Muhammad ﷺ, and upon the way of our father Ibrahim, who
+  turned away from falsehood and submitted to Allah, and was not of those who associate
+  partners with Him.
+instructions: >-
+  In the morning. In the evening say "Amsayna" (we have reached the evening) in place of
+  "Asbahna".
+context: >-
+  'Abd al-Rahman ibn Abza reports that the Prophet ﷺ used to say this when he reached the
+  morning and the evening.
+sources:
+  - { collection: Musnad Ahmad, number: "15363", url: "https://shamela.ws/book/25794/11624", note: "morning and evening" }
+  - { collection: Musnad Ahmad, number: "15360", url: "https://shamela.ws/book/25794/11622" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "225", url: "https://shamela.ws/book/1956/80", note: "quoting Ibn al-Sunni's narration" }
+grading: { grade: sahih, by: "al-Nawawi (sahih isnad); Ibn Hajar (hasan); al-Arna'ut (sahih isnad)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 15363 (al-Risalah edition); 15360 has the same wording.
+  The narration says he said it morning and evening; the evening form with "amsayna" is how
+  scholars apply it, not a separate wording quoted here. Ibn al-Sunni's version (al-Adhkar)
+  ends "wa ma ana minal-mushrikin" (and I am not of those who associate partners) and drops
+  some of the "wa 'ala". Al-Nawawi remarks that the Prophet ﷺ saying "the religion of our
+  Prophet Muhammad" is not a problem: he may have said it aloud to teach others.
+tags: [morning, evening]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated by Ibn al-Sunni with a sahih chain.", "quote": "بإسناد صحيح", "work": "al-Adhkar", "ref": "no. 225", "url": "https://shamela.ws/book/1956/80"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "2/401", "url": "https://shamela.ws/book/30108/998"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih on the conditions of al-Bukhari and Muslim.", "quote": "إسناده صحيح على شرط الشيخين", "work": "Musnad Ahmad (his edition)", "ref": "no. 15360", "url": "https://shamela.ws/book/25794/11622"}

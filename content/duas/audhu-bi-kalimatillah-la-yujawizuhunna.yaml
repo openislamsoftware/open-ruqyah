@@ -1,0 +1,48 @@
+id: audhu-bi-kalimatillah-la-yujawizuhunna
+title: Refuge taught by Jibril on the night the devils came (Ibn Khanbash's report)
+arabic: أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ، وَلَا فَاجِرٌ مِنْ شَرِّ مَا خَلَقَ، وَذَرَأَ وَبَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ، يَا رَحْمَنُ
+transliteration: >-
+  A'udhu bi kalimatillahit-tammatil-lati la yujawizuhunna barrun wa la fajir, min sharri ma
+  khalaqa wa dhara'a wa bara', wa min sharri ma yanzilu minas-sama'i, wa min sharri ma ya'ruju
+  fiha, wa min sharri ma dhara'a fil-ard, wa min sharri ma yakhruju minha, wa min sharri fitanil-
+  layli wan-nahar, wa min sharri kulli tariqin illa tariqan yatruqu bi khayr, ya Rahman.
+translation: >-
+  I seek refuge in the perfect words of Allah, which neither the righteous nor the wicked can go
+  beyond, from the evil of what He created, spread out and brought into being; from the evil of
+  what comes down from the sky and the evil of what goes up into it; from the evil of what He has
+  spread out on the earth and the evil of what comes out of it; from the evil of the trials of
+  the night and the day; and from the evil of everyone who comes by night, except one who comes
+  with good, O Most Merciful.
+context: >-
+  Abu al-Tayyah reports that 'Abd al-Rahman ibn Khanbash was asked what the Prophet ﷺ did on the
+  night the devils plotted against him. He said the devils came down on him from the valleys and
+  the mountains, and among them was a devil with a flame of fire that he wanted to burn him with.
+  Jibril came and said, "Muhammad, say," and he asked, "What shall I say?" Jibril taught him these
+  words, and the devils' fire went out and Allah put them to flight. Imam Ahmad reports it. Its
+  grading is disputed: al-Arna'ut and his co-editors called the chain weak, while al-Albani
+  graded it sahih.
+sources:
+  - { collection: Musnad Ahmad, number: "15461", url: "https://shamela.ws/book/25794/11747" }
+  - { collection: Musnad Ahmad, number: "15460", url: "https://shamela.ws/book/25794/11745", note: "through Sayyar ibn Hatim, with a shorter wording" }
+  - { collection: "al-Silsilah al-Sahihah (al-Albani)", number: "2995", url: "https://shamela.ws/book/9442/4778" }
+  - { collection: "Majma' al-Zawa'id (al-Haythami)", number: "17068-17069", url: "https://shamela.ws/book/61/3189" }
+grading: { grade: daif, by: "Shu'ayb al-Arna'ut and co-editors (Musnad Ahmad, al-Risalah, 15460-15461): weak chain; al-Bukhari: its chain needs looking into. Al-Albani graded it sahih (al-Silsilah al-Sahihah 840 and 2995)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 15461 (al-Risalah edition), from 'Affan, from Ja'far ibn
+  Sulayman. Some manuscripts have بَرَأَ وَذَرَأَ in reverse order. In no. 15460, through Sayyar ibn
+  Hatim, Abu al-Tayyah asks Ibn Khanbash himself, and the words are shorter: they have
+  التَّامَّةِ, leave out "which neither the righteous nor the wicked can go beyond" and the two
+  phrases about the earth. Al-Arna'ut's notes add that Ibn Mas'ud's supporting report is munkar
+  and that Malik's version in al-Muwatta' (from Yahya ibn Sa'id) is mu'dal. Khalid ibn al-Walid's
+  report of a similar refuge for fear at night is in the entry "Refuge for someone frightened at
+  night". The short, authentic form "A'udhu bi kalimatillahit-tammati min sharri ma khalaq"
+  (Muslim 2708) is a separate entry.
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Bukhari", "died": "256 AH", "era": "classical", "says": "Lists Ibn Khanbash among the Companions and says the chain needs looking into (as reported by Ibn Hajar).", "quote": "وذكره البخاري في الصحابة، وقال في إسناده نظر", "work": "al-Isabah (Ibn Hajar)", "ref": "4/254, entry 5128", "url": "https://shamela.ws/book/9767/1997"}
+  - {"scholar": "Ibn Mandah", "died": "395 AH", "era": "classical", "says": "There is a break (irsal) in his narration; Ibn Hajar explains that Ibn Khanbash does not state that he heard it from the Prophet ﷺ.", "quote": "وقال ابن مندة: في حديثه إرسال", "work": "al-Isabah (Ibn Hajar)", "ref": "4/254-255", "url": "https://shamela.ws/book/9767/1998"}
+  - {"scholar": "al-Haythami", "died": "807 AH", "era": "classical", "says": "The narrators of one of Ahmad's two chains, and of some of al-Tabarani's, are those of the Sahih.", "quote": "وَرِجَالُ أَحَدِ إِسْنَادَيْ أَحْمَدَ وَأَبِي يَعْلَى وَبَعْضِ أَسَانِيدَ الطَّبَرَانِيِّ رِجَالُ الصَّحِيحِ", "work": "Majma' al-Zawa'id", "ref": "10/127, no. 17069", "url": "https://shamela.ws/book/61/3189"}
+  - {"scholar": "Shu'ayb al-Arna'ut and co-editors", "died": "1438 AH", "era": "contemporary", "says": "Weak chain: Ja'far ibn Sulayman narrates it alone, which is not accepted from him, and Sayyar ibn Hatim has objectionable reports.", "quote": "إسناده ضعيف", "work": "Musnad Ahmad (al-Risalah edition)", "ref": "nos. 15460-15461", "url": "https://shamela.ws/book/25794/11745"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "The chain is sahih, its narrators up to Ibn Khanbash meeting Muslim's conditions.", "quote": "والإسناد صحيح، رجاله إلى ابن خنبش على شرط مسلم", "work": "al-Silsilah al-Sahihah", "ref": "no. 840 (2/496)", "url": "https://shamela.ws/book/9442/1438"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Later: the chain through Sayyar is hasan; the other chains read like a mursal report.", "quote": "وهذا إسناد حسن من هذا الوجه", "work": "al-Silsilah al-Sahihah", "ref": "no. 2995 (6/1251)", "url": "https://shamela.ws/book/9442/4779"}

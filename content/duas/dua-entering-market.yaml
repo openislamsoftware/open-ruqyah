@@ -1,0 +1,38 @@
+id: dua-entering-market
+title: On entering the marketplace
+arabic: >-
+  لَا إِلَهَ إِلَّا اللهُ، وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ
+  لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, yuhyi wa yumitu wa huwa
+  hayyun la yamut, bi-yadihil-khayr, wa huwa 'ala kulli shay'in qadir.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise. He gives life and causes death, and He is the Ever-Living who does not
+  die. In His hand is all good, and He has power over all things.
+instructions: Said on entering a market (any place of buying and selling).
+context: >-
+  Salim ibn 'Abd Allah ibn 'Umar reports from his father from his grandfather, 'Umar, that the
+  Messenger of Allah ﷺ said: whoever enters the market and says this, Allah writes for him a
+  million good deeds, erases a million bad deeds and raises him a million degrees. In another
+  narration, in place of the degrees, He builds him a house in Paradise.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3428", url: "https://shamela.ws/book/7895/5805", note: "at-Tirmidhi: gharib" }
+  - { collection: "Jami' at-Tirmidhi", number: "3429", url: "https://shamela.ws/book/7895/5806", note: "'a house in Paradise'" }
+  - { collection: "Sahih al-Targhib (al-Albani)", number: "1694", url: "https://shamela.ws/book/171/938" }
+grading: { grade: hasan, by: "al-Mundhiri (isnad hasan); al-Hakim (sahih); al-Albani (hasan li-ghayrihi)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3428 (Bashshar's edition); al-Nawawi quotes the same wording in
+  al-Adhkar. The grading is disputed. At-Tirmidhi calls it gharib and says that 'Amr ibn Dinar,
+  the narrator in 3429, has been criticised. Al-Mundhiri calls the chain of 3428 connected and
+  hasan while noting a difference over Azhar ibn Sinan; al-Hakim narrated it by many routes and
+  graded one sahih; al-Albani and al-Arna'ut grade it hasan through its routes taken together.
+  The narration gives no number of times.
+tags: [praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib; in the second route, 'Amr ibn Dinar (the steward of the family of al-Zubayr) has been criticised.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "nos. 3428-3429", "url": "https://shamela.ws/book/7895/5805"}
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Its chain is connected and hasan, its narrators trustworthy, with a difference over Azhar ibn Sinan. He notes al-Hakim graded it sahih.", "quote": "وإسناده متصل حسن، ورواته ثقات أثبات، وفي أزهر بن سنان خلاف", "work": "al-Targhib wa al-Tarhib", "ref": "2/531", "url": "https://shamela.ws/book/13223/1134"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Gives it under what to say on entering the market, noting al-Hakim narrated it by many routes.", "work": "al-Adhkar", "ref": "no. 910", "url": "https://shamela.ws/book/1956/301"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan through supporting narrations (hasan li-ghayrihi); hasan in his rulings on al-Tirmidhi.", "quote": "حسن لغيره", "work": "Sahih al-Targhib", "ref": "no. 1694", "url": "https://shamela.ws/book/171/938"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan through all its routes taken together.", "quote": "وهو حديث حسن بمجوع طرقه", "work": "al-Adhkar (his notes)", "ref": "no. 910", "url": "https://shamela.ws/book/1956/301"}

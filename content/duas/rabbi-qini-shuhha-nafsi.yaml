@@ -1,0 +1,25 @@
+id: rabbi-qini-shuhha-nafsi
+title: '"My Lord, protect me from my own greed" (''Abd al-Rahman ibn ''Awf''s words)'
+arabic: رَبِّ قِنِي شُحَّ نَفْسِي، رَبِّ قِنِي شُحَّ نَفْسِي
+transliteration: Rabbi qini shuhha nafsi, Rabbi qini shuhha nafsi.
+translation: My Lord, protect me from the greed of my own soul. My Lord, protect me from the greed of my own soul.
+context: >-
+  These are the words of 'Abd al-Rahman ibn 'Awf, not of the Prophet ﷺ. Abu al-Hayyaj reports
+  that he saw an old man walking around the Ka'bah saying only this. He asked who it was and
+  was told 'Abd al-Rahman ibn 'Awf. When he asked him about it, 'Abd al-Rahman said: "If I am
+  protected from the greed of my soul, I am protected from theft, betrayal and other things."
+  The words echo the Qur'an: "Whoever is protected from the greed of his own soul, those are the
+  successful" (al-Hashr 59:9).
+sources:
+  - { collection: "Akhbar Makkah (al-Fakihi)", number: "415", url: "https://shamela.ws/book/22579/431" }
+  - { collection: "al-Musannaf (Ibn Abi Shaybah, ed. al-Shithri)", number: "31517", url: "https://shamela.ws/book/333/36152", note: "اللهم قني شح نفسي" }
+grading: { grade: hasan-sahih, by: "Muhammad ibn Mubarak Hukaymi (al-'Atiq 18/292): hasan sahih" }
+said_by: { name: "'Abd al-Rahman ibn 'Awf", role: companion }
+notes: >-
+  The Arabic follows al-Fakihi's Akhbar Makkah 415 (2nd printing), through Sufyan al-Thawri,
+  from Tariq ibn 'Abd al-Rahman, from Sa'id ibn Jubayr, from Abu al-Hayyaj. Ibn Abi Shaybah
+  reports it by the same route with the wording اللهم قني شح نفسي, said once.
+tags: [protection, self]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad ibn Mubarak Hukaymi", "era": "contemporary", "says": "Hasan sahih (after citing Ibn Abi Shaybah's and al-Fakihi's narrations).", "quote": "حسن صحيح", "work": "al-'Atiq", "ref": "18/292", "url": "https://shamela.ws/book/103/8792"}

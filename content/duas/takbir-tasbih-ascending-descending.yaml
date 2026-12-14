@@ -1,0 +1,28 @@
+id: takbir-tasbih-ascending-descending
+title: '"Allahu akbar" going up, "Subhanallah" going down'
+parts:
+  - arabic: اللهُ أَكْبَرُ
+    transliteration: Allahu akbar.
+    translation: (Going up) Allah is the Greatest.
+  - arabic: سُبْحَانَ اللهِ
+    transliteration: Subhanallah.
+    translation: (Going down) Glory be to Allah.
+translation: >-
+  Going up: Allah is the Greatest. Going down: Glory be to Allah.
+instructions: >-
+  On a journey, say "Allahu akbar" when climbing a rise and "Subhanallah" when going down into
+  a valley or slope.
+context: >-
+  Jabir ibn 'Abd Allah said: "When we went up we would say 'Allahu akbar', and when we went down
+  we would say 'Subhanallah'." Al-Bukhari places it under the chapters on travel and jihad.
+sources:
+  - { collection: Sahih al-Bukhari, number: "2993", url: "https://shamela.ws/book/1681/4741" }
+  - { collection: Sahih al-Bukhari, number: "2994", url: "https://shamela.ws/book/1681/4743" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: >-
+  Jabir describes what the Companions did (كُنَّا إِذَا صَعِدْنَا كَبَّرْنَا وَإِذَا نَزَلْنَا سَبَّحْنَا);
+  the narration does not quote the exact words, so the shortest forms of takbir and tasbih are
+  given. Bukhari 2994 has "tasawwabna" (went down a slope) for "nazalna". The narration gives
+  no number of times.
+tags: [travel, praise]
+review: { status: source-checked }

@@ -69,7 +69,7 @@
    "sura": "55",
    "aya": "9",
    "arabic_text": "وَأَقِيمُواْ ٱلۡوَزۡنَ بِٱلۡقِسۡطِ وَلَا تُخۡسِرُواْ ٱلۡمِيزَانَ",
-   "translation": "Therefore establish weights in justice, and do not give short measure.",
+   "translation": "Therefore maintain the weight with justice, and do not give short measure.",
    "footnotes": ""
   },
   {
@@ -85,7 +85,7 @@
    "sura": "55",
    "aya": "11",
    "arabic_text": "فِيهَا فَٰكِهَةٞ وَٱلنَّخۡلُ ذَاتُ ٱلۡأَكۡمَامِ",
-   "translation": "in which there are fruits and palm trees with date stalks,",
+   "translation": "in which there are fruits and palm trees with sheathed clusters,",
    "footnotes": ""
   },
   {
@@ -101,8 +101,8 @@
    "sura": "55",
    "aya": "13",
    "arabic_text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
-   "translation": "Then which of the favors of your Lord will you[3] deny?",
-   "footnotes": "[3] i.e., men and jinn."
+   "translation": "Then which of the favors of your Lord will you[1] deny?",
+   "footnotes": "[1] i.e., men and jinn."
   },
   {
    "id": "4915",
@@ -133,8 +133,8 @@
    "sura": "55",
    "aya": "17",
    "arabic_text": "رَبُّ ٱلۡمَشۡرِقَيۡنِ وَرَبُّ ٱلۡمَغۡرِبَيۡنِ",
-   "translation": "[He is] Lord of the two sunrises and Lord of the two sunsets[4].",
-   "footnotes": "[4] i.e., the points of sunrise in the east and sunset in the west in both summer and winter."
+   "translation": "[He is] Lord of the two sunrises and Lord of the two sunsets[1].",
+   "footnotes": "[1] i.e., the points of sunrise in the east and sunset in the west in both summer and winter."
   },
   {
    "id": "4919",
@@ -149,16 +149,16 @@
    "sura": "55",
    "aya": "19",
    "arabic_text": "مَرَجَ ٱلۡبَحۡرَيۡنِ يَلۡتَقِيَانِ",
-   "translation": "He merges the two seas meeting together[5],",
-   "footnotes": "[5] Two bodies of water or two sea waters of fresh and salty water."
+   "translation": "He released the two seas meeting one another[1],",
+   "footnotes": "[1] i.e., two bodies of water: one fresh and the other salty."
   },
   {
    "id": "4921",
    "sura": "55",
    "aya": "20",
    "arabic_text": "بَيۡنَهُمَا بَرۡزَخٞ لَّا يَبۡغِيَانِ",
-   "translation": "yet between them is a barrier so that they do not cross[6].",
-   "footnotes": "[6] See footnote 25:53."
+   "translation": "yet between them is a barrier so that neither encroaches upon the other[1].",
+   "footnotes": "[1] See footnote 25:53."
   },
   {
    "id": "4922",
@@ -213,8 +213,8 @@
    "sura": "55",
    "aya": "27",
    "arabic_text": "وَيَبۡقَىٰ وَجۡهُ رَبِّكَ ذُو ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
-   "translation": "but there will remain the Face of your Lord[7], full of Majesty and Honor.",
-   "footnotes": "[7] i.e., your Lord Himself."
+   "translation": "but there will remain the Face of your Lord[1], full of Majesty and Honor.",
+   "footnotes": "[1] i.e., your Lord Himself."
   },
   {
    "id": "4929",
@@ -229,8 +229,8 @@
    "sura": "55",
    "aya": "29",
    "arabic_text": "يَسۡـَٔلُهُۥ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ كُلَّ يَوۡمٍ هُوَ فِي شَأۡنٖ",
-   "translation": "All those in the heavens and earth ask of Him; every day He is engaged in some matters[8].",
-   "footnotes": "[8] Such as giving life and causing death, enriching some and impoverishing others, elevating some and debasing others, etc."
+   "translation": "All those in the heavens and earth ask of Him; every day He brings about some matter[1].",
+   "footnotes": "[1] Such as giving life and causing death, enriching some and impoverishing others, elevating some and debasing others, etc."
   },
   {
    "id": "4931",
@@ -277,8 +277,8 @@
    "sura": "55",
    "aya": "35",
    "arabic_text": "يُرۡسَلُ عَلَيۡكُمَا شُوَاظٞ مِّن نَّارٖ وَنُحَاسٞ فَلَا تَنتَصِرَانِ",
-   "translation": "There will be sent against you a flame of fire and smoke[9], and you will not be able to defend yourselves.",
-   "footnotes": "[9] It could also mean liquefied brass or copper."
+   "translation": "There will be sent against you a flame of fire and smoke[1], and you will not be able to defend yourselves.",
+   "footnotes": "[1] It could also mean liquefied brass or copper."
   },
   {
    "id": "4937",
@@ -293,8 +293,8 @@
    "sura": "55",
    "aya": "37",
    "arabic_text": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتۡ وَرۡدَةٗ كَٱلدِّهَانِ",
-   "translation": "When the heaven is split asunder and becomes crimson like [burnt] oil[10].",
-   "footnotes": "[10] Or like tanned skin or molten brass."
+   "translation": "When the heaven is split asunder and becomes crimson like [burnt] oil[1] – [how terrible will that be]!",
+   "footnotes": "[1] Or like tanned skin or molten brass."
   },
   {
    "id": "4939",
@@ -309,8 +309,8 @@
    "sura": "55",
    "aya": "39",
    "arabic_text": "فَيَوۡمَئِذٖ لَّا يُسۡـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٞ وَلَا جَآنّٞ",
-   "translation": "On that Day no human or jinn will be asked about his sin[11].",
-   "footnotes": "[11] For Allah knows their sins; they will only be interrogated as a form of punishment."
+   "translation": "On that Day no human or jinn will be asked about his sin[1].",
+   "footnotes": "[1] For Allah knows their sins; they will only be interrogated as a form of punishment."
   },
   {
    "id": "4941",
@@ -341,7 +341,7 @@
    "sura": "55",
    "aya": "43",
    "arabic_text": "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِي يُكَذِّبُ بِهَا ٱلۡمُجۡرِمُونَ",
-   "translation": "[They will be told] “This is the Hell that the wicked used to deny.”",
+   "translation": "[They will be told], “This is Hell that the wicked used to deny.”",
    "footnotes": ""
   },
   {
@@ -349,7 +349,7 @@
    "sura": "55",
    "aya": "44",
    "arabic_text": "يَطُوفُونَ بَيۡنَهَا وَبَيۡنَ حَمِيمٍ ءَانٖ",
-   "translation": "They will go round between it and scalding water.",
+   "translation": "They will go round between it and scalding water, intensely hot.",
    "footnotes": ""
   },
   {
@@ -357,16 +357,16 @@
    "sura": "55",
    "aya": "45",
    "arabic_text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
-   "translation": "Then which of the favors of your Lord will you deny[12]?",
-   "footnotes": "[12] Warning of the punishment in Hell is listed here as a favor as a reminder that the believers should be cautious of it and be saved of it on the Day of Judgment."
+   "translation": "Then which of the favors of your Lord will you deny[1]?",
+   "footnotes": "[1] Warning of the punishment in Hell is listed here as a favor as a reminder that the believers should be cautious of it and be saved of it on the Day of Judgment."
   },
   {
    "id": "4947",
    "sura": "55",
    "aya": "46",
    "arabic_text": "وَلِمَنۡ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
-   "translation": "For those who fear of standing before their Lord[13] will be two Gardens.",
-   "footnotes": "[13] On the Day of Judgment."
+   "translation": "For those who fear standing before their Lord[1] there will be two Gardens.",
+   "footnotes": "[1] On the Day of Judgment."
   },
   {
    "id": "4948",
@@ -429,7 +429,7 @@
    "sura": "55",
    "aya": "54",
    "arabic_text": "مُتَّكِـِٔينَ عَلَىٰ فُرُشِۭ بَطَآئِنُهَا مِنۡ إِسۡتَبۡرَقٖۚ وَجَنَى ٱلۡجَنَّتَيۡنِ دَانٖ",
-   "translation": "They will recline on couches lined with rich brocade, with the fruits of both gardens within reach.",
+   "translation": "They will recline on couches lined with rich brocade, with the fruits of both Gardens within reach.",
    "footnotes": ""
   },
   {
@@ -445,8 +445,8 @@
    "sura": "55",
    "aya": "56",
    "arabic_text": "فِيهِنَّ قَٰصِرَٰتُ ٱلطَّرۡفِ لَمۡ يَطۡمِثۡهُنَّ إِنسٞ قَبۡلَهُمۡ وَلَا جَآنّٞ",
-   "translation": "In them there will be maidens of restrained gaze[14], untouched[15] before them by any man or jinn.",
-   "footnotes": "[14] To their own mates, being chaste and modest.\n [15] Lit., the maidens have not been caused to bleed by loss of virginity."
+   "translation": "In them there will be maidens of restrained gaze[1], untouched[2] before them by any man or jinn.",
+   "footnotes": "[1] To their own mates, being chaste and modest.\n [2] Lit., the maidens have not been caused to bleed by loss of virginity."
   },
   {
    "id": "4958",
@@ -461,8 +461,8 @@
    "sura": "55",
    "aya": "58",
    "arabic_text": "كَأَنَّهُنَّ ٱلۡيَاقُوتُ وَٱلۡمَرۡجَانُ",
-   "translation": "As if they were rubies and pearls[16].",
-   "footnotes": "[16] In purity and beauty."
+   "translation": "As if they were rubies and coral[1].",
+   "footnotes": "[1] In purity and beauty."
   },
   {
    "id": "4960",
@@ -573,7 +573,7 @@
    "sura": "55",
    "aya": "72",
    "arabic_text": "حُورٞ مَّقۡصُورَٰتٞ فِي ٱلۡخِيَامِ",
-   "translation": "Maidens with gorgeous eyes, reserved in pavilions.",
+   "translation": "Maidens with beautiful dark eyes, reserved in pavilions.",
    "footnotes": ""
   },
   {
@@ -589,7 +589,7 @@
    "sura": "55",
    "aya": "74",
    "arabic_text": "لَمۡ يَطۡمِثۡهُنَّ إِنسٞ قَبۡلَهُمۡ وَلَا جَآنّٞ",
-   "translation": "No human or jinn has ever touched them before.",
+   "translation": "No human or jinn has ever touched them before them [i.e., their husbands].",
    "footnotes": ""
   },
   {
@@ -621,7 +621,7 @@
    "sura": "55",
    "aya": "78",
    "arabic_text": "تَبَٰرَكَ ٱسۡمُ رَبِّكَ ذِي ٱلۡجَلَٰلِ وَٱلۡإِكۡرَامِ",
-   "translation": "Blessed is the Name of your Lord, the Lord of Majesty and Honor.",
+   "translation": "Blessed is the Name of your Lord, full of Majesty and Honor.",
    "footnotes": ""
   }
  ]

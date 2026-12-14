@@ -19,7 +19,8 @@ the Qur'an and the authentic Sunnah.
 
 | Tab | What it does |
 | --- | --- |
-| **Ruqyah** | Five collections: core ruqyah, illness and pain, evil eye and envy, verses recited for sihr, daily protection. Arabic, English meaning, transliteration, repetition counters, sources, optional audio. |
+| **Ruqyah** | Collections: core ruqyah, illness and pain, daily protection, a longer ruqyah (with sections for sihr, the evil eye, the jinn and seeking refuge) and daily worship. Arabic, English meaning, transliteration, repetition counters, sources, optional audio. |
+| **Duas** | Supplications from the Qur'an and authentic Sunnah by topic (morning and evening, sleep, protection, illness, distress, forgiveness, prayer, travel and more), with search. Weak narrations and Companions' words are included with a clear label. Reached from the Ruqyah tab. |
 | **Guide** | Eight steps for performing ruqyah on yourself, from intention to the closing advice. Remembers where you stopped. |
 | **Learn** | Short lessons: what ruqyah shar'iyyah is, ruqyah and medical care, misconceptions and warning signs. |
 | **More** | Text size, translation and theme settings; audio downloads; suggest content; sources and licences. |
@@ -54,7 +55,7 @@ content/            all religious content (YAML and Markdown): edit here
   quran/passages.yaml   Qur'an passages, as references only (surah + ayah range)
   duas/*.yaml           one file per supplication
   evidence.yaml         hadith and scholarly statements cited by passages and lessons
-  collections.yaml      the collections on the Ruqyah tab
+  collections.yaml      the collections on the Ruqyah tab and the Duas page
   guide.yaml            the guided self-ruqyah steps
   library/*.md          lessons
   reciters.yaml         optional audio sources

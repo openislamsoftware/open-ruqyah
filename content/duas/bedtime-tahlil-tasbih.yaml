@@ -1,0 +1,33 @@
+id: bedtime-tahlil-tasbih
+title: Tahlil and tasbih at bedtime, for forgiveness
+arabic: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa 'ala kulli
+  shay'in qadir. La hawla wa la quwwata illa billah. Subhanallahi wal-hamdu lillahi wa la ilaha
+  illallahu wallahu akbar.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise, and He has power over all things. There is no power and no strength except
+  by Allah. Glory be to Allah, all praise is for Allah, there is no god but Allah, and Allah is
+  the Greatest.
+instructions: When you go to bed.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: whoever says this when he goes to his bed, Allah
+  forgives his sins (or his faults; the narrator Mis'ar was unsure which) even if they are like
+  the foam of the sea.
+sources:
+  - { collection: Sahih Ibn Hibban, number: "5528", url: "https://shamela.ws/book/1729/8180" }
+  - { collection: "Sahih al-Targhib (al-Albani)", number: "607", url: "https://shamela.ws/book/171/387" }
+grading: { grade: hasan, by: "Ibn Hibban (in his Sahih); Ibn Hajar (hasan); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Sahih Ibn Hibban 5528 (al-Ihsan). Al-Albani's Sahih al-Targhib quotes it with
+  "illa billahil-'Aliyyil-'Azim". Al-Nasa'i (al-Kubra, 'Amal al-Yawm wa al-Laylah 810-811)
+  narrates it through Shu'bah and Sufyan as Abu Hurayrah's own words, not attributed to the
+  Prophet ﷺ; Ibn Hajar mentions this and still graded it hasan.
+tags: [sleep, forgiveness, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 5528", "url": "https://shamela.ws/book/1729/8180"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan, noting that Shu'bah and Sufyan did not state that it was the Prophet's ﷺ words.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "1/117", "url": "https://shamela.ws/book/30108/127"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Targhib", "ref": "no. 607", "url": "https://shamela.ws/book/171/387"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "The narrators are trustworthy, but Habib ibn Abi Thabit is a mudallis and narrates it with 'an; al-Nasa'i's routes give it as Abu Hurayrah's own words.", "work": "Sahih Ibn Hibban (his edition), footnote", "ref": "no. 5528", "url": "https://shamela.ws/book/1729/8180"}

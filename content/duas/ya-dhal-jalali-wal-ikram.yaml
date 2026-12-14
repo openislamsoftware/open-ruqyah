@@ -1,0 +1,26 @@
+id: ya-dhal-jalali-wal-ikram
+title: '"O Possessor of Majesty and Honour"'
+arabic: يَا ذَا الْجَلَالِ وَالْإِكْرَامِ
+transliteration: Ya Dhal-Jalali wal-Ikram.
+translation: O Possessor of Majesty and Honour.
+instructions: Call on Allah with it often in your supplications.
+context: >-
+  Rabi'ah ibn 'Amir reports that he heard the Prophet ﷺ say: "Hold fast to 'Ya Dhal-Jalali
+  wal-Ikram'", meaning keep repeating it when you supplicate.
+sources:
+  - { collection: Musnad Ahmad, number: "17596", url: "https://shamela.ws/book/25794/14092" }
+  - { collection: "al-Mustadrak", number: "1836", url: "https://shamela.ws/book/2266/1870" }
+  - { collection: "Jami' at-Tirmidhi", number: "3525", url: "https://shamela.ws/book/7895/5976", note: "from Anas; at-Tirmidhi: gharib, not preserved through this route" }
+grading: { grade: sahih, by: "al-Hakim and al-Dhahabi (sahih al-isnad); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 17596 (al-Risalah edition). The narration through Anas in
+  at-Tirmidhi (3524 and 3525) is weak by at-Tirmidhi's own judgement; the narration of
+  Rabi'ah ibn 'Amir is the authentic one. "Alizzu" means hold to it and keep at it.
+tags: [praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih chain (the narration of Rabi'ah ibn 'Amir).", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "no. 1836", "url": "https://shamela.ws/book/2266/1870"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agrees with al-Hakim (as reported by the editors of Musnad Ahmad).", "quote": "وقال الحاكم: صحيح الإسناد، ووافقه الذهبي", "work": "al-Talkhis", "ref": "1/498-499", "url": "https://shamela.ws/book/25794/14092"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "The narration through Anas is gharib and not preserved; the correct version is from al-Hasan al-Basri without a Companion.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ وَلَيْسَ بِمَحْفُوظٍ", "work": "Jami' al-Tirmidhi", "ref": "no. 3525", "url": "https://shamela.ws/book/7895/5976"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih chain; its narrators are trustworthy.", "quote": "إسناده صحيح، رجاله ثقات", "work": "Musnad Ahmad (al-Risalah edition)", "ref": "no. 17596", "url": "https://shamela.ws/book/25794/14092"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3525", "url": "https://shamela.ws/book/1435/5813"}

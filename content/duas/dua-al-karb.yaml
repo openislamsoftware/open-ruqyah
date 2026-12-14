@@ -1,0 +1,28 @@
+id: dua-al-karb
+title: The supplication in times of distress
+arabic: >-
+  لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ
+  إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ
+transliteration: >-
+  La ilaha illallahul-'Azimul-Halim, la ilaha illallahu Rabbul-'arshil-'azim, la ilaha
+  illallahu Rabbus-samawati wa Rabbul-ardi wa Rabbul-'arshil-karim.
+translation: >-
+  There is no god but Allah, the Mighty, the Forbearing. There is no god but Allah, Lord of the
+  mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of
+  the noble Throne.
+instructions: At times of distress or when something weighs heavily on you.
+context: >-
+  Ibn 'Abbas reports that the Messenger of Allah ﷺ used to say this at times of distress. In
+  one narration in Muslim: when something troubled him.
+sources:
+  - { collection: Sahih al-Bukhari, number: "6346", url: "https://shamela.ws/book/1681/9517" }
+  - { collection: Sahih al-Bukhari, number: "6345", url: "https://shamela.ws/book/1681/9516", note: "shorter wording" }
+  - { collection: Sahih Muslim, number: "2730", url: "https://shamela.ws/book/711/8286" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 6346 in the Sultaniyya print; Muslim 2730 has the same words.
+  Bukhari 6345 has "la ilaha illallahu Rabbus-samawati wal-ardi Rabbul-'arshil-'azim" as its
+  second sentence and no third. Bukhari 7426 reads "al-'Alimul-Halim" ("the All-Knowing, the
+  Forbearing").
+tags: [distress]
+review: { status: source-checked }

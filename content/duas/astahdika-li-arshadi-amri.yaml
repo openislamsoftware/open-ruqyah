@@ -1,0 +1,32 @@
+id: astahdika-li-arshadi-amri
+title: '"Forgive my sins" and "guide me to the soundest course"'
+parts:
+  - arabic: اللهُمَّ اغْفِرْ لِي ذَنْبِي وَخَطَئِي وَعَمْدِي
+    transliteration: Allahummagh-fir li dhanbi wa khata'i wa 'amdi.
+    translation: O Allah, forgive me my sins, my mistakes and what I did deliberately.
+  - arabic: اللهُمَّ أَسْتَهْدِيكَ لِأَرْشَدِ أَمْرِي، وَأَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي
+    transliteration: Allahumma astahdika li arshadi amri, wa a'udhu bika min sharri nafsi.
+    translation: O Allah, I ask You to guide me to the soundest course in my affairs, and I seek refuge in You from the evil of my own self.
+translation: >-
+  O Allah, forgive me my sins, my mistakes and what I did deliberately. O Allah, I ask You to
+  guide me to the soundest course in my affairs, and I seek refuge in You from the evil of my own
+  self.
+context: >-
+  'Uthman ibn Abi al-'As and a woman (of Qays, or of Quraysh) both heard the Prophet ﷺ supplicate.
+  One of them heard him say the first supplication and the other heard him say the second.
+sources:
+  - { collection: Musnad Ahmad, number: "16269", url: "https://shamela.ws/book/25794/12741" }
+  - { collection: Sahih Ibn Hibban, number: "901", url: "https://shamela.ws/book/1729/1357" }
+grading: { grade: sahih, by: "Ibn Hibban (in his Sahih); al-Arna'ut: sahih chain on Muslim's conditions" }
+notes: >-
+  The Arabic follows Musnad Ahmad 16269 (al-Risalah edition). The editors note that one manuscript
+  has خَطَئِي without the "and" before it, and another has اللَّهُمَّ إِنِّي أَسْتَهْدِيكَ. Ibn
+  Hibban's wording is وَخَطَايَايَ وَعَمْدِي and اللَّهُمَّ إِنِّي أَسْتَهْدِيكَ لِأَرْشَدِ أُمُورِي.
+  The two supplications were heard separately; they are shown together because they come in one
+  narration. A similar request for forgiveness is in al-Bukhari and Muslim from Abu Musa.
+tags: [forgiveness, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 901", "url": "https://shamela.ws/book/1729/1357"}
+  - {"scholar": "al-Haythami", "died": "807 AH", "era": "classical", "says": "Its narrators are those of the Sahih (quoted by the editors of Sahih Ibn Hibban and the Musnad).", "quote": "ورجالهما رجال الصحيح", "work": "Majma' al-Zawa'id", "ref": "10/177", "url": "https://shamela.ws/book/1729/1357"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih on the conditions of Muslim; Hammad heard al-Jurayri before his memory declined.", "quote": "إسناده صحيح على شرط مسلم", "work": "Musnad Ahmad (his edition)", "ref": "no. 16269", "url": "https://shamela.ws/book/25794/12741"}

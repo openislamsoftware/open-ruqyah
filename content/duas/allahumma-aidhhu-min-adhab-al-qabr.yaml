@@ -1,0 +1,22 @@
+id: allahumma-aidhhu-min-adhab-al-qabr
+title: For a child's funeral prayer (Abu Hurayrah's practice)
+arabic: اللهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ
+transliteration: Allahumma a'idhhu min 'adhabil-qabr.
+translation: O Allah, protect him from the punishment of the grave.
+instructions: Said in the funeral prayer for a child.
+context: >-
+  These are the words of Abu Hurayrah, not of the Prophet ﷺ. Sa'id ibn al-Musayyab said: "I
+  prayed behind Abu Hurayrah over a child who had never committed a sin, and I heard him say"
+  this. Malik reports it in al-Muwatta'.
+sources:
+  - { collection: "al-Muwatta' (Yahya's narration, ed. al-A'zami)", number: "776", url: "https://shamela.ws/book/28107/1193" }
+  - { collection: "Mishkat al-Masabih (with al-Albani's notes)", number: "1689", url: "https://shamela.ws/book/8360/2006" }
+grading: { grade: sahih, by: "al-Albani (Mishkat al-Masabih 1689): sahih" }
+said_by: { name: "Abu Hurayrah", role: companion }
+notes: >-
+  The Arabic follows al-Muwatta' 776 (al-A'zami edition); the 'Abd al-Baqi edition (Kitab
+  al-Jana'iz 18) has the same wording. Al-Baghawi quotes it in Sharh al-Sunnah.
+tags: [deceased, children]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Mishkat al-Masabih (his edition)", "ref": "no. 1689", "url": "https://shamela.ws/book/8360/2006"}

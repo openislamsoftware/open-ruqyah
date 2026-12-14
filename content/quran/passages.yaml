@@ -8,6 +8,8 @@
 #   textual  - an authentic hadith names this passage for ruqyah or protection
 #   general  - recited under the general ruling that the Qur'an is a cure
 #              (al-Isra 17:82, Yunus 10:57); needs a scholar citation in `evidence`
+#   quran    - shown for what the verse itself says: a supplication or a reminder in the
+#              Qur'an. Makes no claim that it is a named ruqyah, so `evidence` is optional.
 #
 # review.status: draft | source-checked | scholar-reviewed
 #   draft items are left out of the app build.
@@ -36,6 +38,7 @@
     comes near them until morning.
   evidence:
     - ref: hadith-ayat-al-kursi
+    - ref: hadith-ayat-al-kursi-morning-evening
   review: { status: source-checked }
 
 - id: baqarah-end
@@ -60,6 +63,8 @@
     reciting them and wipe over his body.
   evidence:
     - ref: hadith-muawwidhat
+    - ref: hadith-quls-morning-evening
+    - ref: hadith-muawwidhat-after-salah
   review: { status: source-checked }
 
 - id: al-falaq
@@ -71,6 +76,8 @@
   summary: The Prophet ﷺ recited the Mu'awwidhat over himself and blew when he was ill.
   evidence:
     - ref: hadith-muawwidhat
+    - ref: hadith-quls-morning-evening
+    - ref: hadith-muawwidhat-after-salah
   review: { status: source-checked }
 
 - id: an-nas
@@ -82,6 +89,8 @@
   summary: The Prophet ﷺ recited the Mu'awwidhat over himself and blew when he was ill.
   evidence:
     - ref: hadith-muawwidhat
+    - ref: hadith-quls-morning-evening
+    - ref: hadith-muawwidhat-after-salah
   review: { status: source-checked }
 
 - id: al-kafirun
@@ -93,6 +102,7 @@
   summary: Listed by Shaykh Ibn Baz among the surahs to recite when treating sihr.
   evidence:
     - ref: ibn-baz-sihr-treatment
+    - ref: hadith-kafirun-bedtime
   review: { status: source-checked }
 
 - id: araf-117-119
@@ -342,4 +352,798 @@
   evidence:
     - ref: quran-is-cure
     - ref: jinn-magic-evil-eye-verses
+  review: { status: source-checked }
+
+# ---------- Supplications and reminders from the Qur'an (Duas page) ----------
+
+- id: baqarah-109
+  title: "Al-Baqarah 2:109 (wishing harm out of envy)"
+  surah: 2
+  from: 109
+  to: 109
+  basis: quran
+  summary: "Allah tells of those who, out of envy, wish to turn believers back to disbelief, and tells the believers to pardon and overlook until His command comes."
+  review: { status: source-checked }
+
+- id: nisa-54
+  title: "An-Nisa 4:54 (\"Do they envy people?\")"
+  surah: 4
+  from: 54
+  to: 54
+  basis: quran
+  summary: "Allah asks whether they envy people for what He has given them of His bounty."
+  review: { status: source-checked }
+
+- id: kahf-39
+  title: "Al-Kahf 18:39 (\"What Allah wills\")"
+  surah: 18
+  from: 39
+  to: 39
+  basis: quran
+  summary: "The believer asks his friend why, on entering his garden, he did not say: \"What Allah wills; there is no power except with Allah.\""
+  review: { status: source-checked }
+
+- id: taha-25-28
+  title: "Ta-Ha 20:25-28 (\"My Lord, expand my chest\")"
+  surah: 20
+  from: 25
+  to: 28
+  basis: quran
+  summary: "The supplication of Musa: that Allah expand his chest, ease his task and untie his tongue so that people understand him."
+  review: { status: source-checked }
+
+- id: ash-sharh
+  title: "Ash-Sharh 94 (The Expansion)"
+  surah: 94
+  from: 1
+  to: 8
+  basis: quran
+  summary: "Allah reminds His Messenger ﷺ that He expanded his chest and lifted his burden, and promises twice that with hardship comes ease."
+  review: { status: source-checked }
+
+- id: isra-82
+  title: "Al-Isra 17:82 (a healing and a mercy)"
+  surah: 17
+  from: 82
+  to: 82
+  basis: quran
+  summary: "Allah sends down in the Qur'an what is a healing and a mercy for the believers."
+  review: { status: source-checked }
+
+- id: yunus-57
+  title: "Yunus 10:57 (a healing for what is in the breasts)"
+  surah: 10
+  from: 57
+  to: 57
+  basis: quran
+  summary: "The Qur'an has come as an admonition from your Lord, a healing for what is in the breasts, and guidance and mercy for the believers."
+  review: { status: source-checked }
+
+- id: anbiya-83-84
+  title: "Al-Anbiya 21:83-84 (the supplication of Ayyub)"
+  surah: 21
+  from: 83
+  to: 84
+  basis: quran
+  summary: "Ayyub called on his Lord: \"Harm has touched me, and You are the Most Merciful of the merciful.\" Allah answered him and removed his harm."
+  review: { status: source-checked }
+
+- id: najm-58
+  title: "An-Najm 53:58 (\"None but Allah can remove it\")"
+  surah: 53
+  from: 58
+  to: 58
+  basis: quran
+  summary: "Said of the approaching Hour: none besides Allah can disclose it."
+  review: { status: source-checked }
+
+- id: dukhan-12
+  title: "Ad-Dukhan 44:12 (\"Our Lord, remove the punishment\")"
+  surah: 44
+  from: 12
+  to: 12
+  basis: quran
+  summary: "The cry of people when the punishment comes: \"Our Lord, remove the punishment from us; we will believe.\""
+  review: { status: source-checked }
+
+- id: shuara-80
+  title: "Ash-Shu'ara 26:80 (\"He cures me\")"
+  surah: 26
+  from: 80
+  to: 80
+  basis: quran
+  summary: "Ibrahim says: \"And when I fall ill, it is He who cures me.\""
+  review: { status: source-checked }
+
+- id: tawbah-14
+  title: "At-Tawbah 9:14 (\"and heal the breasts\")"
+  surah: 9
+  from: 14
+  to: 14
+  basis: quran
+  summary: "Allah will heal the breasts of a believing people."
+  review: { status: source-checked }
+
+- id: nuh-10-12
+  title: "Nuh 71:10-12 (the fruits of seeking forgiveness)"
+  surah: 71
+  from: 10
+  to: 12
+  basis: quran
+  summary: "Nuh tells his people to seek their Lord's forgiveness: He will send rain, and give them wealth, children, gardens and rivers."
+  review: { status: source-checked }
+
+- id: naml-46
+  title: "An-Naml 27:46 (\"Why do you not seek forgiveness?\")"
+  surah: 27
+  from: 46
+  to: 46
+  basis: quran
+  summary: "Salih asks his people: \"Why do you not seek Allah's forgiveness, so that you may be shown mercy?\""
+  review: { status: source-checked }
+
+- id: anbiya-87-88
+  title: "Al-Anbiya 21:87-88 (the supplication of Yunus)"
+  surah: 21
+  from: 87
+  to: 88
+  basis: quran
+  summary: "Yunus called out in the darkness: \"There is no god but You; glory be to You; I have been among the wrongdoers.\" Allah answered him and saved him from distress, and so He saves the believers."
+  review: { status: source-checked }
+
+- id: qasas-16
+  title: "Al-Qasas 28:16 (\"My Lord, I have wronged myself\")"
+  surah: 28
+  from: 16
+  to: 16
+  basis: quran
+  summary: "Musa says: \"My Lord, I have wronged myself, so forgive me,\" and Allah forgives him."
+  review: { status: source-checked }
+
+- id: yusuf-86
+  title: "Yusuf 12:86 (\"I complain of my grief to Allah\")"
+  surah: 12
+  from: 86
+  to: 86
+  basis: quran
+  summary: "Ya'qub says: \"I only complain of my anguish and my grief to Allah.\""
+  review: { status: source-checked }
+
+- id: yusuf-87
+  title: "Yusuf 12:87 (\"Do not despair of Allah's mercy\")"
+  surah: 12
+  from: 87
+  to: 87
+  basis: quran
+  summary: "Ya'qub tells his sons not to despair of relief from Allah: only the disbelieving people despair of it."
+  review: { status: source-checked }
+
+- id: yunus-107
+  title: "Yunus 10:107 (\"none can remove it but He\")"
+  surah: 10
+  from: 107
+  to: 107
+  basis: quran
+  summary: "If Allah touches you with harm, none can remove it but Him, and if He intends good for you, none can turn back His favour."
+  review: { status: source-checked }
+
+- id: zukhruf-13-14
+  title: "Az-Zukhruf 43:13-14 (on mounting a ride)"
+  surah: 43
+  from: 13
+  to: 14
+  basis: quran
+  summary: "\"Glory be to the One who has made this subservient to us, for we could not have done it ourselves, and to our Lord we will surely return.\""
+  review: { status: source-checked }
+
+- id: hud-41
+  title: "Hud 11:41 (\"In the name of Allah is its sailing\")"
+  surah: 11
+  from: 41
+  to: 41
+  basis: quran
+  summary: "Nuh tells those with him to board the ark: \"In the name of Allah is its course and its anchorage. My Lord is Forgiving, Merciful.\""
+  review: { status: source-checked }
+
+- id: isra-80
+  title: "Al-Isra 17:80 (\"Make my entry a sound entry\")"
+  surah: 17
+  from: 80
+  to: 80
+  basis: quran
+  summary: "\"My Lord, make my entry a sound entry and my exit a sound exit, and grant me from You a supporting authority.\""
+  review: { status: source-checked }
+
+- id: muminun-29
+  title: "Al-Mu'minun 23:29 (\"Let me land at a blessed landing place\")"
+  surah: 23
+  from: 29
+  to: 29
+  basis: quran
+  summary: "\"My Lord, let me land at a blessed landing place, for You are the best to bring to land.\""
+  review: { status: source-checked }
+
+- id: araf-180
+  title: "Al-A'raf 7:180 (call on Him by His names)"
+  surah: 7
+  from: 180
+  to: 180
+  basis: quran
+  summary: "To Allah belong the most beautiful names, so call on Him by them."
+  review: { status: source-checked }
+
+- id: shuara-62
+  title: "Ash-Shu'ara 26:62 (\"My Lord is with me\")"
+  surah: 26
+  from: 62
+  to: 62
+  basis: quran
+  summary: "Musa says, with the sea before him: \"No! My Lord is with me; He will guide me.\""
+  review: { status: source-checked }
+
+- id: hud-61
+  title: "Hud 11:61 (\"My Lord is near and responsive\")"
+  surah: 11
+  from: 61
+  to: 61
+  basis: quran
+  summary: "Salih tells his people to seek forgiveness and repent: \"My Lord is near and responsive.\""
+  review: { status: source-checked }
+
+- id: yusuf-53
+  title: "Yusuf 12:53 (\"My Lord is Forgiving, Merciful\")"
+  surah: 12
+  from: 53
+  to: 53
+  basis: quran
+  summary: "The soul commands evil except where my Lord has mercy. \"My Lord is Forgiving, Merciful.\""
+  review: { status: source-checked }
+
+- id: hud-90
+  title: "Hud 11:90 (\"My Lord is Merciful and Loving\")"
+  surah: 11
+  from: 90
+  to: 90
+  basis: quran
+  summary: "Shu'ayb tells his people to seek forgiveness and repent: \"My Lord is Merciful and Loving.\""
+  review: { status: source-checked }
+
+- id: ibrahim-39
+  title: "Ibrahim 14:39 (\"My Lord hears supplication\")"
+  surah: 14
+  from: 39
+  to: 39
+  basis: quran
+  summary: "Ibrahim praises Allah for granting him Isma'il and Ishaq in old age: \"My Lord hears supplication.\""
+  review: { status: source-checked }
+
+- id: hud-57
+  title: "Hud 11:57 (\"My Lord is Guardian over all things\")"
+  surah: 11
+  from: 57
+  to: 57
+  basis: quran
+  summary: "Hud tells his people: \"My Lord is Guardian over all things.\""
+  review: { status: source-checked }
+
+- id: naml-40
+  title: "An-Naml 27:40 (\"My Lord is Free of need, Generous\")"
+  surah: 27
+  from: 40
+  to: 40
+  basis: quran
+  summary: "Sulayman says this is from the favour of his Lord, to test whether he is grateful: \"My Lord is Free of need, Generous.\""
+  review: { status: source-checked }
+
+- id: baqarah-20
+  title: "Al-Baqarah 2:20 (\"Allah has power over all things\")"
+  surah: 2
+  from: 20
+  to: 20
+  basis: quran
+  summary: "The verse ends: \"Allah has power over all things.\""
+  review: { status: source-checked }
+
+- id: yusuf-21
+  title: "Yusuf 12:21 (\"Allah prevails in His affair\")"
+  surah: 12
+  from: 21
+  to: 21
+  basis: quran
+  summary: "Allah established Yusuf in the land: \"Allah prevails in His affair, but most people do not know.\""
+  review: { status: source-checked }
+
+- id: zumar-36
+  title: "Az-Zumar 39:36 (\"Is Allah not enough for His servant?\")"
+  surah: 39
+  from: 36
+  to: 36
+  basis: quran
+  summary: "Is Allah not sufficient for His servant?"
+  review: { status: source-checked }
+
+- id: hadid-4
+  title: "Al-Hadid 57:4 (\"He is with you wherever you are\")"
+  surah: 57
+  from: 4
+  to: 4
+  basis: quran
+  summary: "Allah created the heavens and the earth, knows all that enters and leaves them, and is with you wherever you are."
+  review: { status: source-checked }
+
+- id: tawbah-40
+  title: "At-Tawbah 9:40 (\"Do not grieve; Allah is with us\")"
+  surah: 9
+  from: 40
+  to: 40
+  basis: quran
+  summary: "In the cave, the Prophet ﷺ told his companion: \"Do not grieve; Allah is with us.\" Allah sent down His tranquillity upon him."
+  review: { status: source-checked }
+
+- id: maryam-4
+  title: "Maryam 19:4 (\"I have never been disappointed in calling You\")"
+  surah: 19
+  from: 4
+  to: 4
+  basis: quran
+  summary: "Zakariyya: \"My Lord, my bones have weakened ... and I have never been disappointed in my supplication to You, my Lord.\""
+  review: { status: source-checked }
+
+- id: naml-62
+  title: "An-Naml 27:62 (\"Who answers the one in distress?\")"
+  surah: 27
+  from: 62
+  to: 62
+  basis: quran
+  summary: "Who answers the one in distress when he calls on Him, and removes the harm?"
+  review: { status: source-checked }
+
+- id: fatir-2
+  title: "Fatir 35:2 (none can hold back His mercy)"
+  surah: 35
+  from: 2
+  to: 2
+  basis: quran
+  summary: "Whatever mercy Allah opens to people, none can hold it back, and whatever He withholds, none can release it after Him."
+  review: { status: source-checked }
+
+- id: shura-30
+  title: "Ash-Shura 42:30 (what befalls you)"
+  surah: 42
+  from: 30
+  to: 30
+  basis: quran
+  summary: "Whatever misfortune befalls you is because of what your hands have earned, and He pardons much."
+  review: { status: source-checked }
+
+- id: taghabun-11
+  title: "At-Taghabun 64:11 (no misfortune but by Allah's leave)"
+  surah: 64
+  from: 11
+  to: 11
+  basis: quran
+  summary: "No misfortune strikes except by Allah's leave, and whoever believes in Allah, He guides his heart."
+  review: { status: source-checked }
+
+- id: hadid-22-23
+  title: "Al-Hadid 57:22-23 (all is written)"
+  surah: 57
+  from: 22
+  to: 23
+  basis: quran
+  summary: "Every misfortune is in a record before it is brought into being, so that you do not grieve over what you missed nor exult over what you were given."
+  review: { status: source-checked }
+
+- id: talaq-7
+  title: "At-Talaq 65:7 (ease after hardship)"
+  surah: 65
+  from: 7
+  to: 7
+  basis: quran
+  summary: "Allah does not burden a soul beyond what He has given it, and Allah will bring ease after hardship."
+  review: { status: source-checked }
+
+- id: ahzab-3
+  title: "Al-Ahzab 33:3 (\"Allah is sufficient as a Trustee\")"
+  surah: 33
+  from: 3
+  to: 3
+  basis: quran
+  summary: "Put your trust in Allah, and Allah is sufficient as a Trustee."
+  review: { status: source-checked }
+
+- id: nisa-70
+  title: "An-Nisa 4:70 (\"Allah is sufficient as Knower\")"
+  surah: 4
+  from: 70
+  to: 70
+  basis: quran
+  summary: "That is the bounty from Allah, and Allah is sufficient as Knower."
+  review: { status: source-checked }
+
+- id: nisa-45
+  title: "An-Nisa 4:45 (\"Allah is sufficient as a Protector\")"
+  surah: 4
+  from: 45
+  to: 45
+  basis: quran
+  summary: "Allah knows your enemies best, and Allah is sufficient as a Protector and sufficient as a Helper."
+  review: { status: source-checked }
+
+- id: furqan-31
+  title: "Al-Furqan 25:31 (\"your Lord is sufficient as a Guide\")"
+  surah: 25
+  from: 31
+  to: 31
+  basis: quran
+  summary: "Your Lord is sufficient as a Guide and a Helper."
+  review: { status: source-checked }
+
+- id: baqarah-137
+  title: "Al-Baqarah 2:137 (\"Allah will suffice you against them\")"
+  surah: 2
+  from: 137
+  to: 137
+  basis: quran
+  summary: "Allah will suffice you against them, and He is the All-Hearing, the All-Knowing."
+  review: { status: source-checked }
+
+- id: ghafir-44
+  title: "Ghafir 40:44 (\"I entrust my affair to Allah\")"
+  surah: 40
+  from: 44
+  to: 44
+  basis: quran
+  summary: "The believer of Pharaoh's people says: \"I entrust my affair to Allah; Allah sees His servants.\""
+  review: { status: source-checked }
+
+- id: mumtahanah-4
+  title: "Al-Mumtahanah 60:4 (\"Our Lord, upon You we rely\")"
+  surah: 60
+  from: 4
+  to: 4
+  basis: quran
+  summary: "The supplication of Ibrahim and those with him: \"Our Lord, upon You we rely, to You we turn, and to You is the return.\""
+  review: { status: source-checked }
+
+- id: hud-56
+  title: "Hud 11:56 (\"I rely upon Allah\")"
+  surah: 11
+  from: 56
+  to: 56
+  basis: quran
+  summary: "Hud says: \"I have relied upon Allah, my Lord and your Lord.\""
+  review: { status: source-checked }
+
+- id: tawbah-51
+  title: "At-Tawbah 9:51 (\"Nothing befalls us but what Allah has written\")"
+  surah: 9
+  from: 51
+  to: 51
+  basis: quran
+  summary: "Say: \"Nothing will befall us except what Allah has written for us. He is our Protector,\" and upon Allah let the believers rely."
+  review: { status: source-checked }
+
+- id: imran-173-174
+  title: "Al 'Imran 3:173-174 (\"Allah is sufficient for us\")"
+  surah: 3
+  from: 173
+  to: 174
+  basis: quran
+  summary: "Told that people had gathered against them, the believers said: \"Allah is sufficient for us, and He is the best Disposer of affairs,\" and they returned with favour from Allah, untouched by harm."
+  review: { status: source-checked }
+
+- id: tawbah-129
+  title: "At-Tawbah 9:129 (\"Allah is sufficient for me\")"
+  surah: 9
+  from: 129
+  to: 129
+  basis: quran
+  summary: "\"Allah is sufficient for me; there is no god but Him. Upon Him I rely, and He is the Lord of the Mighty Throne.\""
+  review: { status: source-checked }
+
+- id: talaq-2-3
+  title: "At-Talaq 65:2-3 (whoever relies on Allah)"
+  surah: 65
+  from: 2
+  to: 3
+  basis: quran
+  summary: "The verses on divorce close: whoever fears Allah, He makes a way out for him and provides for him from where he does not expect, and whoever relies on Allah, He is sufficient for him."
+  review: { status: source-checked }
+
+- id: hud-6
+  title: "Hud 11:6 (every creature's provision)"
+  surah: 11
+  from: 6
+  to: 6
+  basis: quran
+  summary: "There is no creature on earth but that its provision is due from Allah."
+  review: { status: source-checked }
+
+- id: baqarah-153
+  title: "Al-Baqarah 2:153 (\"Allah is with the patient\")"
+  surah: 2
+  from: 153
+  to: 153
+  basis: quran
+  summary: "Seek help through patience and prayer; Allah is with the patient."
+  review: { status: source-checked }
+
+- id: imran-146
+  title: "Al 'Imran 3:146 (\"Allah loves the patient\")"
+  surah: 3
+  from: 146
+  to: 146
+  basis: quran
+  summary: "Many prophets fought alongside godly men who did not weaken or give in, and Allah loves the patient."
+  review: { status: source-checked }
+
+- id: hud-115
+  title: "Hud 11:115 (\"Be patient\")"
+  surah: 11
+  from: 115
+  to: 115
+  basis: quran
+  summary: "Be patient, for Allah does not let the reward of those who do good be lost."
+  review: { status: source-checked }
+
+- id: zumar-10
+  title: "Az-Zumar 39:10 (reward without measure)"
+  surah: 39
+  from: 10
+  to: 10
+  basis: quran
+  summary: "The patient will be given their reward without measure."
+  review: { status: source-checked }
+
+- id: araf-126
+  title: "Al-A'raf 7:126 (\"Our Lord, pour patience upon us\")"
+  surah: 7
+  from: 126
+  to: 126
+  basis: quran
+  summary: "The magicians who believed: \"Our Lord, pour patience upon us and let us die as Muslims.\""
+  review: { status: source-checked }
+
+- id: baqarah-250
+  title: "Al-Baqarah 2:250 (\"Our Lord, pour patience upon us\")"
+  surah: 2
+  from: 250
+  to: 250
+  basis: quran
+  summary: "Talut's army: \"Our Lord, pour patience upon us, make our feet firm and give us victory over the disbelieving people.\""
+  review: { status: source-checked }
+
+- id: sad-41
+  title: "Sad 38:41 (Ayyub calls on his Lord)"
+  surah: 38
+  from: 41
+  to: 41
+  basis: quran
+  summary: "Ayyub called to his Lord: \"Shaytan has touched me with hardship and torment.\""
+  review: { status: source-checked }
+
+- id: hijr-56
+  title: "Al-Hijr 15:56 (who despairs of His mercy?)"
+  surah: 15
+  from: 56
+  to: 56
+  basis: quran
+  summary: "Ibrahim says: \"And who despairs of his Lord's mercy except those who are astray?\""
+  review: { status: source-checked }
+
+- id: imran-74
+  title: "Al 'Imran 3:74 (He singles out for His mercy)"
+  surah: 3
+  from: 74
+  to: 74
+  basis: quran
+  summary: "He singles out for His mercy whom He wills, and Allah is the Possessor of great bounty."
+  review: { status: source-checked }
+
+- id: nisa-32
+  title: "An-Nisa 4:32 (\"Ask Allah of His bounty\")"
+  surah: 4
+  from: 32
+  to: 32
+  basis: quran
+  summary: "Do not wish for what Allah has favoured others with; ask Allah of His bounty."
+  review: { status: source-checked }
+
+- id: ghafir-27
+  title: "Ghafir 40:27 (\"I seek refuge in my Lord and your Lord\")"
+  surah: 40
+  from: 27
+  to: 27
+  basis: quran
+  summary: "Musa says: \"I seek refuge in my Lord and your Lord from every arrogant one who does not believe in the Day of Reckoning.\""
+  review: { status: source-checked }
+
+- id: hadid-3
+  title: "Al-Hadid 57:3 (\"He is the First and the Last\")"
+  surah: 57
+  from: 3
+  to: 3
+  basis: quran
+  evidence:
+    - ref: ibn-abbas-doubt-hadid-3
+  summary: "He is the First and the Last, the Manifest and the Hidden, and He has knowledge of all things."
+  review: { status: source-checked }
+
+- id: baqarah-248
+  title: "Al-Baqarah 2:248 (the Ark with tranquillity)"
+  surah: 2
+  from: 248
+  to: 248
+  basis: quran
+  summary: "The sign of Talut's kingship: the Ark, in which is tranquillity from your Lord."
+  review: { status: source-checked }
+
+- id: tawbah-26
+  title: "At-Tawbah 9:26 (tranquillity at Hunayn)"
+  surah: 9
+  from: 26
+  to: 26
+  basis: quran
+  summary: "Allah sent down His tranquillity upon His Messenger and the believers, and sent down forces you did not see."
+  review: { status: source-checked }
+
+- id: fath-4
+  title: "Al-Fath 48:4 (tranquillity into the hearts)"
+  surah: 48
+  from: 4
+  to: 4
+  basis: quran
+  summary: "He sent down tranquillity into the hearts of the believers so that they would increase in faith."
+  review: { status: source-checked }
+
+- id: fath-18
+  title: "Al-Fath 48:18 (the pledge under the tree)"
+  surah: 48
+  from: 18
+  to: 18
+  basis: quran
+  summary: "Allah was pleased with the believers when they pledged allegiance under the tree, and sent down tranquillity upon them."
+  review: { status: source-checked }
+
+- id: fath-26
+  title: "Al-Fath 48:26 (tranquillity upon the Messenger and the believers)"
+  surah: 48
+  from: 26
+  to: 26
+  basis: quran
+  summary: "Allah sent down His tranquillity upon His Messenger and the believers, and bound them to the word of taqwa."
+  review: { status: source-checked }
+
+# ---------- Surahs and verses recited at set times (Duas page) ----------
+
+- id: al-imran-190-200
+  title: "Al 'Imran 3:190-200 (on waking at night)"
+  surah: 3
+  from: 190
+  to: 200
+  basis: textual
+  summary: "The Prophet ﷺ woke in the night, wiped the sleep from his face and recited the last ten verses of Al 'Imran before making wudu' and praying."
+  evidence:
+    - ref: hadith-al-imran-on-waking
+  review: { status: source-checked }
+
+- id: al-mulk
+  title: "Al-Mulk (The Dominion), before sleeping"
+  surah: 67
+  from: 1
+  to: 30
+  basis: textual
+  summary: "Jabir reports that the Prophet ﷺ would not sleep until he had recited al-Sajdah and al-Mulk. The chain is disputed; the scholars' views are shown below."
+  evidence:
+    - ref: hadith-mulk-sajdah-bedtime
+  review: { status: source-checked }
+
+- id: as-sajdah
+  title: "As-Sajdah (The Prostration), before sleeping"
+  surah: 32
+  from: 1
+  to: 30
+  basis: textual
+  summary: "Recited with al-Mulk before sleeping, in Jabir's report. The chain is disputed; the scholars' views are shown below."
+  evidence:
+    - ref: hadith-mulk-sajdah-bedtime
+  review: { status: source-checked }
+
+- id: al-isra
+  title: "Al-Isra (The Night Journey), before sleeping"
+  surah: 17
+  from: 1
+  to: 111
+  basis: textual
+  summary: "'A'ishah reports that the Prophet ﷺ would not sleep until he had recited al-Zumar and al-Isra."
+  evidence:
+    - ref: hadith-zumar-isra-bedtime
+  review: { status: source-checked }
+
+- id: az-zumar
+  title: "Az-Zumar (The Groups), before sleeping"
+  surah: 39
+  from: 1
+  to: 75
+  basis: textual
+  summary: "'A'ishah reports that the Prophet ﷺ would not sleep until he had recited al-Zumar and al-Isra."
+  evidence:
+    - ref: hadith-zumar-isra-bedtime
+  review: { status: source-checked }
+
+# ---------- Verses some collections list for sihr (no reference for that use) ----------
+
+- id: yasin-58
+  title: "Ya-Sin 36:58 (\"Peace: a word from a Merciful Lord\")"
+  surah: 36
+  from: 58
+  to: 58
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: saffat-79
+  title: "As-Saffat 37:79 (\"Peace be upon Nuh\")"
+  surah: 37
+  from: 79
+  to: 79
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: saffat-109
+  title: "As-Saffat 37:109 (\"Peace be upon Ibrahim\")"
+  surah: 37
+  from: 109
+  to: 109
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: saffat-120
+  title: "As-Saffat 37:120 (\"Peace be upon Musa and Harun\")"
+  surah: 37
+  from: 120
+  to: 120
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: saffat-130
+  title: "As-Saffat 37:130 (\"Peace be upon Ilyas\")"
+  surah: 37
+  from: 130
+  to: 130
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: qadr-5
+  title: "Al-Qadr 97:5 (\"Peace it is until the dawn\")"
+  surah: 97
+  from: 5
+  to: 5
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: yasin-9
+  title: "Ya-Sin 36:9 (\"a barrier before them\")"
+  surah: 36
+  from: 9
+  to: 9
+  basis: quran
+  summary: "Some dua collections list this verse for treating sihr. No hadith or named scholar's reference for that use was found; it is shown for its meaning."
+  review: { status: source-checked }
+
+- id: al-baqarah
+  title: "Al-Baqarah (The Cow), the whole surah"
+  surah: 2
+  from: 1
+  to: 286
+  basis: textual
+  summary: "The Prophet ﷺ said: do not make your houses graves; Shaytan flees from a house in which Surat al-Baqarah is recited."
+  evidence:
+    - ref: muslim-baqarah-house
   review: { status: source-checked }

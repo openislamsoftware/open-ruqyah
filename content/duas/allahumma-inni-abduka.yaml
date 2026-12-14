@@ -1,0 +1,47 @@
+id: allahumma-inni-abduka
+title: '"O Allah, I am Your servant": for worry and grief'
+arabic: >-
+  اللهُمَّ إِنِّي عَبْدُكَ، وَابْنُ عَبْدِكَ، وَابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ،
+  عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ عَلَّمْتَهُ أَحَدًا
+  مِنْ خَلْقِكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ
+  الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجِلَاءَ حُزْنِي، وَذَهَابَ هَمِّي
+transliteration: >-
+  Allahumma inni 'abduk, wabnu 'abdik, wabnu amatik, nasiyati biyadik, madin fiyya hukmuk,
+  'adlun fiyya qada'uk. As'aluka bi-kulli ismin huwa lak, sammayta bihi nafsak, aw 'allamtahu
+  ahadan min khalqik, aw anzaltahu fi kitabik, awista'tharta bihi fi 'ilmil-ghaybi 'indak, an
+  taj'alal-Qur'ana rabi'a qalbi, wa nura sadri, wa jala'a huzni, wa dhahaba hammi.
+translation: >-
+  O Allah, I am Your servant, the son of Your servant, the son of Your maidservant. My forelock
+  is in Your hand; Your judgement over me is carried out, and Your decree for me is just. I ask
+  You by every name that is Yours, with which You have named Yourself, or taught to any of Your
+  creation, or sent down in Your Book, or kept to Yourself in the knowledge of the unseen with
+  You, to make the Qur'an the spring of my heart, the light of my chest, the removal of my
+  sadness and the departure of my worry.
+instructions: When worry or grief comes upon you.
+context: >-
+  'Abdullah ibn Mas'ud reports that the Messenger of Allah ﷺ said: no one is ever struck by
+  worry or grief and says this, except that Allah removes his worry and grief and replaces it
+  with joy. He was asked, "Should we not learn it?" He said: "Yes, whoever hears it should learn
+  it."
+sources:
+  - { collection: Musnad Ahmad, number: "3712", url: "https://shamela.ws/book/25794/2732" }
+  - { collection: Musnad Ahmad, number: "4318", url: "https://shamela.ws/book/25794/3255" }
+  - { collection: "Sahih Ibn Hibban", number: "972", url: "https://shamela.ws/book/1729/1427" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan); Ibn Hibban (in his Sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 3712 (al-Risalah edition), which places "aw 'allamtahu ahadan
+  min khalqik" before "aw anzaltahu fi kitabik"; Ahmad 4318 and Ibn Hibban 972 have them the
+  other way round, and Ibn Hibban has "nura basari" ("the light of my sight"). The discussion is
+  over the narrator Abu Salamah al-Juhani: al-Dhahabi and the editors of the Musnad treat him
+  as unknown, while al-Albani, Ahmad Shakir and the editor of Ibn Hibban identify him as the
+  trustworthy Musa ibn 'Abdullah al-Juhani. Ibn Hajar notes he is not alone in narrating it.
+tags: [distress, quran]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan. Abu Salamah al-Juhani is not alone in narrating it, and Ibn Hibban lists him among the trustworthy.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/100", "url": "https://shamela.ws/book/30108/1493"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 972", "url": "https://shamela.ws/book/1729/1427"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih chain, if it is free of a break between 'Abd al-Rahman and his father (as quoted by Ibn Hajar).", "quote": "صحيح الإسناد إن سلم من إرسال عبد الرحمن بن عبد الله", "work": "al-Mustadrak (quoted in Nata'ij al-Afkar)", "ref": "no. 1877", "url": "https://shamela.ws/book/30108/1493"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Objects that Abu Salamah al-Juhani is unknown (as quoted by Ibn Hajar).", "quote": "في السند أبو سلمة الجهني ما روى عنه إلا فضيل بن مرزوق، ولا يعرف اسمه ولا حاله", "work": "al-Talkhis (quoted in Nata'ij al-Afkar)", "ref": "no. 1877", "url": "https://shamela.ws/book/30108/1493"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih, after identifying Abu Salamah al-Juhani as a trustworthy narrator.", "work": "al-Silsilah al-Sahihah", "ref": "no. 199", "url": "https://shamela.ws/book/9442/381"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "In his edition of Sahih Ibn Hibban: sahih chain, its narrators are those of the Sahih.", "quote": "إسناده صحيح، رجاله رجال الصحيح", "work": "Sahih Ibn Hibban (his edition)", "ref": "no. 972", "url": "https://shamela.ws/book/1729/1427"}
+  - {"scholar": "Shu'ayb al-Arna'ut and others", "died": "1438 AH", "era": "contemporary", "says": "In the later edition of the Musnad: weak chain, as al-Daraqutni said, because Abu Salamah al-Juhani is unknown.", "quote": "إسناده ضعيف كما قال الدارقطني في \"العلل\"", "work": "Musnad Ahmad (al-Risalah edition)", "ref": "no. 3712", "url": "https://shamela.ws/book/25794/2732"}

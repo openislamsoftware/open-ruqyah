@@ -1,0 +1,24 @@
+id: audhu-min-al-ju
+title: Refuge from hunger and from betrayal
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْجُوعِ، فَإِنَّهُ بِئْسَ الضَّجِيعُ، وَأَعُوذُ بِكَ مِنَ الْخِيَانَةِ، فَإِنَّهَا بِئْسَتِ الْبِطَانَةُ
+transliteration: Allahumma inni a'udhu bika minal-ju', fa innahu bi'sad-daji', wa a'udhu bika minal-khiyanah, fa innaha bi'satil-bitanah.
+translation: >-
+  O Allah, I seek refuge in You from hunger, for it is an evil bedfellow, and I seek refuge
+  in You from betrayal, for it is an evil inner companion.
+context: Abu Hurayrah reports that the Prophet ﷺ used to say this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1547", url: "https://shamela.ws/book/1726/2070" }
+  - { collection: Sahih Ibn Hibban, number: "1029", url: "https://shamela.ws/book/1729/1478" }
+  - { collection: "Riyad al-Salihin (al-Nawawi)", number: "1485", url: "https://shamela.ws/book/2348/1636" }
+grading: { grade: hasan, by: "al-Nawawi (sahih isnad); Ibn Hibban (in his Sahih); al-Albani (hasan); al-Arna'ut (strong isnad)" }
+notes: >-
+  The Arabic follows Abu Dawud 1547; Ibn Hibban 1029 has the same wording. The chain includes
+  Muhammad ibn 'Ajlan, whom al-Arna'ut describes as truthful, which is why some grade it
+  hasan rather than sahih.
+tags: [protection, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated by Abu Dawud with a sahih chain.", "quote": "رواه أَبُو داود بإسناد صحيح", "work": "Riyad al-Salihin", "ref": "no. 1485", "url": "https://shamela.ws/book/2348/1636"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 1029", "url": "https://shamela.ws/book/1729/1478"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1547", "url": "https://shamela.ws/book/1726/2070"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Strong isnad.", "quote": "إسناده قوي", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1547", "url": "https://shamela.ws/book/117359/1267"}

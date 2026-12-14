@@ -1,0 +1,25 @@
+id: allahumma-ighfir-li-dhanbi-wa-yassir-li-amri
+title: '"Forgive my sin, ease my affair" (Abu Musa''s words after prayer)'
+arabic: اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَيَسِّرْ لِي أَمْرِي، وَبَارِكْ لِي فِي رِزْقِي
+transliteration: Allahummagh-fir li dhanbi, wa yassir li amri, wa barik li fi rizqi.
+translation: O Allah, forgive me my sin, make my affair easy for me, and bless me in my provision.
+instructions: Abu Musa said this when he finished his prayer.
+context: >-
+  These are the words of Abu Musa al-Ash'ari, not of the Prophet ﷺ. His son Abu Burdah reports
+  that when Abu Musa finished his prayer, he would say this. Ibn Abi Shaybah reports it in
+  al-Musannaf.
+sources:
+  - { collection: "al-Musannaf (Ibn Abi Shaybah, ed. al-Hut)", number: "3033", url: "https://shamela.ws/book/9944/3370" }
+grading: { grade: sahih, by: "al-Albani (Tamam al-Minnah p. 96): sahih chain to Abu Musa" }
+said_by: { name: "Abu Musa al-Ash'ari", role: companion }
+notes: >-
+  The Arabic follows Ibn Abi Shaybah 3033 (al-Hut edition). A similar supplication is reported
+  from Abu Musa as words of the Prophet ﷺ at wudu', through Abu Mijlaz (al-Nasa'i, 'Amal al-Yawm
+  wa al-Laylah). Al-Nawawi called its chain sahih; al-Albani held it broken between Abu Mijlaz
+  and Abu Musa, and said this narration as Abu Musa's own words is the sound one. Al-Albani adds that the supplication has
+  a supporting report, so saying it at any time, not tied to prayer or wudu', is good.
+tags: [after-salah, forgiveness, provision]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Ibn Abi Shaybah's narration from Abu Burdah, as Abu Musa's own words, has a sahih chain; this suggests the report is originally Abu Musa's words.", "quote": "وسنده صحيح وهذا يرجح أن الحديث أصله موقوف", "work": "Tamam al-Minnah", "ref": "p. 96", "url": "https://shamela.ws/book/11122/108"}
+  - {"scholar": "Muhammad ibn Mubarak Hukaymi", "era": "contemporary", "says": "Sahih chain.", "quote": "سند صحيح", "work": "al-'Atiq", "ref": "6/395", "url": "https://shamela.ws/book/103/2895"}

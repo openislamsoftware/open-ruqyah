@@ -1,0 +1,22 @@
+id: allahumma-antas-salam
+title: '"You are Peace": after the prayer'
+arabic: اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ
+transliteration: Allahumma antas-Salam, wa minkas-salam, tabarakta Dhal-Jalali wal-Ikram.
+translation: >-
+  O Allah, You are Peace and from You comes peace. Blessed are You, Possessor of Majesty and
+  Honour.
+instructions: After the salam that ends the prayer, after seeking forgiveness three times.
+context: >-
+  Thawban reports that when the Messenger of Allah ﷺ finished his prayer he asked forgiveness
+  three times and then said this. Al-Awza'i, a narrator, explained the forgiveness as saying
+  "Astaghfirullah, astaghfirullah". 'A'ishah reports that after the salam he sat only as long as
+  it takes to say these words.
+sources:
+  - { collection: Sahih Muslim, number: "591", url: "https://shamela.ws/book/711/1579" }
+  - { collection: Sahih Muslim, number: "592", url: "https://shamela.ws/book/711/1580", note: "from 'A'ishah" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 591. In Ibn Numayr's narration of 'A'ishah's hadith (Muslim 592) it
+  is "ya Dhal-Jalali wal-Ikram".
+tags: [after-salah, praise]
+review: { status: source-checked }

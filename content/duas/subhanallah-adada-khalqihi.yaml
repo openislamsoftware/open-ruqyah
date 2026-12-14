@@ -1,0 +1,26 @@
+id: subhanallah-adada-khalqihi
+title: '"Glory be to Allah ... as many as His creation"'
+arabic: سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ
+transliteration: Subhanallahi wa bi-hamdih, 'adada khalqih, wa rida nafsih, wa zinata 'arshih, wa midada kalimatih.
+translation: >-
+  Glory be to Allah and praise be to Him, as many times as the number of His creation, as much
+  as pleases Him, as much as the weight of His Throne, and as much as the ink of His words.
+repeat: 3
+instructions: The Prophet ﷺ said these words three times in the morning, after the dawn prayer.
+context: >-
+  Juwayriyah reports that the Prophet ﷺ left her early in the morning after he prayed Fajr while
+  she sat in her place of prayer, and came back in the late morning to find her still sitting
+  there. He said, "Since leaving you I have said four phrases three times. If they were weighed
+  against everything you have said since this morning, they would outweigh it," and he named
+  these words.
+sources:
+  - { collection: Sahih Muslim, number: "2726", url: "https://shamela.ws/book/711/8275" }
+  - { collection: Sahih Muslim, number: "2726", url: "https://shamela.ws/book/711/8276", note: "second chain: each phrase begins with سُبْحَانَ اللهِ" }
+  - { collection: "Jami' at-Tirmidhi", number: "3555", url: "https://shamela.ws/book/7895/6036", note: "at-Tirmidhi: hasan sahih; each phrase said three times" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows the first chain of Muslim 2726 (Turkish print). In Muslim's second chain
+  each phrase starts again with "subhanallah" (subhanallahi 'adada khalqih, subhanallahi rida
+  nafsih ...), and in at-Tirmidhi 3555 each of the four phrases is said three times in turn.
+tags: [morning, praise]
+review: { status: source-checked }

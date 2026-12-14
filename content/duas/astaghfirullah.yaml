@@ -1,0 +1,29 @@
+id: astaghfirullah
+title: '"Astaghfirullah": seeking forgiveness'
+arabic: أَسْتَغْفِرُ اللهَ
+transliteration: Astaghfirullah.
+translation: I ask Allah for forgiveness.
+instructions: >-
+  The Prophet ﷺ sought forgiveness one hundred times every day, and in Abu Musa's report one
+  hundred times every morning. After each obligatory prayer he said it three times.
+context: >-
+  Al-Agharr al-Muzani reports that the Messenger of Allah ﷺ said, "A covering comes over my
+  heart, and I ask Allah for forgiveness one hundred times a day." Abu Musa al-Ash'ari reports
+  that the Prophet ﷺ came to them while they were sitting and said, "There has not been a
+  morning in which I did not ask Allah for forgiveness one hundred times." Thawban reports that
+  when the Prophet ﷺ finished his prayer he sought forgiveness three times; al-Awza'i, one of
+  the narrators, was asked how, and said: you say "astaghfirullah, astaghfirullah".
+sources:
+  - { collection: Sahih Muslim, number: "2702", url: "https://shamela.ws/book/711/8213", note: "one hundred times a day" }
+  - { collection: Sahih Muslim, number: "591", url: "https://shamela.ws/book/711/1579", note: "three times after the prayer; the wording أَسْتَغْفِرُ اللهَ" }
+  - { collection: "al-Sunan al-Kubra (al-Nasa'i)", number: "10202", url: "https://shamela.ws/book/8361/13997", note: "Abu Musa: every morning" }
+  - { collection: "al-Jami' al-Saghir wa Ziyadatuh", number: "10471", url: "https://shamela.ws/book/21659/10471", note: "cites al-Tabarani from Abu Musa; al-Albani: sahih (Sahih al-Jami' 5534)" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic is al-Awza'i's explanation in Muslim 591. Abu Musa's report about the morning is not
+  in al-Bukhari or Muslim; al-Albani graded it sahih (Sahih al-Jami' 5534). The count of one
+  hundred a day rests on Muslim 2702.
+tags: [forgiveness, morning, after-salah]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Abu Musa's report (one hundred times every morning) is sahih.", "work": "Sahih al-Jami' (as given in al-Jami' al-Saghir wa Ziyadatuh)", "ref": "no. 5534", "url": "https://shamela.ws/book/21659/10471"}

@@ -488,3 +488,160 @@
     - { collection: "Majmu' Fatawa Ibn Baz", number: "30/103-105", url: "https://shamela.ws/book/21537/15907" }
     - { collection: "Majmu' Fatawa Ibn Baz", number: "12/118", url: "https://shamela.ws/book/21537/6159", note: "behind an innovator" }
     - { collection: "Majmu' Fatawa Ibn Baz", number: "12/110", url: "https://shamela.ws/book/21537/6148", note: "behind one who calls on other than Allah" }
+
+# ---------- Recitations from the duas collections ----------
+
+- id: hadith-ayat-al-kursi-morning-evening
+  kind: hadith
+  title: Ayat al-Kursi in the morning and evening
+  arabic: >-
+    قَالَ: مَا يُجِيرُنَا مِنْكُمْ؟ قَالَ: تَقْرَأُ آيَةَ الْكُرْسِيِّ مِنْ سُورَةِ الْبَقَرَةِ ... إِذَا قَرَأْتَهَا غُدْوَةً أُجِرْتَ مِنَّا
+    حَتَّى تُمْسِيَ، وَإِذَا قَرَأْتَهَا حِينَ تُمْسِي أُجِرْتَ مِنَّا حَتَّى تُصْبِحَ، قَالَ أُبَيٌّ فَغَدَوْتُ إِلَى رَسُولِ اللَّهِ
+    صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَأَخْبَرْتُهُ بِذَلِكَ، فَقَالَ: «صَدَقَ الْخَبِيثُ»
+  summary: >-
+    Ubayy ibn Ka'b found his store of dates going down and kept watch one night. A jinn in the
+    form of a youth came; Ubayy asked what would protect them from the jinn, and he said: Ayat
+    al-Kursi from Surat al-Baqarah. "If you recite it in the morning you are protected from us
+    until evening, and if you recite it in the evening you are protected from us until
+    morning." Ubayy told the Prophet ﷺ, who said, "The wicked one told the truth."
+  sources:
+    - { collection: "al-Mustadrak (al-Hakim)", number: "2064", url: "https://shamela.ws/book/2266/2117", note: "Dar al-Kutub al-'Ilmiyyah numbering" }
+    - { collection: Sahih Ibn Hibban, number: "784", url: "https://shamela.ws/book/1729/1237" }
+    - { collection: "Sahih al-Targhib (al-Albani)", number: "662", url: "https://shamela.ws/book/171/414" }
+  grading: { grade: sahih, by: "al-Hakim (sahih isnad), with al-Dhahabi; al-Mundhiri (isnad jayyid); Ibn Hibban; al-Albani (sahih)" }
+  opinions:
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Its chain is sahih.", "quote": "هذا حديث صحيح الإسناد", "work": "al-Mustadrak", "ref": "no. 2064", "url": "https://shamela.ws/book/2266/2117"}
+    - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Al-Nasa'i and al-Tabarani narrate it with a good chain.", "quote": "رواه النسائي والطبراني بإسناد جيد", "work": "al-Targhib wa al-Tarhib", "ref": "1/458 (ed. 'Umarah)", "url": "https://shamela.ws/book/13223/457"}
+    - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 784", "url": "https://shamela.ws/book/1729/1237"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad qawi (strong). He notes al-Haythami's verdict on al-Tabarani's chain, \"its men are trustworthy\" (Majma' al-Zawa'id 10/117-118), and that al-Dhahabi agreed with al-Hakim.", "quote": "إسناده قوي", "work": "Sahih Ibn Hibban (his edition), footnote", "ref": "no. 784", "url": "https://shamela.ws/book/1729/1238"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Targhib", "ref": "no. 662", "url": "https://shamela.ws/book/171/414"}
+
+- id: hadith-al-imran-on-waking
+  kind: hadith
+  title: The last verses of Al 'Imran on waking at night
+  arabic: >-
+    اسْتَيْقَظَ رَسُولُ اللهِ ﷺ، فَجَلَسَ يَمْسَحُ النَّوْمَ عَنْ وَجْهِهِ بِيَدِهِ، ثُمَّ قَرَأَ الْعَشْرَ الْآيَاتِ
+    الْخَوَاتِمَ مِنْ سُورَةِ آلِ عِمْرَانَ
+  summary: >-
+    Ibn 'Abbas spent a night in the house of his aunt Maymunah. Around the middle of the night the
+    Prophet ﷺ woke, sat up wiping the sleep from his face with his hand, and recited the last ten
+    verses of Surat Al 'Imran, then made wudu' and prayed. In another narration he sat up, looked
+    at the sky and recited "Indeed, in the creation of the heavens and the earth and the
+    alternation of night and day are signs for people of understanding" (3:190).
+  sources:
+    - { collection: Sahih al-Bukhari, number: "183", url: "https://shamela.ws/book/1681/324" }
+    - { collection: Sahih al-Bukhari, number: "4569", url: "https://shamela.ws/book/1681/6679", note: "looked at the sky and recited 3:190" }
+  grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+
+- id: hadith-muawwidhat-after-salah
+  kind: hadith
+  title: The Mu'awwidhat after every prayer
+  arabic: أَمَرَنِي رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ أَقْرَأَ بِالْمُعَوِّذَاتِ دُبُرَ كُلِّ صَلَاةٍ
+  summary: >-
+    'Uqbah ibn 'Amir said: "The Messenger of Allah ﷺ told me to recite the Mu'awwidhat after
+    every prayer." At-Tirmidhi's wording has "the two Mu'awwidhat" (al-Falaq and an-Nas).
+    Al-Nawawi says that, following Abu Dawud's plural wording, one should recite al-Ikhlas,
+    al-Falaq and an-Nas (al-Adhkar no. 191).
+  sources:
+    - { collection: Sunan Abi Dawud, number: "1523", url: "https://shamela.ws/book/1726/2040" }
+    - { collection: "Jami' at-Tirmidhi", number: "2903", url: "https://shamela.ws/book/7895/5049", note: "the two Mu'awwidhat; at-Tirmidhi: gharib" }
+    - { collection: "al-Adhkar (al-Nawawi)", number: "191", url: "https://shamela.ws/book/1956/71" }
+  grading: { grade: sahih, by: "Ibn Hajar (Nata'ij al-Afkar 2/290); al-Albani; al-Arna'ut" }
+  opinions:
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Sahih.", "quote": "هذا حديث صحيح", "work": "Nata'ij al-Afkar", "ref": "2/290", "url": "https://shamela.ws/book/30108/871"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Notes that Ibn Khuzaymah, Ibn Hibban and al-Hakim also narrate it, with the wording 'the Mu'awwidhat'.", "work": "Nata'ij al-Afkar", "ref": "2/291", "url": "https://shamela.ws/book/30108/872"}
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib (through Ibn Lahi'ah's route, with 'the two Mu'awwidhat').", "quote": "هَذَا حَدِيثٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 2903", "url": "https://shamela.ws/book/7895/5049"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1523", "url": "https://shamela.ws/book/1726/2040"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih, as Ibn Hajar said; Hunayn ibn Abi Hakim is corroborated.", "quote": "حديث صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1523", "url": "https://shamela.ws/book/117359/1252"}
+
+- id: hadith-quls-morning-evening
+  kind: hadith
+  title: Al-Ikhlas, al-Falaq and an-Nas three times morning and evening
+  arabic: >-
+    قُلْ قُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي، وَحِينَ تُصْبِحُ، ثَلَاثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَيْءٍ
+  summary: >-
+    'Abdullah ibn Khubayb reports that on a dark, rainy night the Prophet ﷺ told him: "Say
+    'Qul huwa Allahu ahad' and the two Mu'awwidhat in the evening and in the morning, three
+    times; they will suffice you against everything."
+  sources:
+    - { collection: Sunan Abi Dawud, number: "5082", url: "https://shamela.ws/book/1726/6942" }
+    - { collection: "Jami' at-Tirmidhi", number: "3575", url: "https://shamela.ws/book/7895/6070", note: "at-Tirmidhi: hasan sahih gharib" }
+  grading: { grade: hasan, by: "at-Tirmidhi (hasan sahih gharib); Ibn Hajar (hasan); al-Albani (hasan); al-Arna'ut (hasan isnad)" }
+  opinions:
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3575", "url": "https://shamela.ws/book/7895/6070"}
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated by Abu Dawud, al-Tirmidhi, al-Nasa'i and others with sahih chains.", "quote": "بالأسانيد الصحيحة", "work": "al-Adhkar", "ref": "no. 207", "url": "https://shamela.ws/book/1956/75"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "2/345", "url": "https://shamela.ws/book/30108/934"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5082", "url": "https://shamela.ws/book/1726/6942"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan.", "quote": "إسناده حسن", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5082", "url": "https://shamela.ws/book/117359/4305"}
+
+- id: hadith-kafirun-bedtime
+  kind: hadith
+  title: Al-Kafirun before sleeping
+  arabic: >-
+    اقْرَأْ قُلْ يَا أَيُّهَا الْكَافِرُونَ ثُمَّ نَمْ، عَلَى خَاتِمَتِهَا، فَإِنَّهَا بَرَاءَةٌ مِنَ الشِّرْكِ
+  summary: >-
+    Nawfal al-Ashja'i asked the Prophet ﷺ for something to say when going to bed. He said:
+    "Recite 'Qul ya ayyuhal-kafirun', then sleep at its end, for it is a declaration of
+    freedom from shirk."
+  sources:
+    - { collection: Sunan Abi Dawud, number: "5055", url: "https://shamela.ws/book/1726/6912" }
+    - { collection: "Jami' at-Tirmidhi", number: "3403", url: "https://shamela.ws/book/7895/5765" }
+  grading: { grade: hasan, by: "Ibn Hajar (hasan, Nata'ij al-Afkar 3/61); al-Albani (sahih); al-Arna'ut (hasan)" }
+  opinions:
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "3/61", "url": "https://shamela.ws/book/30108/1110"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5055", "url": "https://shamela.ws/book/1726/6912"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan, despite disagreement among Abu Ishaq's students over the chain.", "quote": "حديث حسن على اضطراب في إسناده", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5055", "url": "https://shamela.ws/book/117359/4284"}
+
+- id: hadith-mulk-sajdah-bedtime
+  kind: hadith
+  title: Al-Sajdah and al-Mulk before sleeping
+  arabic: >-
+    أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ لَا يَنَامُ حَتَّى يَقْرَأَ {الم * تَنْزِيلُ}، وَ {تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ}
+  summary: >-
+    Jabir reports that the Prophet ﷺ would not sleep until he had recited "Alif Lam Mim
+    Tanzil" (al-Sajdah) and "Tabarakalladhi biyadihil-mulk" (al-Mulk). Its chain is disputed.
+  sources:
+    - { collection: "Jami' at-Tirmidhi", number: "2892", url: "https://shamela.ws/book/7895/5031" }
+    - { collection: "al-Mustadrak (al-Hakim)", number: "3545", url: "https://shamela.ws/book/2266/3691" }
+  grading: { grade: sahih, by: "al-Hakim (sahih on Muslim's conditions) with al-Dhahabi; disputed by at-Tirmidhi and Ibn Hajar" }
+  opinions:
+    - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Notes that Abu al-Zubayr told Zuhayr he did not hear it from Jabir but from Safwan or Ibn Safwan.", "work": "Jami' al-Tirmidhi", "ref": "no. 2892", "url": "https://shamela.ws/book/7895/5031"}
+    - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on Muslim's conditions; al-Bukhari and Muslim left it because it turns on Layth ibn Abi Sulaym.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ", "work": "al-Mustadrak", "ref": "no. 3545", "url": "https://shamela.ws/book/2266/3691"}
+    - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "On Muslim's conditions.", "quote": "على شرط مسلم", "work": "Talkhis al-Mustadrak", "ref": "no. 3545", "url": "https://shamela.ws/book/2266/3691"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Gharib with two defects: Abu al-Zubayr's 'an'anah and Layth's weakness; Zuhayr's report makes it mursal or mu'dal.", "quote": "وفيه علتان: عنعنة أبي الزبير وضعف ليث", "work": "Nata'ij al-Afkar", "ref": "3/266-267", "url": "https://shamela.ws/book/30108/1342"}
+
+- id: hadith-zumar-isra-bedtime
+  kind: hadith
+  title: Al-Zumar and al-Isra before sleeping
+  arabic: >-
+    كَانَ النَّبِيُّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - لَا يَنَامُ حَتَّى يَقْرَأَ الزُّمَرَ وَبَنِي إِسْرَائِيلَ
+  summary: >-
+    'A'ishah reports that the Prophet ﷺ would not sleep until he had recited al-Zumar and Bani
+    Isra'il (al-Isra).
+  sources:
+    - { collection: "Jami' at-Tirmidhi", number: "3405", url: "https://shamela.ws/book/7895/5768" }
+  grading: { grade: hasan, by: "at-Tirmidhi (hasan, as quoted by al-Nawawi); Ibn Hajar (hasan)" }
+  opinions:
+    - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Quotes at-Tirmidhi: hasan.", "quote": "قال الترمذي: حديث حسن", "work": "al-Adhkar (text in Nata'ij al-Afkar)", "ref": "3/64", "url": "https://shamela.ws/book/30108/1114"}
+    - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan; al-Bukhari says Abu Lubabah (Marwan) heard from 'A'ishah, and Ibn Hibban lists him as reliable, though Ibn Khuzaymah said he knew nothing of his reliability.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "3/65-66", "url": "https://shamela.ws/book/30108/1115"}
+
+- id: ibn-abbas-doubt-hadid-3
+  kind: hadith
+  said_by: { name: "Ibn 'Abbas", role: companion }
+  title: Ibn 'Abbas's advice for doubts that come to the heart
+  arabic: >-
+    قَالَ: فَقَالَ لِي: «إِذَا وَجَدْتَ فِي نَفْسِكَ شَيْئًا فَقُلْ» {هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ}
+  summary: >-
+    Abu Zumayl asked Ibn 'Abbas about something he felt in his chest and would not name. Ibn
+    'Abbas asked, "Something of doubt?", laughed, and said no one has been spared it. He told
+    him: when you find something of that in yourself, say "He is the First and the Last, the
+    Most High and the Most Near, and He has knowledge of all things" (al-Hadid 57:3). These are
+    Ibn 'Abbas's words, not a saying of the Prophet ﷺ.
+  sources:
+    - { collection: Sunan Abi Dawud, number: "5110", url: "https://shamela.ws/book/1726/6979" }
+    - { collection: "Sunan Abi Dawud (al-Arna'ut edition)", number: "5110", url: "https://shamela.ws/book/117359/4323" }
+  grading: { grade: hasan, by: "chain to Ibn 'Abbas: al-Albani (hasan isnad); al-Arna'ut (strong isnad)" }
+  opinions:
+    - {"scholar": "Ibn Kathir", "died": "774 AH", "era": "classical", "says": "Cites Abu Dawud's narration in explaining al-Hadid 57:3.", "work": "Tafsir al-Qur'an al-'Azim", "ref": "7/167 (al-Hadid 3)", "url": "https://shamela.ws/book/1503/4164"}
+    - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan chain.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5110", "url": "https://shamela.ws/book/1726/6979"}
+    - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Strong chain because of 'Ikrimah ibn 'Ammar; al-Diya' al-Maqdisi includes it in al-Mukhtarah (442).", "quote": "إسناده قوي من أجل عكرمة بن عمّار", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5110", "url": "https://shamela.ws/book/117359/4323"}

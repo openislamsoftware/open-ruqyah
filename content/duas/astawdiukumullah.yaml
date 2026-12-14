@@ -1,0 +1,31 @@
+id: astawdiukumullah
+title: The traveller's farewell to those staying behind
+arabic: أَسْتَوْدِعُكَ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ
+transliteration: Astawdi'ukallahal-ladhi la tadi'u wada'i'uh.
+translation: I entrust you to Allah, whose trusts are never lost.
+instructions: >-
+  Said when parting before a journey. The traveller says it to those he leaves behind; to a
+  group it is said "astawdi'ukum" (أَسْتَوْدِعُكُمُ), as in the narrations of al-Nasa'i and
+  Ibn al-Sunni.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ bade him farewell with these words. In
+  another narration Abu Hurayrah taught it to Musa ibn Wardan as something the Prophet ﷺ had
+  taught him to say on parting.
+sources:
+  - { collection: Sunan Ibn Majah, number: "2825", url: "https://shamela.ws/book/1198/3858" }
+  - { collection: Sunan Ibn Majah (al-Arna'ut ed.), number: "2825", url: "https://shamela.ws/book/98138/2012" }
+  - { collection: "al-Silsilah al-Sahihah (al-Albani)", number: "under 2547", url: "https://shamela.ws/book/9442/3631", note: "discussed under another hadith; al-Nasa'i's 'Amal al-Yawm wa al-Laylah 508, isnad hasan" }
+grading: { grade: hasan, by: "al-'Iraqi (isnad hasan); Ibn Hajar (hasan); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Ibn Majah 2825 (the 'Abd al-Baqi and al-Arna'ut editions agree). Ibn
+  Majah's chain has Ibn Lahi'ah, who is weak in memory, but he is followed by al-Layth ibn Sa'd
+  and Sa'id ibn Abi Ayyub in al-Nasa'i's 'Amal al-Yawm wa al-Laylah, which al-Albani calls
+  hasan. Al-Nawawi cites it in al-Adhkar with the plural أَسْتَوْدِعُكُمُ. The narration gives
+  no number of times.
+tags: [travel]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Zayn al-Din al-'Iraqi", "died": "806 AH", "era": "classical", "says": "Ibn Majah and al-Nasa'i (al-Yawm wa al-Laylah) narrate it with a hasan chain.", "quote": "بِإِسْنَاد حسن", "work": "al-Mughni 'an Haml al-Asfar", "ref": "p. 722", "url": "https://shamela.ws/book/21550/2202"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan (as reported by al-Arna'ut in his notes on al-Adhkar).", "quote": "وهو حديث حسن، حسنه الحافظ وغيره", "work": "al-Adhkar (al-Arna'ut's notes)", "ref": "no. 609", "url": "https://shamela.ws/book/1956/216"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih (Ibn Majah); the route in al-Nasa'i is hasan.", "quote": "وهذا إسناد حسن", "work": "al-Silsilah al-Sahihah", "ref": "under no. 2547 (6/103)", "url": "https://shamela.ws/book/9442/3631"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih through other routes; Ibn Majah's chain is weak because of Ibn Lahi'ah, who is followed by others.", "quote": "حديث صحيح لغيره", "work": "Sunan Ibn Majah (his edition)", "ref": "no. 2825", "url": "https://shamela.ws/book/98138/2012"}

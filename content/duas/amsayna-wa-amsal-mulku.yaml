@@ -1,0 +1,41 @@
+id: amsayna-wa-amsal-mulku
+title: '"We have entered the evening, and the dominion belongs to Allah"'
+arabic: أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلهِ، وَالْحَمْدُ لِلهِ، لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ
+transliteration: >-
+  Amsayna wa amsal-mulku lillah, wal-hamdu lillah, la ilaha illallahu wahdahu la sharika lah,
+  lahul-mulku wa lahul-hamdu wa huwa 'ala kulli shay'in qadir. Rabbi as'aluka khayra ma fi
+  hadhihil-laylati wa khayra ma ba'daha, wa a'udhu bika min sharri ma fi hadhihil-laylati wa
+  sharri ma ba'daha. Rabbi a'udhu bika minal-kasali wa su'il-kibar. Rabbi a'udhu bika min
+  'adhabin fin-nari wa 'adhabin fil-qabr.
+translation: >-
+  We have entered the evening, and the dominion has entered it belonging to Allah, and all
+  praise is for Allah. There is no god but Allah alone, with no partner. To Him belongs the
+  dominion and to Him belongs all praise, and He has power over all things. My Lord, I ask You
+  for the good of this night and the good of what comes after it, and I seek refuge in You from
+  the evil of this night and the evil of what comes after it. My Lord, I seek refuge in You from
+  laziness and from the miseries of old age. My Lord, I seek refuge in You from punishment in
+  the Fire and punishment in the grave.
+instructions: >-
+  Say it in the evening. In the morning the Prophet ﷺ said the same, beginning "asbahna wa
+  asbahal-mulku lillah" (we have entered the morning, and the dominion belongs to Allah). For
+  the morning, people also say "this day" (hadhal-yawm) and "after it" in place of "this
+  night"; the narrations here spell out only the opening words of the morning form.
+context: >-
+  'Abdullah ibn Mas'ud reports that in the evening the Prophet ﷺ would say this, and that in the
+  morning he said it as well: "We have entered the morning, and the dominion belongs to Allah."
+  One narrator added, "I think he said among them: to Him belongs the dominion ..."
+sources:
+  - { collection: Sahih Muslim, number: "2723", url: "https://shamela.ws/book/711/8269" }
+  - { collection: Sahih Muslim, number: "2723", url: "https://shamela.ws/book/711/8268", note: "first chain: اللَّهُمَّ in place of رَبِّ" }
+  - { collection: Sunan Abi Dawud, number: "5071", url: "https://shamela.ws/book/1726/6931", note: "has the doubt سُوءِ الْكِبَرِ أَوِ الْكُفْرِ" }
+  - { collection: "Jami' at-Tirmidhi", number: "3390", url: "https://shamela.ws/book/7895/5743", note: "at-Tirmidhi: hasan" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows the second chain of Muslim 2723 (Turkish print, through Jarir), leaving out
+  the narrator's words "I think he said among them". Muslim's first chain says "Allahumma" in
+  place of "Rabbi" and has no "what is in"; a third chain has "laziness, decrepitude, the
+  miseries of old age, the trial of this world and the punishment of the grave". In Abu Dawud
+  5071 the narrator was unsure whether it was "su'il-kibar" (the miseries of old age) or
+  "al-kufr" (disbelief); Abu Dawud notes that Shu'bah's narration has only "su'il-kibar".
+tags: [evening, morning]
+review: { status: source-checked }

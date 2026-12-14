@@ -1,0 +1,32 @@
+id: audhu-billah-bad-dream
+title: After a bad dream
+arabic: أَعُوذُ بِاللهِ مِنْ شَرِّ الشَّيْطَانِ وَشَرِّهَا
+transliteration: A'udhu billahi min sharrish-shaytani wa sharriha.
+translation: I seek refuge in Allah from the evil of Shaytan and from the evil of this dream.
+instructions: >-
+  When you see a dream you dislike, spit lightly to your left three times and seek refuge in
+  Allah from Shaytan and from the dream's evil. Do not tell anyone about it. In Jabir's narration
+  the Prophet ﷺ also said to seek refuge three times and to turn over from the side you were
+  lying on.
+repeat: 3
+context: >-
+  Abu Salamah said his dreams used to make him ill until he met Abu Qatadah, who said the same had
+  happened to him until he heard the Prophet ﷺ say: a good dream is from Allah, so when one of you
+  sees what he likes, let him tell only someone he loves. If he sees what he dislikes, let him
+  spit lightly to his left three times, seek refuge in Allah from the evil of Shaytan and its
+  evil, and tell no one about it, and it will not harm him.
+sources:
+  - { collection: Sahih Muslim, number: "2261", url: "https://shamela.ws/book/711/7041" }
+  - { collection: Sahih Muslim, number: "2261", url: "https://shamela.ws/book/711/7035", note: "Sufyan's wording: seek refuge in Allah from its evil" }
+  - { collection: Sahih Muslim, number: "2262", url: "https://shamela.ws/book/711/7042", note: "Jabir: seek refuge from Shaytan three times and turn over" }
+  - { collection: Sahih al-Bukhari, number: "6986", url: "https://shamela.ws/book/1681/10431" }
+grading: { grade: sahih, by: "Muslim (in his Sahih); also in Sahih al-Bukhari" }
+notes: >-
+  The narration is an instruction (وَلْيَتَعَوَّذْ بِاللهِ مِنْ شَرِّ الشَّيْطَانِ وَشَرِّهَا, Muslim
+  2261, Shu'bah's route); the Arabic above is that instruction said in the first person. Other
+  routes of Abu Qatadah's hadith say "seek refuge in Allah from its evil" or "from Shaytan".
+  The count of three comes from Jabir's narration (Muslim 2262), which has
+  وَلْيَسْتَعِذْ بِاللهِ مِنَ الشَّيْطَانِ ثَلَاثًا. Abu Hurayrah's narration (Muslim 2263) adds that he
+  should get up and pray.
+tags: [sleep, protection]
+review: { status: source-checked }

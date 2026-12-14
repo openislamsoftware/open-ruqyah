@@ -1,0 +1,23 @@
+id: allahumma-laka-aslamtu
+title: '"O Allah, to You I have submitted"'
+arabic: اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ
+transliteration: >-
+  Allahumma laka aslamtu, wa bika amantu, wa 'alayka tawakkaltu, wa ilayka anabtu, wa bika
+  khasamtu. Allahumma inni a'udhu bi'izzatika, la ilaha illa Anta, an tudillani. Antal-Hayyul-ladhi
+  la yamut, wal-jinnu wal-insu yamutun.
+translation: >-
+  O Allah, to You I have submitted, in You I have believed, on You I have relied, to You I have
+  turned, and by You I have argued. O Allah, I seek refuge in Your might (there is no god but
+  You) from Your letting me go astray. You are the Ever-Living who does not die, while the jinn
+  and mankind die.
+context: >-
+  Ibn 'Abbas reports that the Messenger of Allah ﷺ used to say this.
+sources:
+  - { collection: Sahih Muslim, number: "2717", url: "https://shamela.ws/book/711/8260" }
+  - { collection: Sahih al-Bukhari, number: "7383", url: "https://shamela.ws/book/1681/10980", note: "only the second half, worded differently" }
+grading: { grade: sahih, by: "Muslim (in his Sahih); al-Bukhari has the second half" }
+notes: >-
+  The Arabic follows Muslim 2717 (Turkish print). Bukhari 7383 has only the refuge: أَعُوذُ
+  بِعِزَّتِكَ، الَّذِي لَا إِلَهَ إِلَّا أَنْتَ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ.
+tags: [protection]
+review: { status: source-checked }

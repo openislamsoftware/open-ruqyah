@@ -1,0 +1,34 @@
+id: subhanallah-wa-la-ilaha-illallah-100-after-fajr
+title: A hundred tasbih and a hundred tahlil after Fajr
+parts:
+  - arabic: سُبْحَانَ اللهِ
+    transliteration: Subhanallah.
+    translation: Glory be to Allah.
+    repeat: 100
+  - arabic: لَا إِلَهَ إِلَّا اللهُ
+    transliteration: La ilaha illallah.
+    translation: There is no god but Allah.
+    repeat: 100
+translation: >-
+  Glory be to Allah (a hundred times). There is no god but Allah (a hundred times).
+instructions: Said after the Fajr prayer.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: "Whoever glorifies Allah a hundred times after
+  the morning (Fajr) prayer and says 'la ilaha illallah' a hundred times, his sins are forgiven
+  even if they are like the foam of the sea." Al-Nasa'i reports it. Al-Albani called its chain
+  sahih in one book and listed it among the weak hadiths in another. Glorifying Allah after every prayer is
+  established by other, authentic narrations.
+sources:
+  - { collection: "Sunan al-Nasa'i", number: "1354", url: "https://shamela.ws/book/829/2184" }
+  - { collection: "al-Sunan al-Kubra (al-Nasa'i)", number: "9892", url: "https://shamela.ws/book/8361/13621" }
+grading: { grade: daif, by: "al-Albani in Da'if al-Jami' (weak), though he called its chain sahih in Sahih Sunan al-Nasa'i. No classical grading found" }
+notes: >-
+  The hadith says "a hundred tasbihah and a hundred tahlilah" without spelling out the words; the
+  Arabic shown is the usual wording of each. Al-Sunan al-Kubra 9893 has the same words through
+  another route (Ya'qub ibn 'Ata' from 'Ata' ibn Abi 'Alqamah), and al-Nasa'i says there that
+  Ya'qub ibn 'Ata' is weak. The app cites the hadith as no. 1355.
+tags: [after-salah, morning, forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak.", "quote": "(ضعيف)", "work": "Da'if al-Jami' al-Saghir", "ref": "no. 5621", "url": "https://shamela.ws/book/1663/5567"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih chain (a different ruling of his).", "quote": "(صحيح الإسناد)", "work": "Sahih Sunan al-Nasa'i", "ref": "no. 1282", "url": "https://shamela.ws/book/1147/300"}

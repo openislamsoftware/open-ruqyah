@@ -1,0 +1,34 @@
+id: radhitu-billahi-rabba
+title: '"I am pleased with Allah as Lord"'
+arabic: رَضِيتُ بِاللهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا
+transliteration: Raditu billahi Rabba, wa bil-Islami dina, wa bi Muhammadin nabiyya.
+translation: I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad as my Prophet.
+instructions: Say it in the morning.
+context: >-
+  Al-Munaydhir, a Companion of the Prophet ﷺ who lived in Ifriqiyah, reports that he heard the
+  Messenger of Allah ﷺ say: whoever says this in the morning, "I guarantee that I will take him
+  by the hand until I bring him into Paradise." (al-Tabarani, al-Mu'jam al-Kabir 20/355 no. 838.)
+sources:
+  - { collection: "al-Mu'jam al-Kabir (al-Tabarani)", number: "20/355 no. 838", url: "https://shamela.ws/book/9442/3949", note: "as quoted in al-Silsilah al-Sahihah 2686" }
+  - { collection: "al-Targhib wa al-Tarhib (al-Mundhiri)", number: "1/453 (ed. 'Umarah)", url: "https://shamela.ws/book/13223/452" }
+  - { collection: "Jami' at-Tirmidhi", number: "3389", url: "https://shamela.ws/book/7895/5742", note: "Thawban's report, in the evening: graded differently, see opinions" }
+grading: { grade: hasan, by: "al-Mundhiri (isnad hasan); al-Haythami; al-Albani (sahih, al-Silsilah al-Sahihah 2686)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3389 (Bashshar's edition), whose wording matches al-Munaydhir's
+  report as al-Mundhiri quotes it. Other reports of these words in the morning and evening
+  (Thawban in at-Tirmidhi 3389, and Abu Sallam from a servant of the Prophet ﷺ in Abu Dawud
+  5072, "it is a right upon Allah to please him") have weaker chains: al-Albani graded both
+  weak, while Ibn Hajar graded Thawban's report hasan. Some routes of those reports say it three
+  times; that count is not in al-Munaydhir's report. The same three phrases, without a time of
+  day, are in Sahih Muslim 1884: "Whoever is pleased with Allah as Lord, with Islam as religion
+  and with Muhammad as Prophet, Paradise is his due."
+tags: [morning]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Al-Tabarani narrates it with a hasan chain.", "quote": "رواه الطبراني بإسناد حسن", "work": "al-Targhib wa al-Tarhib", "ref": "1/453 (ed. 'Umarah)", "url": "https://shamela.ws/book/13223/452"}
+  - {"scholar": "Nur al-Din al-Haythami", "died": "807 AH", "era": "classical", "says": "Hasan, like al-Mundhiri (reported by al-Albani from Majma' al-Zawa'id 10/116).", "work": "Majma' al-Zawa'id, as cited in al-Silsilah al-Sahihah", "ref": "10/116", "url": "https://shamela.ws/book/9442/3949"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Objected that the chain contains Rishdin ibn Sa'd, who is weak (reported by al-Albani from Ibn Hajar's notes on al-Mundhiri).", "quote": "فيه رشدين، وهو ضعيف", "work": "Notes on al-Targhib, as cited in al-Silsilah al-Sahihah", "ref": "no. 2686", "url": "https://shamela.ws/book/9442/3949"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih: Rishdin is followed by Ibn Wahb from Huyayy, and al-Tabarani's chain to Rishdin is sahih. He had earlier graded it weak and retracted.", "quote": "فبهذه المتابعة ثبت الحديث", "work": "al-Silsilah al-Sahihah", "ref": "no. 2686", "url": "https://shamela.ws/book/9442/3950"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "On Thawban's report (said in the evening): hasan gharib from this route.", "quote": "هذا حديث حسن غريب من هذا الوجه", "work": "Jami' al-Tirmidhi", "ref": "no. 3389", "url": "https://shamela.ws/book/7895/5742"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "On Thawban's report: hasan, disputing the claim that its narrator Abu Sa'd al-Baqqal is agreed to be weak.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "2/371", "url": "https://shamela.ws/book/30108/963"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "On Thawban's report: weak.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3389", "url": "https://shamela.ws/book/1435/5592"}

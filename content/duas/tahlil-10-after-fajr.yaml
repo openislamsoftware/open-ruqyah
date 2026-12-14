@@ -1,0 +1,36 @@
+id: tahlil-10-after-fajr
+title: La ilaha illallah, ten times after Fajr
+arabic: لَا إِلَهَ إِلَّا اللهُ، وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, yuhyi wa yumit, wa
+  huwa 'ala kulli shay'in qadir.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise. He gives life and causes death, and He has power over all things.
+repeat: 10
+instructions: >-
+  Ten times straight after the Fajr prayer, while still sitting as you sat in the prayer and
+  before speaking.
+context: >-
+  Abu Dharr reports that the Prophet ﷺ said whoever says this ten times after the Fajr
+  prayer, still sitting with his legs folded and before he speaks, has ten good deeds written
+  for him, ten bad deeds erased and is raised ten degrees. For that whole day he is kept safe
+  from every harm and guarded from Shaytan, and no sin can overtake him that day except
+  associating partners with Allah.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3474", url: "https://shamela.ws/book/7895/5887", note: "at-Tirmidhi: hasan sahih gharib" }
+  - { collection: "Sahih al-Targhib (al-Albani)", number: "472, 477", url: "https://shamela.ws/book/171/318" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan sahih gharib); al-Albani (hasan li-ghayrihi, Sahih al-Targhib 472)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3474 (Bashshar's edition) and matches the wording quoted in
+  Sahih al-Targhib 472. Its chain runs through Shahr ibn Hawshab, who is discussed, so
+  al-Albani grades it hasan through its supporting narrations. Al-Nasa'i's narration adds
+  "bi-yadihil-khayr" (in His hand is all good). A narration from 'Abd al-Rahman ibn Ghanm in
+  Musnad Ahmad (Sahih al-Targhib 477) mentions saying it ten times after both Maghrib and
+  Fajr. This is a different narration from the one hundred times in the day
+  (tahlil-100).
+tags: [after-salah, morning, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3474", "url": "https://shamela.ws/book/7895/5887"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan through supporting narrations (hasan li-ghayrihi); the narrations of Mu'adh and 'Abd al-Rahman ibn Ghanm likewise.", "quote": "حسن لغيره", "work": "Sahih al-Targhib", "ref": "nos. 472, 477", "url": "https://shamela.ws/book/171/318"}

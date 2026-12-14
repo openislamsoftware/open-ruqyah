@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks'
 import { External, Plus } from './Icons'
-import { content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Opinion, type Review, type Source } from '../lib/content'
+import { caution, content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Opinion, type Review, type Source } from '../lib/content'
 
 export function ReviewBadge({ review }: { review: Review }) {
   if (review.status === 'scholar-reviewed') {
@@ -144,6 +144,7 @@ export function EvidenceCard({ id, defaultOpen = false }: { id: string; defaultO
               {e.arabic}
             </p>
           ) : null}
+          {caution(e) ? <p class="caution">{caution(e)}</p> : null}
           <p>{e.summary}</p>
           <SourceList sources={e.sources} grading={e.grading} />
           <Opinions ops={e.opinions} />

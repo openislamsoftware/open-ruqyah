@@ -1,0 +1,33 @@
+id: allahumma-ighfir-li-ma-qaddamtu
+title: '"O Allah, forgive me what I have done before and after"'
+arabic: >-
+  اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ
+  أَعْلَمُ بِهِ مِنِّي. أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لَا إِلَهَ إِلَّا أَنْتَ
+transliteration: >-
+  Allahummaghfir li ma qaddamtu wa ma akhkhartu, wa ma asrartu wa ma a'lantu, wa ma asraftu,
+  wa ma anta a'lamu bihi minni. Antal-Muqaddimu wa antal-Mu'akhkhiru, la ilaha illa ant.
+translation: >-
+  O Allah, forgive me what I have done before and what I have left until later, what I have
+  done in secret and what I have done openly, what I have done to excess, and what You know
+  better than I do. You are the One who brings forward and You are the One who holds back.
+  There is no god but You.
+instructions: >-
+  In Muslim's narration it is among the last things said at the end of the prayer, between
+  the tashahhud and the salam. Abu Dawud's narration says it was said after the salam.
+context: >-
+  'Ali ibn Abi Talib describes the supplications of the Prophet ﷺ in the prayer: at its
+  opening, in bowing, on rising and in prostration. Among the last things he would say,
+  between the tashahhud and the salam, was this.
+sources:
+  - { collection: Sahih Muslim, number: "771", url: "https://shamela.ws/book/711/2120" }
+  - { collection: Sunan Abi Dawud, number: "760", url: "https://shamela.ws/book/1726/1029", note: "after the salam; al-Albani: sahih" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Sahih Muslim 771 (the Turkish print). Abu Dawud 760, through another
+  route from al-Majishun, places it "when he gave the salam of the prayer" and reads أَنْتَ
+  الْمُقَدِّمُ وَالْمُؤَخِّرُ without the second أَنْتَ. The narration gives no number of times.
+tags: [after-salah, forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muslim", "died": "261 AH", "era": "classical", "says": "In his Sahih, said between the tashahhud and the salam.", "work": "Sahih Muslim", "ref": "no. 771", "url": "https://shamela.ws/book/711/2120"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih (Abu Dawud's wording, after the salam).", "quote": "صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 760", "url": "https://shamela.ws/book/1726/1029"}

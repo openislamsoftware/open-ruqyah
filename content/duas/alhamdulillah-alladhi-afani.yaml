@@ -1,0 +1,25 @@
+id: alhamdulillah-alladhi-afani
+title: On seeing someone afflicted
+arabic: الْحَمْدُ لِلهِ الَّذِي عَافَانِي مِمَّا ابْتَلَاكَ بِهِ، وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلًا
+transliteration: Alhamdu lillahil-ladhi 'afani mimmab-talaka bihi, wa faddalani 'ala kathirin mimman khalaqa tafdila.
+translation: >-
+  Praise be to Allah who has kept me safe from what He has tested you with, and has favoured me
+  over much of what He created.
+instructions: Said on seeing someone afflicted with an illness or another trial.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: whoever sees someone afflicted and says this will
+  not be struck by that affliction.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3432", url: "https://shamela.ws/book/7895/5812", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "Jami' at-Tirmidhi", number: "3431", url: "https://shamela.ws/book/7895/5811", note: "'Umar's narration; at-Tirmidhi: gharib, one narrator not strong" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan gharib); al-Nawawi; al-Albani: sahih" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3432 in Bashshar 'Awwad's edition and matches the copy with
+  al-Albani's rulings. At-Tirmidhi reports that Abu Ja'far Muhammad ibn 'Ali said one should say
+  it quietly to oneself, without letting the afflicted person hear (no. 3431).
+tags: [illness, wellbeing, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib through this route.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3432", "url": "https://shamela.ws/book/7895/5812"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Cites it with at-Tirmidhi's verdict: hasan.", "quote": "قال الترمذي: حديث حسن", "work": "al-Adhkar", "ref": "no. 907", "url": "https://shamela.ws/book/1956/300"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3432", "url": "https://shamela.ws/book/1435/5660"}

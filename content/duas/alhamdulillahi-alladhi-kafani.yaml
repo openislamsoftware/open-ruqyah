@@ -1,0 +1,33 @@
+id: alhamdulillahi-alladhi-kafani
+title: '"Praise be to Allah who sufficed me and sheltered me"'
+arabic: الْحَمْدُ لِلَّهِ الَّذِي كَفَانِي وَآوَانِي، وَأَطْعَمَنِي وَسَقَانِي، وَالَّذِي مَنَّ عَلَيَّ فَأَفْضَلَ، وَالَّذِي أَعْطَانِي فَأَجْزَلَ، الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ، اللَّهُمَّ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ وَإِلَهَ كُلِّ شَيْءٍ، أَعُوذُ بِكَ مِنَ النَّارِ
+transliteration: >-
+  Alhamdu lillahil-ladhi kafani wa awani, wa at'amani wa saqani, wal-ladhi manna 'alayya fa
+  afdal, wal-ladhi a'tani fa ajzal. Alhamdu lillahi 'ala kulli hal. Allahumma Rabba kulli
+  shay'in wa malikahu wa ilaha kulli shay', a'udhu bika minan-nar.
+translation: >-
+  All praise is for Allah, who took care of my needs and sheltered me, fed me and gave me drink,
+  who favoured me and was generous, and who gave to me and gave abundantly. All praise is for
+  Allah in every state. O Allah, Lord and Sovereign of all things and God of all things, I seek
+  refuge in You from the Fire.
+instructions: When you lie down in bed.
+context: >-
+  Ibn 'Umar reports that when the Messenger of Allah ﷺ lay down in his bed, he would say this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5058", url: "https://shamela.ws/book/1726/6915" }
+  - { collection: Sahih Ibn Hibban, number: "5538", url: "https://shamela.ws/book/1729/8191" }
+grading: { grade: sahih, by: "al-Nawawi (sahih chain); Ibn Hibban; Ibn Hajar (hasan); al-Albani and al-Arna'ut (sahih chain)" }
+notes: >-
+  The Arabic follows Abu Dawud 5058 (Muhyi al-Din 'Abd al-Hamid's edition). Ibn Hibban's wording
+  repeats "al-hamdu lillah" before "who favoured me" and "who gave to me", has "wa malika kulli
+  shay'" and adds "laka kullu shay'" (to You belongs everything). Ibn Hajar graded it hasan but
+  noted a question over whether the chain is connected, since one student of 'Abd al-Warith named
+  the Companion "Ibn 'Imran".
+tags: [sleep, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated in Sunan Abi Dawud with a sahih chain.", "quote": "وروينا بالإسناد الصحيح في سنن أبي داود", "work": "al-Adhkar", "ref": "no. 268", "url": "https://shamela.ws/book/1956/90"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 5538", "url": "https://shamela.ws/book/1729/8191"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan, but calling it sahih needs a second look: Abu Ma'mar narrated it from 'Abd al-Warith naming the Companion \"Ibn 'Imran\", which would make the chain disconnected.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "3/67", "url": "https://shamela.ws/book/30108/1117"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih chain.", "quote": "صحيح الإسناد", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5058", "url": "https://shamela.ws/book/1726/6915"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5058", "url": "https://shamela.ws/book/117359/4286"}

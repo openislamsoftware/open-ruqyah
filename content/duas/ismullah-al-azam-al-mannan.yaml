@@ -1,0 +1,37 @@
+id: ismullah-al-azam-al-mannan
+title: Asking by Allah's greatest name ("al-Mannan")
+arabic: >-
+  اللهمَّ إني أسالُك بأنَّ لكَ الحمدَ، لا إله إلا أنْتَ المَنَّانُ بَديعُ السَّماواتِ والأرض، يا ذا
+  الجلال والإكرام، يا حيُّ يا قيومُ
+transliteration: >-
+  Allahumma inni as'aluka bi-anna lakal-hamd, la ilaha illa antal-Mannan, badi'us-samawati
+  wal-ard, ya Dhal-Jalali wal-Ikram, ya Hayyu ya Qayyum.
+translation: >-
+  O Allah, I ask You, for all praise is Yours; there is no god but You, the Bestower, Originator
+  of the heavens and the earth. O Possessor of Majesty and Honour, O Ever-Living, O Sustainer of
+  all.
+instructions: Then ask Allah for what you need.
+context: >-
+  Anas reports that he was sitting with the Prophet ﷺ while a man was praying. After the
+  tashahhud the man supplicated with these words, and the Prophet ﷺ said: "He has called on
+  Allah by His greatest name, by which, when He is called, He answers, and when He is asked,
+  He gives."
+sources:
+  - { collection: Sunan Abi Dawud, number: "1495", url: "https://shamela.ws/book/117359/1234" }
+  - { collection: Musnad Ahmad, number: "12611", url: "https://shamela.ws/book/25794/9783" }
+  - { collection: Musnad Ahmad, number: "12205", url: "https://shamela.ws/book/25794/9463", note: "adds وَحْدَكَ لَا شَرِيكَ لَكَ, without يا حي يا قيوم" }
+  - { collection: "Jami' at-Tirmidhi", number: "3544", url: "https://shamela.ws/book/7895/6013", note: "weak chain; at-Tirmidhi: gharib from this route" }
+grading: { grade: sahih, by: "al-Hakim and al-Dhahabi (sahih on Muslim's condition); Ibn Hibban (in his Sahih); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic is copied from the al-Arna'ut edition of Abu Dawud 1495, which is only partly
+  vowelled; the Muhyi al-Din edition has the same words. In Ahmad 12205 (through Anas ibn
+  Sirin) the man says "la ilaha illa anta wahdaka la sharika lak, al-Mannan..." without "ya
+  Hayyu ya Qayyum". At-Tirmidhi 3544 and Ibn Majah 3858 also lack "ya Hayyu ya Qayyum".
+tags: [praise, asking]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the condition of Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ، وَلَمْ يُخَرِّجَاهُ", "work": "al-Mustadrak", "ref": "no. 1856", "url": "https://shamela.ws/book/2266/1890"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih; his editor notes al-Dhahabi agreed with al-Hakim.", "work": "Sahih Ibn Hibban", "ref": "no. 893", "url": "https://shamela.ws/book/1729/1350"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib through his route (Sa'id ibn Zarbi, who is weak), and narrated from Anas by other routes.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3544", "url": "https://shamela.ws/book/7895/6013"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1495", "url": "https://shamela.ws/book/1726/2009"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih; this chain is strong, since Khalaf ibn Khalifah is corroborated.", "quote": "حديث صحيح، وهذا إسناد قوي", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1495", "url": "https://shamela.ws/book/117359/1234"}

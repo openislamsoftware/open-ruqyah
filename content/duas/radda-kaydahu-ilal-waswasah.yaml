@@ -1,0 +1,27 @@
+id: radda-kaydahu-ilal-waswasah
+title: Praise that Shaytan's plot is only whispering
+arabic: اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، الْحَمْدُ لِلَّهِ الَّذِي رَدَّ كَيْدَهُ إِلَى الْوَسْوَسَةِ
+transliteration: Allahu akbar, Allahu akbar, Allahu akbar. Al-hamdu lillahil-ladhi radda kaydahu ilal-waswasah.
+translation: >-
+  Allah is the Greatest, Allah is the Greatest, Allah is the Greatest. Praise be to Allah, who
+  has reduced his plot to mere whispering.
+instructions: Said when unwanted thoughts come that you would hate to speak about.
+context: >-
+  Ibn 'Abbas reports that a man came to the Prophet ﷺ and said, "Messenger of Allah, one of us
+  finds things in himself, hinting at matters, that he would rather be burnt to charcoal than
+  speak of." The Prophet ﷺ said this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5112", url: "https://shamela.ws/book/1726/6981" }
+  - { collection: Sahih Ibn Hibban, number: "147", url: "https://shamela.ws/book/1729/294" }
+grading: { grade: sahih, by: "Ibn Hibban (in his Sahih); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 5112 in Muhyi al-Din 'Abd al-Hamid's edition, which has the
+  takbir three times. Al-Arna'ut's edition of Abu Dawud has it twice, and Ibn Hibban 147 once.
+  Abu Dawud notes that Ibn Qudamah's narration has رَدَّ أَمْرَهُ ("reduced his affair") in place
+  of رَدَّ كَيْدَهُ, which is also Ibn Hibban's wording.
+tags: [whispers]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 147", "url": "https://shamela.ws/book/1729/294"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5112", "url": "https://shamela.ws/book/1726/6981"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5112", "url": "https://shamela.ws/book/117359/4324"}

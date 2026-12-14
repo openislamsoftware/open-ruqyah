@@ -23,8 +23,12 @@ const errors = []
 const fail = (where, msg) => errors.push(`${where}: ${msg}`)
 
 const REVIEW = ['draft', 'source-checked', 'scholar-reviewed']
-const GRADES = ['sahih', 'hasan', 'hasan-sahih']
-const BASIS = ['textual', 'general']
+const AUTHENTIC = ['sahih', 'hasan', 'hasan-sahih']
+// Weak, fabricated and unsourced items may ship only because the app labels them clearly
+// (see `caution` in src/lib/content.ts).
+const GRADES = [...AUTHENTIC, 'daif', 'daif-jiddan', 'mawdu', 'unknown']
+const ROLES = ['companion', 'successor', 'other']
+const BASIS = ['textual', 'general', 'quran']
 const BASMALAH = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ '
 
 // Phrases that suggest diagnosing people. A tripwire for reviewers, not a filter.
@@ -62,8 +66,13 @@ function checkSources(sources, where) {
 
 function checkGrading(g, where) {
   if (!g) return fail(where, 'missing grading')
-  if (!GRADES.includes(g.grade)) fail(where, `grading.grade must be one of ${GRADES.join(', ')} (weak narrations are not accepted)`)
+  if (!GRADES.includes(g.grade)) fail(where, `grading.grade must be one of ${GRADES.join(', ')}`)
   if (!g.by) fail(where, 'grading.by must name the collection or scholar')
+}
+
+function checkSaidBy(x, where) {
+  if (x.said_by == null) return
+  if (!x.said_by.name || !ROLES.includes(x.said_by.role)) fail(where, `said_by needs name and role (${ROLES.join(', ')})`)
 }
 
 const ERAS = ['classical', 'contemporary']
@@ -115,6 +124,7 @@ for (const e of evidenceList) {
   req(e, 'id', where); req(e, 'title', where); req(e, 'summary', where)
   checkSources(e.sources, where)
   if (e.kind !== 'scholar') checkGrading(e.grading, where)
+  checkSaidBy(e, where)
   checkOpinions(e.opinions, where)
   if (evidence[e.id]) fail(where, 'duplicate id')
   evidence[e.id] = e
@@ -130,8 +140,11 @@ for (const p of passagesIn) {
   if (ids.has(p.id)) fail(where, 'duplicate id')
   ids.set(p.id, 'quran')
   if (!BASIS.includes(p.basis)) fail(where, `basis must be ${BASIS.join(' or ')}`)
-  if (!Array.isArray(p.evidence) || p.evidence.length === 0) fail(where, 'needs evidence (a hadith or scholar citation)')
-  for (const ev of p.evidence ?? []) if (!evidence[ev.ref]) fail(where, `unknown evidence "${ev.ref}"`)
+  // basis "quran": the verse is shown for what it says (a supplication or a reminder in the
+  // Qur'an itself), with no claim that it is a named ruqyah, so outside evidence is optional.
+  if (p.basis !== 'quran' && (!Array.isArray(p.evidence) || p.evidence.length === 0)) fail(where, 'needs evidence (a hadith or scholar citation)')
+  p.evidence = p.evidence ?? []
+  for (const ev of p.evidence) if (!evidence[ev.ref]) fail(where, `unknown evidence "${ev.ref}"`)
   checkReview(p.review, where, reviewers)
   lintText(p.summary, where)
   if (p.review?.status === 'draft') continue
@@ -175,6 +188,7 @@ for (const f of duaFiles) {
   ids.set(d.id, 'dua')
   checkSources(d.sources, where)
   checkGrading(d.grading, where)
+  checkSaidBy(d, where)
   checkOpinions(d.opinions, where)
   checkReview(d.review, where, reviewers)
   lintText(`${d.translation} ${d.context} ${d.instructions ?? ''}`, where)
@@ -185,13 +199,29 @@ const included = new Set([...passages.map((p) => p.id), ...duas.map((d) => d.id)
 
 // ---------- collections ----------
 const collections = await readYaml('collections.yaml')
+const GROUPS = ['ruqyah', 'duas']
+const collectionIds = new Set()
 for (const c of collections) {
   const where = `collections/${c.id}`
   req(c, 'id', where); req(c, 'title', where)
-  for (const item of c.items ?? []) {
-    if (!ids.has(item)) fail(where, `unknown item "${item}"`)
+  if (collectionIds.has(c.id)) fail(where, 'duplicate id')
+  collectionIds.add(c.id)
+  c.group = c.group ?? 'ruqyah'
+  if (!GROUPS.includes(c.group)) fail(where, `group must be ${GROUPS.join(' or ')}`)
+  // A collection lists `items`, or `sections` (each with a title and its own items).
+  if (c.sections && c.items) fail(where, 'use items or sections, not both')
+  const check = (items, w) => {
+    for (const item of items ?? []) if (!ids.has(item)) fail(w, `unknown item "${item}"`)
+    return (items ?? []).filter((i) => included.has(i))
   }
-  c.items = (c.items ?? []).filter((i) => included.has(i))
+  if (c.sections) {
+    c.sections.forEach((s, i) => {
+      req(s, 'title', `${where} sections[${i}]`)
+      s.items = check(s.items, `${where}/${s.title}`)
+    })
+    c.sections = c.sections.filter((s) => s.items.length)
+    c.items = c.sections.flatMap((s) => s.items)
+  } else c.items = check(c.items, where)
 }
 
 // ---------- guide ----------
@@ -277,7 +307,8 @@ const linkOk = (href) => {
   if (section === 'learn') return !id || articleFiles.includes(`${id}.md`)
   if (section === 'dua' || section === 'quran') return ids.has(id)
   if (section === 'programme') return !id || partIds.has(id)
-  if (section === 'books') return true
+  if (section === 'books' || section === 'duas') return true
+  if (section === 'c') return collectionIds.has(id)
   if (section === 'faq') return !id || faq.questions.some((q) => q.id === id)
   return false
 }

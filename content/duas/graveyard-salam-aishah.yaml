@@ -1,0 +1,20 @@
+id: graveyard-salam-aishah
+title: Greeting the people of the graves (taught to 'A'ishah)
+arabic: السَّلَامُ عَلَى أَهْلِ الدِّيَارِ مِنَ الْمُؤْمِنِينَ، وَالْمُسْلِمِينَ وَيَرْحَمُ اللهُ الْمُسْتَقْدِمِينَ مِنَّا، وَالْمُسْتَأْخِرِينَ، وَإِنَّا إِنْ شَاءَ اللهُ بِكُمْ لَلَاحِقُونَ
+transliteration: As-salamu 'ala ahlid-diyari minal-mu'minina wal-muslimin, wa yarhamullahul-mustaqdimina minna wal-musta'khirin, wa inna in sha' Allahu bikum la-lahiqun.
+translation: >-
+  Peace be upon the people of these dwellings, the believers and the Muslims. May Allah have
+  mercy on those of us who have gone ahead and those who come later. We will join you, if Allah
+  wills.
+instructions: Said when visiting graves.
+context: >-
+  'A'ishah reports that the Prophet ﷺ told her Jibril had come to him and said, "Your Lord
+  commands you to go to the people of al-Baqi' and ask forgiveness for them." She asked, "What
+  should I say to them, Messenger of Allah?" and he taught her these words.
+sources:
+  - { collection: Sahih Muslim, number: "974", url: "https://shamela.ws/book/711/2667" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows the second route of Muslim 974 (the long account told by Muhammad ibn Qays).
+tags: [graveyard, deceased]
+review: { status: source-checked }

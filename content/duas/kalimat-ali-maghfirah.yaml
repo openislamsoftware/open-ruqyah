@@ -1,0 +1,33 @@
+id: kalimat-ali-maghfirah
+title: Words of forgiveness taught to 'Ali
+arabic: لَا إِلَهَ إِلا اللهُ الْعَلِيُّ الْعَظِيمُ، لَا إِلَهَ إِلا هُوَ الْحَلِيمُ الْكَرِيمُ، سُبْحَانَ اللهِ رَبِّ الْعَرْشِ الْعَظِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+transliteration: >-
+  La ilaha illallahul-'Aliyyul-'Azim, la ilaha illa Huwal-Halimul-Karim, subhanallahi
+  Rabbil-'arshil-'azim, al-hamdu lillahi Rabbil-'alamin.
+translation: >-
+  There is no god but Allah, the Most High, the Most Great. There is no god but He, the
+  Forbearing, the Generous. Glory be to Allah, Lord of the Mighty Throne. All praise is for
+  Allah, Lord of the worlds.
+context: >-
+  'Ali reports that the Messenger of Allah ﷺ said to him: "Shall I not teach you words which,
+  if you say them, you will be forgiven, even though you are already forgiven?" and then taught
+  him these.
+sources:
+  - { collection: Musnad Ahmad, number: "1363", url: "https://shamela.ws/book/25794/997" }
+  - { collection: al-Mustadrak, number: "4670", url: "https://shamela.ws/book/2266/4959" }
+  - { collection: Sahih Ibn Hibban, number: "6928", url: "https://shamela.ws/book/1729/10135" }
+grading: { grade: sahih, by: "al-Hakim and al-Dhahabi (sahih on the conditions of al-Bukhari and Muslim); Ahmad Shakir (sahih); al-Arna'ut (hasan li-ghayrihi)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 1363 (al-Risalah edition). Ahmad Shakir's edition and
+  al-Hakim read the second phrase لَا إِلَهَ إِلَّا اللهُ الْحَلِيمُ الْكَرِيمُ, and Ibn Hibban's
+  narration has سُبْحَانَ اللهِ رَبِّ السَّمَاوَاتِ السَّبْعِ وَرَبِّ الْعَرْشِ الْعَظِيمِ. It is close to
+  the words for distress taught to 'Ali (kalimat-al-karb-ali) but is a separate narration. The
+  narration gives no number of times.
+tags: [forgiveness, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ", "work": "al-Mustadrak", "ref": "no. 4670", "url": "https://shamela.ws/book/2266/4959"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "On the conditions of al-Bukhari and Muslim.", "quote": "على شرط البخاري ومسلم", "work": "al-Talkhis", "ref": "no. 4670", "url": "https://shamela.ws/book/2266/4959"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih, through another route.", "work": "Sahih Ibn Hibban", "ref": "no. 6928", "url": "https://shamela.ws/book/1729/10135"}
+  - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 1363", "url": "https://shamela.ws/book/98139/721"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan through supporting narrations; its men are trustworthy, and he refers to al-Daraqutni's discussion of it in al-'Ilal.", "quote": "حسن لغيره", "work": "Musnad Ahmad (his edition)", "ref": "no. 1363", "url": "https://shamela.ws/book/25794/997"}

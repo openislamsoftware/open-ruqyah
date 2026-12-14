@@ -1,0 +1,57 @@
+id: riding-dua
+title: When mounting a ride
+parts:
+  - arabic: بِسْمِ اللهِ
+    transliteration: Bismillah.
+    translation: In the name of Allah.
+    repeat: 3
+  - arabic: الْحَمْدُ لِلهِ
+    transliteration: Alhamdu lillah.
+    translation: All praise is for Allah.
+  - arabic: سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ
+    transliteration: Subhanal-ladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila Rabbina la-munqalibun.
+    translation: >-
+      Glory be to the One who has made this subject to us, when we could never have done it
+      ourselves; and to our Lord we will surely return.
+  - arabic: الْحَمْدُ لِلهِ
+    transliteration: Alhamdu lillah.
+    translation: All praise is for Allah.
+    repeat: 3
+  - arabic: اللهُ أَكْبَرُ
+    transliteration: Allahu akbar.
+    translation: Allah is the Greatest.
+    repeat: 3
+  - arabic: سُبْحَانَكَ إِنِّي قَدْ ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ
+    transliteration: Subhanaka inni qad zalamtu nafsi faghfir li, fa-innahu la yaghfirudh-dhunuba illa ant.
+    translation: >-
+      Glory be to You. I have wronged myself, so forgive me, for none forgives sins but You.
+translation: >-
+  In the name of Allah (three times, as the foot goes into the stirrup). All praise is for
+  Allah (once seated). Glory be to the One who has made this subject to us, when we could never
+  have done it ourselves; and to our Lord we will surely return. All praise is for Allah (three
+  times). Allah is the Greatest (three times). Glory be to You. I have wronged myself, so
+  forgive me, for none forgives sins but You.
+instructions: >-
+  Say "Bismillah" as you mount (in at-Tirmidhi's narration three times), "Alhamdu lillah" once
+  you are seated, then the rest in order.
+context: >-
+  'Ali ibn Rabi'ah saw 'Ali ibn Abi Talib brought an animal to ride. He said "Bismillah" as he
+  put his foot in the stirrup, and the rest as given here, then laughed. Asked why, he said he
+  had seen the Messenger of Allah ﷺ do as he had done and then laugh, and the Prophet ﷺ had
+  explained: "Your Lord is pleased and amazed at His servant when he says, 'My Lord, forgive
+  me my sins', knowing that none forgives sins but Him."
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3446", url: "https://shamela.ws/book/7895/5838", note: "at-Tirmidhi: hasan sahih" }
+  - { collection: Sunan Abi Dawud, number: "2602", url: "https://shamela.ws/book/1726/3544" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi (hasan sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3446 (Bashshar's edition). Abu Dawud 2602 has "Bismillah"
+  once, without "three times", and reads إِنِّي ظَلَمْتُ without قَدْ. The third phrase is
+  az-Zukhruf 43:13-14, copied here as it is quoted in the hadith. The words the Prophet ﷺ
+  quotes in explaining his laugh, رَبِّ اغْفِرْ لِي ذُنُوبِي ("My Lord, forgive me my sins"), are
+  part of the same narration.
+tags: [travel]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3446", "url": "https://shamela.ws/book/7895/5838"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 2602", "url": "https://shamela.ws/book/1726/3544"}

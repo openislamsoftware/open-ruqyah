@@ -28,10 +28,15 @@ test('no draft content ships', () => {
   for (const x of all) assert.notEqual(x.review.status, 'draft', x.id ?? x.slug)
 })
 
-test('every hadith is graded sahih or hasan', () => {
-  for (const d of content.duas) assert.match(d.grading.grade, /^(sahih|hasan|hasan-sahih)$/, d.id)
-  for (const e of Object.values(content.evidence)) {
-    if (e.kind === 'hadith') assert.match(e.grading.grade, /^(sahih|hasan|hasan-sahih)$/, e.id)
+const AUTHENTIC = /^(sahih|hasan|hasan-sahih)$/
+const GRADE = /^(sahih|hasan|hasan-sahih|daif|daif-jiddan|mawdu|unknown)$/
+
+test('every hadith has a known grade, and weak or unsourced ones say who graded them', () => {
+  const graded = [...content.duas, ...Object.values(content.evidence).filter((e) => e.kind === 'hadith')]
+  for (const x of graded) {
+    assert.match(x.grading.grade, GRADE, x.id)
+    if (!AUTHENTIC.test(x.grading.grade)) assert.ok(x.grading.by, `${x.id} needs grading.by`)
+    if (/^(daif|daif-jiddan|mawdu)$/.test(x.grading.grade)) assert.ok(x.opinions?.length, `${x.id} needs the weak gradings in opinions`)
   }
 })
 
@@ -57,7 +62,9 @@ test('hadith outside al-Bukhari and Muslim cite a classical grading, linked to i
   const graded = [...content.duas, ...Object.values(content.evidence).filter((e) => e.kind !== 'scholar')]
   for (const x of graded) {
     for (const o of x.opinions ?? []) assert.match(o.url, /^https:\/\//, `${x.id}: ${o.scholar} needs a link`)
-    if (inSahihayn(x)) continue
+    // Weak and unsourced items, and words that are not the Prophet's, are labelled as such
+    // in the app instead; the classical-grading rule is for what is presented as authentic hadith.
+    if (inSahihayn(x) || !AUTHENTIC.test(x.grading.grade) || x.said_by) continue
     assert.ok((x.opinions ?? []).some((o) => o.era === 'classical'), `${x.id} has no classical grading`)
   }
 })

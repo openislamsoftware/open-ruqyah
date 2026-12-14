@@ -1,0 +1,26 @@
+id: ruya-saliha-sadiqah
+title: Asking for a good dream ('A'ishah's words)
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ رُؤْيَا صَالِحَةً، صَادِقَةً غَيْرَ كَاذِبَةٍ، نَافِعَةً غَيْرَ ضَارَّةٍ
+transliteration: Allahumma inni as'aluka ru'ya salihah, sadiqatan ghayra kadhibah, nafi'atan ghayra darrah.
+translation: >-
+  O Allah, I ask You for a good dream, true and not false, beneficial and not harmful.
+instructions: >-
+  'A'ishah said this when she was about to sleep.
+context: >-
+  'Urwah ibn al-Zubayr reports that when 'A'ishah wanted to sleep she would say this, and once
+  she had said it her household knew she would not speak again until morning or until she woke
+  in the night. These are 'A'ishah's own words: the report is not a saying of the Prophet ﷺ.
+sources:
+  - { collection: "'Amal al-Yawm wa al-Laylah (Ibn al-Sunni)", number: "p. 671", url: "https://shamela.ws/book/13132/1413" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "281", url: "https://shamela.ws/book/1956/92" }
+grading: { grade: sahih, by: "Ibn Hajar (Nata'ij al-Afkar 3/89): the words of 'A'ishah, with a sahih chain" }
+notes: >-
+  The Arabic follows Ibn al-Sunni's 'Amal al-Yawm wa al-Laylah, which narrates it through two
+  routes from 'Uqayl, from al-Zuhri, from 'Urwah. Al-Nawawi quotes the same words. Because it is
+  a Companion's practice, not a prophetic text, it is shown as such.
+tags: [sleep]
+review: { status: source-checked }
+said_by: { name: "'A'ishah", role: companion }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "The words of 'A'ishah (mawquf), with a sahih chain.", "quote": "وهو موقوف صحيح الإسناد", "work": "Nata'ij al-Afkar", "ref": "3/89", "url": "https://shamela.ws/book/30108/1140"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Lists it among the supplications for going to sleep, as 'A'ishah's practice.", "work": "al-Adhkar", "ref": "no. 281", "url": "https://shamela.ws/book/1956/92"}

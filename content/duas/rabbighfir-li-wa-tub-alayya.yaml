@@ -1,0 +1,27 @@
+id: rabbighfir-li-wa-tub-alayya
+title: '"My Lord, forgive me and accept my repentance"'
+arabic: رَبِّ اغْفِرْ لِي، وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ
+transliteration: Rabbighfir li, wa tub 'alayya, innaka antat-Tawwabur-Rahim.
+translation: My Lord, forgive me and accept my repentance; You are the One who accepts repentance, the Merciful.
+context: >-
+  Ibn 'Umar reports that in a single sitting they would count the Prophet ﷺ saying this one
+  hundred times.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1516", url: "https://shamela.ws/book/1726/2033" }
+  - { collection: "Jami' at-Tirmidhi", number: "3434", url: "https://shamela.ws/book/7895/5815", note: "at-Tirmidhi: hasan sahih gharib" }
+  - { collection: Sahih Ibn Hibban, number: "927", url: "https://shamela.ws/book/1729/1380" }
+  - { collection: Musnad Ahmad, number: "5354", url: "https://shamela.ws/book/25794/4135", note: "wording with warhamni" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih gharib); Ibn Hibban (in his Sahih); al-Albani (sahih); al-Arna'ut (sahih isnad)" }
+notes: >-
+  The Arabic follows Abu Dawud 1516. At-Tirmidhi 3434 and Ahmad 4726 end "innaka antat-Tawwabul-
+  Ghafur" (the Forgiving). In Ahmad 5354 (through Mujahid) Ibn 'Umar heard him seek
+  forgiveness a hundred times and then say "Allahummaghfir li warhamni wa tub 'alayya..."
+  (O Allah, forgive me, have mercy on me and accept my repentance). The hundred is how many
+  times the Companions counted him saying it, so it is not set here as a required number.
+tags: [forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ", "work": "Jami' at-Tirmidhi", "ref": "no. 3434", "url": "https://shamela.ws/book/7895/5815"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 927", "url": "https://shamela.ws/book/1729/1380"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1516", "url": "https://shamela.ws/book/1726/2033"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1516", "url": "https://shamela.ws/book/117359/1248"}

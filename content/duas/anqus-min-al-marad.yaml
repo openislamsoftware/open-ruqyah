@@ -1,0 +1,24 @@
+id: anqus-min-al-marad
+title: '"Lessen the illness, not the reward" (Abu Nuhaylah''s words)'
+arabic: اللَّهُمَّ انْقُصْ مِنَ الْمَرَضِ، وَلَا تَنْقُصْ مِنَ الْأَجْرِ
+transliteration: Allahumman-qus minal-marad, wa la tanqus minal-ajr.
+translation: O Allah, lessen the illness, but do not lessen the reward.
+context: >-
+  These are the words of Abu Nuhaylah, a Companion of the Prophet ﷺ, not of the Prophet ﷺ
+  himself. Abu Wa'il reports that Abu Nuhaylah was ill and was asked to make du'a, and he said
+  this. When pressed to make more du'a he said: "O Allah, make me one of those brought near, and
+  make my mother one of the wide-eyed maidens of Paradise." Al-Bukhari reports it in al-Adab
+  al-Mufrad.
+sources:
+  - { collection: "al-Adab al-Mufrad (al-Bukhari)", number: "504", url: "https://shamela.ws/book/12991/750" }
+  - { collection: "Sahih al-Adab al-Mufrad (al-Albani)", number: "389/504", url: "https://shamela.ws/book/1341/157" }
+grading: { grade: sahih, by: "al-Albani (Sahih al-Adab al-Mufrad 389/504): sahih chain" }
+said_by: { name: "Abu Nuhaylah", role: companion }
+notes: >-
+  The Arabic follows al-Adab al-Mufrad 504 ('Abd al-Baqi edition). Al-Tabarani and others report
+  that Abu Nuhaylah had been struck by an arrow and was told to pull it out, and their wording
+  is انْقُصْ مِنَ الْوَجَعِ ("lessen the pain").
+tags: [illness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih chain.", "quote": "صحيح الإسناد", "work": "Sahih al-Adab al-Mufrad", "ref": "389/504", "url": "https://shamela.ws/book/1341/157"}

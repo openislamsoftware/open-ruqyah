@@ -1,0 +1,33 @@
+id: allahumma-alim-al-ghayb
+title: '"O Allah, Knower of the unseen and the seen"'
+arabic: اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ
+transliteration: >-
+  Allahumma 'alimal-ghaybi wash-shahadah, fatiras-samawati wal-ard, Rabba kulli shay'in wa
+  malikah, ash-hadu an la ilaha illa ant, a'udhu bika min sharri nafsi wa min sharrish-shaytani
+  wa shirkih.
+translation: >-
+  O Allah, Knower of the unseen and the seen, Originator of the heavens and the earth, Lord
+  and Sovereign of all things: I bear witness that there is no god but You. I seek refuge in
+  You from the evil of my own self, and from the evil of Shaytan and his call to associate
+  partners with You.
+instructions: In the morning, in the evening, and when lying down to sleep.
+context: >-
+  Abu Hurayrah reports that Abu Bakr asked the Prophet ﷺ for words to say in the morning and
+  evening. He taught him this and said, "Say it in the morning, in the evening and when you
+  lie down in your bed."
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3392", url: "https://shamela.ws/book/7895/5746", note: "at-Tirmidhi: hasan sahih" }
+  - { collection: Sunan Abi Dawud, number: "5067", url: "https://shamela.ws/book/1726/6927" }
+  - { collection: Musnad Ahmad, number: "51" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3392. Abu Dawud 5067 puts "fatiras-samawati wal-ard" before
+  "'alimal-ghaybi wash-shahadah" and has "wa sharrish-shaytan" without "min". "Shirkih" can
+  also be read "sharakih" (his snares). A narration from 'Abdullah ibn 'Amr (at-Tirmidhi
+  3529, hasan gharib) adds "wa an aqtarifa 'ala nafsi su'an aw ajurrahu ila Muslim" (and from
+  bringing evil upon myself or causing it to a Muslim).
+tags: [morning, evening, sleep, protection, whispers]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3392", "url": "https://shamela.ws/book/7895/5746"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5067", "url": "https://shamela.ws/book/1726/6927"}

@@ -1,0 +1,23 @@
+id: asaluka-min-fadlika-wa-rahmatik
+title: Asking for Allah's favour and mercy
+arabic: اللهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ؛ فَإِنَّهُ لَا يَمْلِكُهَا إِلَّا أَنْتَ
+transliteration: Allahumma inni as'aluka min fadlika wa rahmatik, fa innahu la yamlikuha illa ant.
+translation: O Allah, I ask You for some of Your favour and Your mercy, for no one owns them but You.
+instructions: Said by the Prophet ﷺ when he was in need and had nothing to offer his guest.
+context: >-
+  'Abdullah ibn Mas'ud reports that a guest came to the Prophet ﷺ. He sent to his wives looking
+  for food but none of them had any, so he said this. Then a roasted sheep was given to him as
+  a gift, and he said: "This is from the favour of Allah, and we await the mercy."
+sources:
+  - { collection: "al-Mu'jam al-Kabir (al-Tabarani)", number: "10379", url: "https://shamela.ws/book/1733/12379" }
+grading: { grade: sahih, by: "al-Albani (al-Sahihah 1543); al-Haythami: its narrators are trustworthy" }
+notes: >-
+  The Arabic follows al-Tabarani's al-Mu'jam al-Kabir 10379. Al-Haythami's quotation in Majma'
+  al-Zawa'id has the dual "la yamlikuhuma" ("no one owns the two of them"). Abu Nu'aym called
+  it gharib, saying al-Burjumi alone narrates it; al-Albani notes that Ibn Hibban and others
+  declared al-Burjumi trustworthy, while Abu Hatim did not know him.
+tags: [mercy, provision]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Nur al-Din al-Haythami", "died": "807 AH", "era": "classical", "says": "Narrated by al-Tabarani; its narrators are those of the Sahih except Muhammad ibn Ziyad al-Burjumi, who is trustworthy.", "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَرِجَالُهُ رِجَالُ الصَّحِيحِ غَيْرَ مُحَمَّدِ بْنِ زِيَادٍ الْبُرْجُمِيِّ، وَهُوَ ثِقَةٌ", "work": "Majma' al-Zawa'id", "ref": "no. 17274 (10/159)", "url": "https://shamela.ws/book/61/3221"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "al-Silsilah al-Sahihah", "ref": "no. 1543", "url": "https://shamela.ws/book/9442/2251"}

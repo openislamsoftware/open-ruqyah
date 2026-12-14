@@ -1,0 +1,21 @@
+id: allahumma-ighfir-li-warhamni
+title: '"O Allah, forgive me, have mercy on me, guide me"'
+arabic: اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي
+transliteration: Allahummagh-fir li, warhamni, wahdini, wa 'afini, warzuqni.
+translation: O Allah, forgive me, have mercy on me, guide me, keep me safe and well, and provide for me.
+context: >-
+  Abu Malik al-Ashja'i reports from his father, Tariq ibn Ashyam, that when a man became Muslim
+  the Prophet ﷺ would teach him the prayer and then tell him to supplicate with these words. To a
+  man who asked what to say when asking his Lord, he said these words gather for you your worldly
+  life and your hereafter.
+sources:
+  - { collection: Sahih Muslim, number: "2697", url: "https://shamela.ws/book/711/8203" }
+  - { collection: Sahih Muslim, number: "2697", url: "https://shamela.ws/book/711/8202", note: "without وَعَافِنِي" }
+  - { collection: Sahih Muslim, number: "2697", url: "https://shamela.ws/book/711/8204", note: "without وَاهْدِنِي; this world and the next" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 2697 (route of Abu Mu'awiyah), which has all five requests. The route
+  of 'Abd al-Wahid has four, without وَعَافِنِي; the route of Yazid ibn Harun has four, without
+  وَاهْدِنِي. Muslim 2696, from Sa'd, has four, without وَعَافِنِي.
+tags: [forgiveness, mercy, wellbeing]
+review: { status: source-checked }

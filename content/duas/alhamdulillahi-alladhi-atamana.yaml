@@ -1,0 +1,15 @@
+id: alhamdulillahi-alladhi-atamana
+title: '"Praise be to Allah who fed us and gave us drink"'
+arabic: الْحَمْدُ لِلهِ الَّذِي أَطْعَمَنَا، وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ، وَلَا مُؤْوِيَ
+transliteration: Alhamdu lillahil-ladhi at'amana wa saqana wa kafana wa awana, fa kam mimman la kafiya lahu wa la mu'wi.
+translation: >-
+  All praise is for Allah, who fed us, gave us drink, took care of our needs and gave us
+  shelter. How many there are who have no one to take care of them and no one to shelter them.
+instructions: When you go to bed.
+context: Anas reports that when the Messenger of Allah ﷺ went to his bed he would say this.
+sources:
+  - { collection: Sahih Muslim, number: "2715", url: "https://shamela.ws/book/711/8254" }
+  - { collection: Sunan Abi Dawud, number: "5053", url: "https://shamela.ws/book/117359/4282", note: "same wording; al-Arna'ut: isnad sahih" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+tags: [sleep, praise]
+review: { status: source-checked }

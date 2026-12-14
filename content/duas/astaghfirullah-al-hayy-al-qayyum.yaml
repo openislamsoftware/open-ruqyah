@@ -1,0 +1,25 @@
+id: astaghfirullah-al-hayy-al-qayyum
+title: '"I ask forgiveness of Allah, the Living, the Sustainer"'
+arabic: أَسْتَغْفِرُ اللهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ
+transliteration: Astaghfirullahal-ladhi la ilaha illa Huwal-Hayyul-Qayyumu wa atubu ilayh.
+translation: >-
+  I ask forgiveness of Allah, besides whom there is no god, the Ever-Living, the Sustainer of
+  all, and I turn to Him in repentance.
+context: >-
+  Zayd, the freed slave of the Prophet ﷺ, heard him say: whoever says this is forgiven, even if he
+  had fled from the battlefield.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3577", url: "https://shamela.ws/book/7895/6073", note: "at-Tirmidhi: gharib" }
+  - { collection: Sunan Abi Dawud, number: "1517", url: "https://shamela.ws/book/1726/2034", note: "al-Albani: sahih" }
+grading: { grade: sahih, by: "al-Hakim (sahih on the conditions of al-Bukhari and Muslim, as cited by al-Nawawi); al-Albani: sahih" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3577; Abu Dawud 1517 has the same words. The popular wording
+  with الْعَظِيمَ after the name of Allah is not in these two narrations. Al-Nawawi cites the
+  hadith from Ibn Mas'ud with al-Hakim's verdict.
+tags: [forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib: known only through this route.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3577", "url": "https://shamela.ws/book/7895/6073"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Cites al-Hakim: sahih on the conditions of al-Bukhari and Muslim.", "quote": "قال الحاكم: هذا حديث صحيح على شرط البخاري ومسلم", "work": "al-Adhkar", "ref": "chapter on istighfar", "url": "https://shamela.ws/book/1956/402"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1517", "url": "https://shamela.ws/book/1726/2034"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3577", "url": "https://shamela.ws/book/1435/5907"}

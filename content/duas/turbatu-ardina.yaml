@@ -1,0 +1,24 @@
+id: turbatu-ardina
+title: '"The soil of our land", for a sore or wound'
+arabic: بِسْمِ اللهِ، تُرْبَةُ أَرْضِنَا، بِرِيقَةِ بَعْضِنَا، يُشْفَى سَقِيمُنَا، بِإِذْنِ رَبِّنَا
+transliteration: Bismillah, turbatu ardina, bi riqati ba'dina, yushfa saqimuna, bi idhni Rabbina.
+translation: >-
+  In the name of Allah. The soil of our land, with the saliva of some of us, our sick one is
+  cured, by the permission of our Lord.
+instructions: >-
+  The narrator Sufyan showed how: he put his index finger on the ground and then lifted it,
+  and the words were said over the sore or wound.
+context: >-
+  'A'ishah reports that when someone complained of something, or had a sore or a wound, the
+  Prophet ﷺ would put his finger on the ground and say this over the sick person.
+sources:
+  - { collection: Sahih al-Bukhari, number: "5745", url: "https://shamela.ws/book/1681/8596" }
+  - { collection: Sahih al-Bukhari, number: "5746", url: "https://shamela.ws/book/1681/8597" }
+  - { collection: Sahih Muslim, number: "2194", url: "https://shamela.ws/book/711/6822", note: "the finger on the ground" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 5745 (Sultaniyya print). Bukhari 5746 has no basmalah and reads
+  وَرِيقَةُ بَعْضِنَا. Muslim 2194 reads بِاسْمِ اللهِ and لِيُشْفَى بِهِ سَقِيمُنَا ("so that our
+  sick one is cured by it"). The narrations give no number of repetitions.
+tags: [illness]
+review: { status: source-checked }

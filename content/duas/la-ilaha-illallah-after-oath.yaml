@@ -1,0 +1,21 @@
+id: la-ilaha-illallah-after-oath
+title: After swearing by other than Allah
+arabic: لَا إِلَهَ إِلَّا اللهُ
+transliteration: La ilaha illallah.
+translation: There is no god but Allah.
+instructions: Said by someone who has sworn by an idol, or by anything other than Allah.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: whoever swears and says in his oath
+  "by al-Lat and al-'Uzza" should say "La ilaha illallah", and whoever says to his companion
+  "Come, let me gamble with you" should give charity.
+sources:
+  - { collection: Sahih al-Bukhari, number: "4860", url: "https://shamela.ws/book/1681/7189" }
+  - { collection: Sahih Muslim, number: "1647", url: "https://shamela.ws/book/711/5049" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 4860 and Muslim 1647. A longer narration from Sa'd ibn Abi Waqqas,
+  telling him to say "La ilaha illallahu wahdahu la sharika lah" three times, spit lightly to
+  his left three times and seek refuge, is graded weak by al-Albani (Ibn Majah 2097,
+  https://shamela.ws/book/1198/2802), so its extra wording is not given here.
+tags: [forgiveness]
+review: { status: source-checked }

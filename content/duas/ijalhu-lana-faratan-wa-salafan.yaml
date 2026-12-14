@@ -1,0 +1,23 @@
+id: ijalhu-lana-faratan-wa-salafan
+title: For a child's funeral prayer (al-Hasan al-Basri's words)
+arabic: اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا
+transliteration: Allahummaj-'alhu lana faratan wa salafan wa ajra.
+translation: O Allah, make him one who goes ahead of us, a forerunner for us, and a reward.
+instructions: Said in the funeral prayer for a child, after reciting al-Fatihah.
+context: >-
+  These are the words of al-Hasan al-Basri, one of the Successors, not of the Prophet ﷺ.
+  Al-Bukhari quotes him, without a chain, in the chapter heading "Reciting al-Fatihah in the
+  funeral prayer": al-Hasan said that one recites al-Fatihah over a child and says this.
+sources:
+  - { collection: Sahih al-Bukhari, number: "Kitab al-Jana'iz, chapter heading (before no. 1335)", url: "https://shamela.ws/book/1681/2151", note: "quoted without a chain (mu'allaq)" }
+  - { collection: "Fath al-Bari (Ibn Hajar)", number: "3/203", url: "https://shamela.ws/book/1673/1870", note: "gives the connected chain" }
+grading: { grade: unknown, by: "No grading of the chain found. Al-Bukhari quotes it without a chain; Ibn Hajar says 'Abd al-Wahhab ibn 'Ata' connected it in his Kitab al-Jana'iz, from Sa'id ibn Abi 'Arubah, from Qatadah, from al-Hasan." }
+said_by: { name: "al-Hasan al-Basri", role: successor }
+notes: >-
+  The Arabic follows the Sultaniyya print of Sahih al-Bukhari. In the connected narration that
+  Ibn Hajar quotes, the order is سَلَفًا وَفَرَطًا وَأَجْرًا. "Farat" is one who goes ahead to
+  prepare the way for those who follow. Al-Bukhari's quoting a Successor in decisive form
+  ("al-Hasan said") is generally taken to mean he held it established from him, but no one is
+  found grading this chain explicitly.
+tags: [deceased, children]
+review: { status: source-checked }

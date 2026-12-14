@@ -5,7 +5,7 @@
    "sura": "72",
    "aya": "1",
    "arabic_text": "قُلۡ أُوحِيَ إِلَيَّ أَنَّهُ ٱسۡتَمَعَ نَفَرٞ مِّنَ ٱلۡجِنِّ فَقَالُوٓاْ إِنَّا سَمِعۡنَا قُرۡءَانًا عَجَبٗا",
-   "translation": "Say, “It has been revealed to me that a group of jinn listened [to the Qur’an,] and they said, ‘Indeed, we have heard a wondrous recitation",
+   "translation": "Say, “It has been revealed to me that a group of jinn listened [to the Qur’an], and they said, ‘Indeed, we have heard a wondrous recitation",
    "footnotes": ""
   },
   {
@@ -21,16 +21,16 @@
    "sura": "72",
    "aya": "3",
    "arabic_text": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةٗ وَلَا وَلَدٗا",
-   "translation": "And that He – our exalted and glorified Lord[1] – has neither taken a wife nor offspring;",
-   "footnotes": "[1] “Jadd” of Our Lord means His Glory, Grandeur, and Command."
+   "translation": "And that exalted is the majesty of our Lord[1]; He has taken neither a wife nor offspring;",
+   "footnotes": "[1] “Jadd” of our Lord means His Glory, Grandeur, and Command."
   },
   {
    "id": "5451",
    "sura": "72",
    "aya": "4",
    "arabic_text": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطٗا",
-   "translation": "and that the fool among us [i.e., Satan] used to say outrageous things about Allah[2],",
-   "footnotes": "[2] i.e., Satan tempted humans to believe that Allah has a wife and children, and that the angels are Allah's daughters."
+   "translation": "and that the fool among us [i.e., Satan] used to say outrageous things about Allah[1],",
+   "footnotes": "[1] i.e., Satan tempted humans to believe that Allah has a wife and children, and that the angels are Allah’s daughters."
   },
   {
    "id": "5452",
@@ -53,7 +53,7 @@
    "sura": "72",
    "aya": "7",
    "arabic_text": "وَأَنَّهُمۡ ظَنُّواْ كَمَا ظَنَنتُمۡ أَن لَّن يَبۡعَثَ ٱللَّهُ أَحَدٗا",
-   "translation": "They thought, just like you [jinn] thought that Allah would never send any messenger.",
+   "translation": "They thought, just like you [jinn] thought, that Allah would never send any messenger.",
    "footnotes": ""
   },
   {
@@ -69,8 +69,8 @@
    "sura": "72",
    "aya": "9",
    "arabic_text": "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا",
-   "translation": "We used to take up positions there for eavesdropping, but now anyone who eavesdrops will find a flaming fire waiting for him[3].",
-   "footnotes": "[3] After the Prophet Muhammad (ﷺ) was sent as a messenger, the heavens were guarded more strictly. The devils among the jinn could no longer eavesdrop as they would previously, and whoever of them attempted was pursued by blazing meteors. Yet a fragment of information might occasionally be snatched; it would be mixed with many falsehoods before reaching the fortune-tellers."
+   "translation": "We used to take up positions there for eavesdropping, but now anyone who eavesdrops will find a flaming fire waiting for him[1].",
+   "footnotes": "[1] After the Prophet Muhammad (ﷺ) was sent as a messenger, the heavens were guarded more strictly. The devils among the jinn could no longer eavesdrop as they would previously, and whoever of them attempted was pursued by blazing meteors. Yet a fragment of information might occasionally be snatched; it would be mixed with many falsehoods before reaching the fortune-tellers."
   },
   {
    "id": "5457",
@@ -85,8 +85,8 @@
    "sura": "72",
    "aya": "11",
    "arabic_text": "وَأَنَّا مِنَّا ٱلصَّٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَۖ كُنَّا طَرَآئِقَ قِدَدٗا",
-   "translation": "Among us are some who are righteous and some who are otherwise, for we follow divergent ways[4].",
-   "footnotes": "[4] In beliefs and religious duties."
+   "translation": "Among us are some who are righteous and some who are otherwise, for we follow divergent ways[1].",
+   "footnotes": "[1] In beliefs and religious duties."
   },
   {
    "id": "5459",
@@ -101,23 +101,23 @@
    "sura": "72",
    "aya": "13",
    "arabic_text": "وَأَنَّا لَمَّا سَمِعۡنَا ٱلۡهُدَىٰٓ ءَامَنَّا بِهِۦۖ فَمَن يُؤۡمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخۡسٗا وَلَا رَهَقٗا",
-   "translation": "When we heard the guidance [of the Qur’an], we believed in it. Whoever believes in his Lord will have no fear of curtailment [from his reward] or injustice[5].",
-   "footnotes": "[5] i.e., nor will the sins of another be placed upon him."
+   "translation": "When we heard the guidance [of the Qur’an], we believed in it. Whoever believes in his Lord will have no fear of curtailment [from his reward] or injustice[1].",
+   "footnotes": "[1] i.e., nor will the sins of another be placed upon him."
   },
   {
    "id": "5461",
    "sura": "72",
    "aya": "14",
    "arabic_text": "وَأَنَّا مِنَّا ٱلۡمُسۡلِمُونَ وَمِنَّا ٱلۡقَٰسِطُونَۖ فَمَنۡ أَسۡلَمَ فَأُوْلَٰٓئِكَ تَحَرَّوۡاْ رَشَدٗا",
-   "translation": "Among us are some who are Muslims and some who are deviant[6]. Those who accepted Islam have sought the true guidance,",
-   "footnotes": "[6] i.e., deviant from the right way."
+   "translation": "Among us are some who are Muslims and some who are deviant[1]. Those who accepted Islam have sought the true guidance,",
+   "footnotes": "[1] i.e., deviant from the right way."
   },
   {
    "id": "5462",
    "sura": "72",
    "aya": "15",
    "arabic_text": "وَأَمَّا ٱلۡقَٰسِطُونَ فَكَانُواْ لِجَهَنَّمَ حَطَبٗا",
-   "translation": "but those who are deviant, they will be fuel for Hell.’”",
+   "translation": "but those who are deviant will be fuel for Hell.’”",
    "footnotes": ""
   },
   {
@@ -125,7 +125,7 @@
    "sura": "72",
    "aya": "16",
    "arabic_text": "وَأَلَّوِ ٱسۡتَقَٰمُواْ عَلَى ٱلطَّرِيقَةِ لَأَسۡقَيۡنَٰهُم مَّآءً غَدَقٗا",
-   "translation": "“If they had remained steadfast on the right way, We would have given them abundant rain,",
+   "translation": "“And [it has been revealed to me] that if they had remained steadfast on the right way, We would have given them abundant rain,",
    "footnotes": ""
   },
   {
@@ -133,24 +133,24 @@
    "sura": "72",
    "aya": "17",
    "arabic_text": "لِّنَفۡتِنَهُمۡ فِيهِۚ وَمَن يُعۡرِضۡ عَن ذِكۡرِ رَبِّهِۦ يَسۡلُكۡهُ عَذَابٗا صَعَدٗا",
-   "translation": "as a test for them[7]. But whoever turns away from the remembrance of his Lord[8], He will make him suffer an arduous punishment.",
-   "footnotes": "[7] As to whether they will be grateful for Allah's provisions or not.\n [8] i.e., the Qur’an and obedience to Him."
+   "translation": "as a test for them[1]. But whoever turns away from the remembrance of his Lord[2], He will make him suffer an arduous punishment.",
+   "footnotes": "[1] As to whether they will be grateful for Allah’s provisions or not.\n [2] i.e., the Qur’an and obedience to Him."
   },
   {
    "id": "5465",
    "sura": "72",
    "aya": "18",
    "arabic_text": "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا",
-   "translation": "The mosques[9] are for Allah alone, so do not supplicate to anyone along with Allah.",
-   "footnotes": "[9] \"Masjid\" here means every place of worship on earth."
+   "translation": "The mosques[1] are for Allah alone, so do not supplicate to anyone along with Allah.",
+   "footnotes": "[1] \"Masjid\" here means every place of worship on earth."
   },
   {
    "id": "5466",
    "sura": "72",
    "aya": "19",
    "arabic_text": "وَأَنَّهُۥ لَمَّا قَامَ عَبۡدُ ٱللَّهِ يَدۡعُوهُ كَادُواْ يَكُونُونَ عَلَيۡهِ لِبَدٗا",
-   "translation": "Yet when the slave of Allah stood up supplicating to Him, they swarmed around him[10].”",
-   "footnotes": "[10] Crowding in the manner of locusts on top of one another in order to hear him (ﷺ). It refers to the jinn or to the Arabs pagans."
+   "translation": "Yet when the slave of Allah stood up supplicating to Him, they almost swarmed around him[1].”",
+   "footnotes": "[1] Crowding in the manner of locusts on top of one another in order to hear him (ﷺ). It refers to the jinn or to the Arab pagans."
   },
   {
    "id": "5467",
@@ -165,8 +165,8 @@
    "sura": "72",
    "aya": "21",
    "arabic_text": "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا",
-   "translation": "Say, “I have no power to harm or guide you aright[11].”",
-   "footnotes": "[11] The Prophet (ﷺ) is commanded to declare that he does not have independent power to harm people or guide them aright. Both harm and guidance ultimately rest in the Hands of Allah alone. The Prophet’s role is only to convey the message, whereas guidance itself comes from Allah."
+   "translation": "Say, “I have no power to harm or guide you aright[1].”",
+   "footnotes": "[1] The Prophet (ﷺ) is commanded to declare that he does not have independent power to harm people or guide them aright. Both harm and guidance ultimately rest in the Hands of Allah alone. The Prophet’s role is only to convey the message, whereas guidance itself comes from Allah."
   },
   {
    "id": "5469",
@@ -205,7 +205,7 @@
    "sura": "72",
    "aya": "26",
    "arabic_text": "عَٰلِمُ ٱلۡغَيۡبِ فَلَا يُظۡهِرُ عَلَىٰ غَيۡبِهِۦٓ أَحَدًا",
-   "translation": "[He is] the Knower of the unseen, He does not reveal His unseen to anyone,",
+   "translation": "[He is] the Knower of the unseen, so He does not reveal His unseen to anyone,",
    "footnotes": ""
   },
   {
@@ -213,16 +213,16 @@
    "sura": "72",
    "aya": "27",
    "arabic_text": "إِلَّا مَنِ ٱرۡتَضَىٰ مِن رَّسُولٖ فَإِنَّهُۥ يَسۡلُكُ مِنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ رَصَدٗا",
-   "translation": "except the messenger whom He chooses, then He appoints angel-guards before him and behind him[12]",
-   "footnotes": "[12] Protecting him so that others do not know what he was informed of the unseen."
+   "translation": "except a messenger whom He chooses, then He appoints angel-guards before him and behind him[1]",
+   "footnotes": "[1] Protecting him and the revelation so that the devils cannot learn what he has been informed about the unseen."
   },
   {
    "id": "5475",
    "sura": "72",
    "aya": "28",
    "arabic_text": "لِّيَعۡلَمَ أَن قَدۡ أَبۡلَغُواْ رِسَٰلَٰتِ رَبِّهِمۡ وَأَحَاطَ بِمَا لَدَيۡهِمۡ وَأَحۡصَىٰ كُلَّ شَيۡءٍ عَدَدَۢا",
-   "translation": "to ensure[13] that the messengers fully conveyed the messages of their Lord. He encompasses in His knowledge all about them, and keeps count of all things.”",
-   "footnotes": "[13] Or \"So He may make evident.\""
+   "translation": "to ensure[1] that the messengers fully conveyed the messages of their Lord. He encompasses in His knowledge all about them, and keeps count of all things.”",
+   "footnotes": "[1] Or \"So He may make evident.\""
   }
  ]
 }

@@ -1,0 +1,27 @@
+id: dawat-al-makrub
+title: The supplication of one in distress
+arabic: اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ
+transliteration: Allahumma rahmataka arju, fala takilni ila nafsi tarfata 'ayn, wa aslih li sha'ni kullah, la ilaha illa ant.
+translation: >-
+  O Allah, it is Your mercy I hope for, so do not leave me to myself for the blink of an eye. Set
+  right all my affairs. There is no god but You.
+instructions: Say it at a time of distress.
+context: >-
+  Abu Bakrah reports that the Prophet ﷺ said: "The supplications of one in distress are: O Allah,
+  it is Your mercy I hope for..."
+sources:
+  - { collection: Sunan Abi Dawud, number: "5090", url: "https://shamela.ws/book/1726/6950" }
+  - { collection: "Sunan Abi Dawud (al-Arna'ut edition)", number: "5090", url: "https://shamela.ws/book/117359/4310" }
+  - { collection: Sahih Ibn Hibban, number: "970", url: "https://shamela.ws/book/1729/1424" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan); Ibn Hibban (in his Sahih); al-Albani (hasan isnad); al-Arna'ut (hasan with supporting narrations)" }
+notes: >-
+  The Arabic follows Abu Dawud 5090 (Muhyi al-Din 'Abd al-Hamid's edition); Ibn Hibban 970 has the
+  same words. The chain has Ja'far ibn Maymun, whom al-Arna'ut calls weak but usable in support; he
+  cites a supporting narration from Anas in al-Nasa'i's al-Kubra.
+tags: [distress]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 970", "url": "https://shamela.ws/book/1729/1424"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/88", "url": "https://shamela.ws/book/30108/1480"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan isnad.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5090", "url": "https://shamela.ws/book/1726/6950"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan when supported by other narrations.", "quote": "إسناده حسن في المتابعات والشواهد", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5090", "url": "https://shamela.ws/book/117359/4311"}

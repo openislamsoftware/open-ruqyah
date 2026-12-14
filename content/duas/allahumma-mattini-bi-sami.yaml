@@ -1,0 +1,25 @@
+id: allahumma-mattini-bi-sami
+title: '"O Allah, let me enjoy my hearing and my sight"'
+arabic: اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي وَاجْعَلْهُمَا الْوَارِثَ مِنِّي، وَانْصُرْنِي عَلَى مَنْ يَظْلِمُنِي، وَخُذْ مِنْهُ بِثَأْرِي
+transliteration: Allahumma matti'ni bi sam'i wa basari waj'alhumal-waritha minni, wansurni 'ala man yazlimuni, wa khudh minhu bi tha'ri.
+translation: >-
+  O Allah, let me benefit from my hearing and my sight, and keep them with me to the end of my
+  life. Help me against whoever wrongs me, and take my due from him.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ used to supplicate with these words.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3604 (sub-number 7; 3681 in other numberings)", url: "https://shamela.ws/book/7895/6126", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1918", url: "https://shamela.ws/book/2266/1953" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan gharib); al-Hakim: sahih on Muslim's conditions; al-Albani, Sahih al-Jami' 1310: hasan" }
+notes: >-
+  The Arabic follows at-Tirmidhi. Al-Hakim's narration, through a different chain, reads
+  عَلَى مَنْ ظَلَمَنِي، وَأَرِنِي فِيهِ ثَأْرِي ("against whoever has wronged me, and show me my due
+  taken from him"). "Keep them with me to the end" renders وَاجْعَلْهُمَا الْوَارِثَ مِنِّي,
+  literally "make them the heir of me"; al-Nawawi explains it as keeping them sound until death
+  (al-Adhkar, https://shamela.ws/book/1956/92).
+tags: [enemies, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib through this route.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3604 (m 7)", "url": "https://shamela.ws/book/7895/6126"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ", "work": "al-Mustadrak", "ref": "no. 1918", "url": "https://shamela.ws/book/2266/1953"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sahih al-Jami'", "ref": "no. 1310", "url": "https://shamela.ws/book/10757/218"}

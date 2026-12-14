@@ -1,0 +1,30 @@
+id: alhamdulillah-alladhi-afani-fi-jasadi
+title: '"Praise be to Allah who kept my body well", on waking'
+arabic: الْحَمْدُ لِلهِ الَّذِي عَافَانِي فِي جَسَدِي وَرَدَّ عَلَيَّ رُوحِي وَأَذِنَ لِي بِذِكْرِهِ
+transliteration: Alhamdu lillahil-ladhi 'afani fi jasadi, wa radda 'alayya ruhi, wa adhina li bi-dhikrih.
+translation: >-
+  All praise is for Allah, who kept my body well, returned my soul to me, and allowed me to
+  remember Him.
+instructions: Say it when you wake up.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: when one of you gets up from his bed and comes
+  back to it, let him dust it off three times with the edge of his lower garment, for he does not
+  know what came onto it after him. When he lies down let him say "Bismika Rabbi wada'tu janbi..."
+  and when he wakes up let him say this.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3401", url: "https://shamela.ws/book/7895/5761", note: "at-Tirmidhi: hasan" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "38", url: "https://shamela.ws/book/1956/18", note: "Ibn al-Sunni's wording, with the phrases in a different order" }
+grading: { grade: hasan, by: "at-Tirmidhi; Ibn Hajar (Nata'ij al-Afkar 1/113); al-Albani" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3401 in Bashshar 'Awwad's edition. Ibn al-Sunni's wording,
+  quoted by al-Nawawi, is الْحَمْدُ لِلهِ الَّذِي رَدَّ عَلَيَّ رُوحِي، وَعَافَانِي فِي جَسَدِي، وَأَذِنَ لِي
+  بِذِكْرِهِ. Ibn Hajar says the first half of the hadith (dusting the bed and the bedtime words)
+  is in al-Bukhari and Muslim, while this waking part comes only through Muhammad ibn 'Ajlan,
+  which makes it hasan rather than sahih.
+tags: [waking, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan.", "quote": "وَحَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3401", "url": "https://shamela.ws/book/7895/5761"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Ibn al-Sunni narrates it with a sahih chain.", "quote": "بإسناد صحيح", "work": "al-Adhkar", "ref": "no. 38", "url": "https://shamela.ws/book/1956/18"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan through this route and in this wording; disagrees with al-Nawawi's 'sahih' because Ibn 'Ajlan narrates it alone.", "quote": "هذا حديث حسن من هذا الوجه بهذا السياق", "work": "Nata'ij al-Afkar", "ref": "1/113", "url": "https://shamela.ws/book/30108/122"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sahih al-Jami' al-Saghir", "ref": "nos. 716, 329", "url": "https://shamela.ws/book/10757/122"}

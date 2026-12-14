@@ -1,0 +1,28 @@
+id: bismika-rabbi-wadatu-janbi
+title: '"In Your name, my Lord, I lie down"'
+arabic: بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَاغْفِرْ لَهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ
+transliteration: >-
+  Bismika Rabbi wada'tu janbi wa bika arfa'uh. In amsakta nafsi faghfir laha, wa in arsaltaha
+  fahfazha bima tahfazu bihi 'ibadakas-salihin.
+translation: >-
+  In Your name, my Lord, I lay down my side, and by You I raise it. If You take my soul, forgive
+  it; and if You send it back, protect it with what You protect Your righteous servants with.
+instructions: >-
+  When you go to bed, dust off the bed three times with the edge of your garment, lie on your
+  right side, then say this.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: when one of you comes to his bed, let him dust it
+  off with the edge of his garment three times, for he does not know what has come onto it after
+  him, and let him say this. In Muslim's report he also says to lie on the right side.
+sources:
+  - { collection: Sahih al-Bukhari, number: "7393", url: "https://shamela.ws/book/1681/10995" }
+  - { collection: Sahih al-Bukhari, number: "6320", url: "https://shamela.ws/book/1681/9477", note: "فَارْحَمْهَا and الصَّالِحِينَ" }
+  - { collection: Sahih Muslim, number: "2714", url: "https://shamela.ws/book/711/8252", note: "begins سُبْحَانَكَ اللَّهُمَّ رَبِّي بِكَ وَضَعْتُ جَنْبِي" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows al-Bukhari 7393 (Sultaniyya print). Al-Bukhari 6320 has "farhamha" (have
+  mercy on it) in place of "faghfir laha", and "the righteous" without "Your servants". Muslim
+  2714 begins "Subhanaka Allahumma Rabbi, bika wada'tu janbi" (Glory be to You, O Allah, my
+  Lord; by You I lay down my side). The count of three is for dusting the bed, not for the words.
+tags: [sleep]
+review: { status: source-checked }

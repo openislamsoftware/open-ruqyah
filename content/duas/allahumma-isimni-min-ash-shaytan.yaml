@@ -1,0 +1,23 @@
+id: allahumma-isimni-min-ash-shaytan
+title: Protection from Shaytan on leaving the mosque
+arabic: اللَّهُمَّ اعْصِمْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ
+transliteration: Allahumma'-simni minash-shaytanir-rajim.
+translation: O Allah, protect me from Shaytan the outcast.
+instructions: On leaving the mosque, send peace on the Prophet ﷺ, then say this.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: when one of you enters the mosque,
+  let him send peace on the Prophet ﷺ and say, "O Allah, open for me the gates of Your mercy";
+  and when he leaves, let him send peace on the Prophet ﷺ and say this.
+sources:
+  - { collection: Sunan Ibn Majah, number: "773", url: "https://shamela.ws/book/1198/998" }
+grading: { grade: sahih, by: "al-Busiri (sahih isnad); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Ibn Majah 773 (Muhammad Fu'ad 'Abd al-Baqi's edition). Al-Nawawi reports
+  that Ibn al-Sunni's narration reads اللَّهُمَّ أَعِذْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ, and that
+  Ibn Majah, Ibn Khuzaymah and Ibn Hibban narrate this addition (al-Adhkar no. 81).
+tags: [protection, mosque]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Busiri", "died": "840 AH", "era": "classical", "says": "Its chain is sahih and its narrators trustworthy (quoted in 'Abd al-Baqi's notes).", "quote": "في الزوائد إسناده صحيح ورجاله ثقات", "work": "Misbah al-Zujajah (Zawa'id Ibn Majah)", "ref": "on Ibn Majah 773", "url": "https://shamela.ws/book/1198/998"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Reports that Ibn Majah, Ibn Khuzaymah and Ibn Hibban narrate this addition, the last two in their Sahihs.", "work": "al-Adhkar", "ref": "no. 81", "url": "https://shamela.ws/book/1956/29"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Ibn Majah (with his rulings)", "ref": "no. 773", "url": "https://shamela.ws/book/1198/998"}

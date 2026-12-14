@@ -1,0 +1,23 @@
+id: audhu-min-munkarat-al-akhlaq
+title: Refuge from bad character, deeds and desires
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ
+transliteration: Allahumma inni a'udhu bika min munkaratil-akhlaqi wal-a'mali wal-ahwa'.
+translation: O Allah, I seek refuge in You from evil character, evil deeds and evil desires.
+context: >-
+  Ziyad ibn 'Ilaqah reports from his uncle, Qutbah ibn Malik, a Companion, that the Prophet ﷺ
+  used to say this.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3591", url: "https://shamela.ws/book/7895/6096", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1949", url: "https://shamela.ws/book/2266/1984", note: "a different wording" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan gharib); al-Hakim (sahih on Muslim's conditions); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3591 in Bashshar 'Awwad's edition. Al-Hakim's wording is
+  اللَّهُمَّ جَنِّبْنِي مُنْكَرَاتِ الْأَخْلَاقِ، وَالْأَهْوَاءِ، وَالْأَعْمَالِ وَالْأَدْوَاءِ ("keep me away
+  from evil character, desires, deeds and diseases"), and al-Albani lists it with "wal-adwa'".
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3591", "url": "https://shamela.ws/book/7895/6096"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad on the conditions of Muslim (for his wording).", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ عَلَى شَرْطِ مُسْلِمٍ", "work": "al-Mustadrak", "ref": "no. 1949", "url": "https://shamela.ws/book/2266/1984"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Cites it with at-Tirmidhi's verdict: hasan.", "quote": "قال الترمذي: حديث حسن", "work": "al-Adhkar", "ref": "no. 1183", "url": "https://shamela.ws/book/1956/388"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Jami' al-Saghir", "ref": "no. 1298", "url": "https://shamela.ws/book/10757/216"}

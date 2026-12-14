@@ -1,0 +1,19 @@
+id: subhanallah-wa-bihamdihi-100
+title: '"Subhanallahi wa bi-hamdih", one hundred times'
+arabic: سُبْحَانَ اللهِ وَبِحَمْدِهِ
+transliteration: Subhanallahi wa bi-hamdih.
+translation: Glory be to Allah, and praise be to Him.
+repeat: 100
+instructions: One hundred times in the morning and one hundred times in the evening.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: whoever says "Glory be to Allah, and
+  praise be to Him" one hundred times in the morning and in the evening, no one will come on the
+  Day of Resurrection with anything better than what he brings, except someone who said the
+  same or more. In al-Bukhari's report, whoever says it one hundred times in a day has his sins
+  wiped away, even if they are like the foam of the sea.
+sources:
+  - { collection: Sahih Muslim, number: "2692", url: "https://shamela.ws/book/711/8196" }
+  - { collection: Sahih al-Bukhari, number: "6405", url: "https://shamela.ws/book/1681/9613", note: "one hundred times in a day" }
+grading: { grade: sahih, by: "Muslim and al-Bukhari (in their Sahihs)" }
+tags: [morning, evening, praise, forgiveness]
+review: { status: source-checked }

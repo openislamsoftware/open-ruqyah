@@ -1,0 +1,31 @@
+id: audhu-min-al-hadm
+title: Refuge from a sudden or bad death
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَدْمِ، وَأَعُوذُ بِكَ مِنَ التَّرَدِّي، وَأَعُوذُ بِكَ مِنَ الْغَرَقِ، وَالْحَرَقِ، وَالْهَرَمِ، وَأَعُوذُ بِكَ أَنْ يَتَخَبَّطَنِي الشَّيْطَانُ عِنْدَ الْمَوْتِ، وَأَعُوذُ بِكَ أَنْ أَمُوتَ فِي سَبِيلِكَ مُدْبِرًا، وَأَعُوذُ بِكَ أَنْ أَمُوتَ لَدِيغًا
+transliteration: >-
+  Allahumma inni a'udhu bika minal-hadm, wa a'udhu bika minat-taraddi, wa a'udhu bika minal-gharaqi
+  wal-haraqi wal-haram, wa a'udhu bika an yatakhabbatanish-shaytanu 'indal-mawt, wa a'udhu bika an
+  amuta fi sabilika mudbira, wa a'udhu bika an amuta ladigha.
+translation: >-
+  O Allah, I seek refuge in You from being crushed under a falling building, and I seek refuge
+  in You from falling from a height, and from drowning, burning and extreme old age. I seek
+  refuge in You from Shaytan leading me astray at the time of death, I seek refuge in You from
+  dying in Your path while fleeing, and I seek refuge in You from dying of a venomous sting.
+context: >-
+  Abu al-Yasar (Ka'b ibn 'Amr) reports that the Messenger of Allah ﷺ used to make this
+  supplication.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1552", url: "https://shamela.ws/book/1726/2075" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1948", url: "https://shamela.ws/book/2266/1983" }
+grading: { grade: sahih, by: "al-Hakim (sahih isnad); al-Albani (sahih); al-Arna'ut disagrees (weak)" }
+notes: >-
+  The Arabic follows Abu Dawud 1552 (Muhyi al-Din 'Abd al-Hamid's edition). Al-Hakim's
+  narration (no. 1948) adds وَالْغَمِّ ("grief") and reads أَنْ أَمُوتَ فِي سَبِيلِكَ لَدِيغًا; Abu
+  Dawud 1553 also adds "grief". Al-Nasa'i narrates it with the order "falling, being crushed,
+  drowning and burning". The grading is disputed: al-Arna'ut judges it weak because the chain
+  is inconsistent (idtirab); see "What scholars said".
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ، وَلَمْ يُخَرِّجَاهُ", "work": "al-Mustadrak", "ref": "no. 1948", "url": "https://shamela.ws/book/2266/1983"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1552", "url": "https://shamela.ws/book/1726/2075"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Weak, because its chain is inconsistent (idtirab), as he explains in his edition of the Musnad.", "quote": "ضعيف لاضطرابه", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1552", "url": "https://shamela.ws/book/117359/1270"}

@@ -1,0 +1,31 @@
+id: la-hawla-dawa-min-tisatin-wa-tisin
+title: '"La hawla wa la quwwata illa billah" as a cure for ninety-nine ills'
+arabic: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ
+transliteration: La hawla wa la quwwata illa billah.
+translation: There is no might and no power except through Allah.
+context: >-
+  Abu Hurayrah is reported to have said that the Prophet ﷺ said: "La hawla wa la quwwata illa
+  billah is a cure for ninety-nine ills, the least of which is worry." Al-Tabarani and al-Hakim
+  report it. Only Bishr ibn Rafi' narrates it, and he is weak, so this promise of a cure is not
+  established. Saying these words is authentic in its own right: the Prophet ﷺ called them one of
+  the treasures of Paradise (al-Bukhari and Muslim).
+sources:
+  - { collection: "al-Mu'jam al-Awsat (al-Tabarani)", number: "5028", url: "https://shamela.ws/book/28171/5317" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1990", url: "https://shamela.ws/book/2266/2033" }
+grading: { grade: daif, by: "al-Dhahabi (Bishr ibn Rafi' is feeble), Ibn Hibban and al-Albani; al-Hakim called it sahih" }
+notes: >-
+  The Arabic follows al-Mu'jam al-Awsat 5028. Al-Tabarani adds that only Bishr ibn Rafi' narrates
+  it from Ibn 'Ajlan. Al-Hakim's wording is "Whoever says la hawla wa la quwwata illa billah, it is
+  a cure for him from ninety-nine ills, the least of which is worry." The app's wording adds
+  الْعَلِيِّ الْعَظِيمِ ("the Most High, the Most Great"); that addition appears in some later
+  quotations of al-Hakim's hadith but not in al-Mustadrak itself. The app cites al-Mu'jam al-Awsat
+  no. 6741. The authentic narration is on its own page ("La hawla wa la quwwata illa billah", a
+  treasure of Paradise).
+tags: [distress, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih; Bishr ibn Rafi' is not abandoned.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ وَلَمْ يُخَرِّجَاهُ، وَبِشْرُ بْنُ رَافِعٍ الْحَارِثِيُّ لَيْسَ بِالْمَتْرُوكِ", "work": "al-Mustadrak", "ref": "no. 1990", "url": "https://shamela.ws/book/2266/2033"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Lists this hadith among the reports of Bishr ibn Rafi', who brings calamities and fabricated things.", "quote": "يأتي بالطامات فيما يروي عن يحيى بن أبي كثير، وأشياء موضوعة", "work": "al-Majruhin", "ref": "1/214, Bishr ibn Rafi' (no. 132)", "url": "https://shamela.ws/book/151099/201"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Objects to al-Hakim: it has Bishr ibn Rafi', who is feeble (as abridged by Ibn al-Mulaqqin).", "quote": "قلت: فيه بشر بن رافع وهو واه", "work": "Talkhis al-Mustadrak (Ibn al-Mulaqqin's Mukhtasar Istidrak al-Dhahabi)", "ref": "no. 152, 1/455", "url": "https://shamela.ws/book/96551/451"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak.", "quote": "[ضعيف]", "work": "Da'if al-Targhib wa al-Tarhib", "ref": "no. 970", "url": "https://shamela.ws/book/179/479"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak.", "quote": "(ضعيف)", "work": "Da'if al-Jami' al-Saghir", "ref": "no. 6286", "url": "https://shamela.ws/book/1663/6206"}

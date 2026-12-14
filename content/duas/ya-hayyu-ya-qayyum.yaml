@@ -1,0 +1,28 @@
+id: ya-hayyu-ya-qayyum
+title: '"O Ever-Living, O Sustainer, by Your mercy I seek help"'
+arabic: يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ
+transliteration: Ya Hayyu ya Qayyum, bi rahmatika astaghith, aslih li sha'ni kullah, wa la takilni ila nafsi tarfata 'ayn.
+translation: >-
+  O Ever-Living, O Sustainer of all, by Your mercy I call for help. Set right all my affairs,
+  and do not leave me to myself even for the blink of an eye.
+instructions: Say it in the morning and in the evening.
+context: >-
+  Anas ibn Malik reports that the Messenger of Allah ﷺ said to Fatimah, "What stops you from
+  listening to the advice I give you? Say in the morning and in the evening: ..." and taught her
+  these words.
+sources:
+  - { collection: "al-Mustadrak (al-Hakim)", number: "2000", url: "https://shamela.ws/book/2266/2043", note: "Dar al-Kutub al-'Ilmiyyah numbering" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "230", url: "https://shamela.ws/book/1956/81", note: "from Ibn al-Sunni; wording بِكَ أَسْتَغِيثُ فَأَصْلِحْ" }
+grading: { grade: hasan, by: "al-Hakim (sahih on the conditions of al-Bukhari and Muslim); al-Mundhiri (isnad sahih); Ibn Hajar (hasan gharib); al-Albani (hasan)" }
+notes: >-
+  The Arabic follows al-Hakim 2000; that print vowels the word as "tarafata", and the text here
+  reads "tarfata" as al-Nawawi's al-Adhkar has it. In the report Ibn Hajar narrates through Ibn
+  al-Sunni the words are "bi rahmatika nastaghith" (we call for help) and "fa aslih"; al-Nawawi's
+  al-Adhkar quotes "bika astaghith" (by You I call for help).
+tags: [morning, evening, distress]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim.", "quote": "هذا حديث صحيح على شرط الشيخين", "work": "al-Mustadrak", "ref": "no. 2000", "url": "https://shamela.ws/book/2266/2043"}
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Al-Nasa'i and al-Bazzar narrate it with a sahih chain.", "quote": "رواه النسائي والبزار بإسناد صحيح", "work": "al-Targhib wa al-Tarhib", "ref": "1/457 (ed. 'Umarah)", "url": "https://shamela.ws/book/13223/456"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هذا حديث حسن غريب", "work": "Nata'ij al-Afkar", "ref": "2/407 (on al-Adhkar no. 230)", "url": "https://shamela.ws/book/30108/1005"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sahih al-Targhib", "ref": "no. 661", "url": "https://shamela.ws/book/171/414"}

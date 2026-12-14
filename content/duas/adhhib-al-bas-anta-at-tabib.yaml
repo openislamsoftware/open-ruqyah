@@ -1,0 +1,22 @@
+id: adhhib-al-bas-anta-at-tabib
+title: '"You are the Physician and You are the Healer" (''A''ishah''s words)'
+arabic: أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، أَنْتَ الطَّبِيبُ، وَأَنْتَ الشَّافِي
+transliteration: Adhhibil-ba's, Rabban-nas, antat-Tabib, wa antash-Shafi.
+translation: Remove the harm, O Lord of mankind. You are the Physician, and You are the Healer.
+context: >-
+  These are the words of 'A'ishah, not of the Prophet ﷺ. She reports that when the Prophet ﷺ
+  fell ill she put her hand on his chest and said this, while he was saying, "Join me to the
+  Highest Companion." The Prophet's ﷺ own wording for the sick is the supplication "Remove the
+  harm, Lord of mankind" (adhhib-al-bas).
+sources:
+  - { collection: "Musnad Ahmad (al-Risalah edition)", number: "24774", url: "https://shamela.ws/book/25794/20943" }
+grading: { grade: sahih, by: "Shu'ayb al-Arna'ut et al. (Musnad Ahmad, al-Risalah 24774): sahih chain on al-Bukhari's conditions" }
+said_by: { name: "'A'ishah", role: companion }
+notes: >-
+  The Arabic follows Musnad Ahmad 24774 (al-Risalah edition), whose Shamela text prints الْبَأَسَ;
+  the usual spelling الْبَأْسَ is used here. The editors note al-Nasa'i reports it in al-Sunan
+  al-Kubra (10854, 'Amal al-Yawm wa al-Laylah 1015).
+tags: [illness, healing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih chain on al-Bukhari's conditions.", "quote": "إسناده صحيح على شرط البخاري", "work": "Musnad Ahmad (al-Risalah edition)", "ref": "no. 24774", "url": "https://shamela.ws/book/25794/20943"}

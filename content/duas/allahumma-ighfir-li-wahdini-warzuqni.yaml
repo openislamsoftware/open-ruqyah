@@ -1,0 +1,34 @@
+id: allahumma-ighfir-li-wahdini-warzuqni
+title: Beginning the night prayer
+arabic: اللَّهُمَّ اغْفِرْ لِي وَاهْدِنِي وَارْزُقْنِي وَعَافِنِي
+transliteration: Allahummaghfir li wahdini warzuqni wa 'afini.
+translation: O Allah, forgive me, guide me, provide for me and keep me well.
+instructions: >-
+  When you get up for the night prayer, say "Allahu akbar" ten times, "al-hamdu lillah" ten
+  times, "subhanallah" ten times, "la ilaha illallah" ten times and "astaghfirullah" ten times,
+  then say this, and seek refuge in Allah from the constriction of the standing place on the Day
+  of Resurrection.
+context: >-
+  'Asim ibn Humayd asked 'A'ishah what the Prophet ﷺ used to begin the night prayer with. She
+  said no one had asked her that before: when he got up he would say the takbir ten times, praise
+  Allah ten times, glorify Him ten times, say la ilaha illallah ten times and ask forgiveness ten
+  times, and say this, and he would seek refuge from the constriction of the standing place on the
+  Day of Resurrection.
+sources:
+  - { collection: Sunan Abi Dawud, number: "766", url: "https://shamela.ws/book/1726/1035" }
+  - { collection: Sahih Ibn Hibban, number: "2602", url: "https://shamela.ws/book/1729/3833", note: "says the supplication ten times, without وَعَافِنِي" }
+  - { collection: Sunan Abi Dawud, number: "5085", url: "https://shamela.ws/book/1726/6945", note: "another route from 'A'ishah with fuller wording" }
+grading: { grade: hasan, by: "Ibn Hibban (in his Sahih); al-Arna'ut (isnad hasan); al-Albani (hasan sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 766 in Muhyi al-Din 'Abd al-Hamid's edition. Ibn Hibban's wording
+  is اللَّهُمَّ اغْفِرْ لِي، وَاهْدِنِي، وَارْزُقْنِي عَشْرًا, saying the supplication ten times. In
+  Abu Dawud 5085 the dhikr is fuller and the refuge is worded "Allahumma inni a'udhu bika min
+  diqid-dunya wa diqi yawmil-qiyamah", ten times. The narrations describe the dhikr ("he said
+  the takbir ten times") without giving set words for each; the words in the instructions are the
+  usual phrases for takbir, tahmid, tasbih, tahlil and istighfar.
+tags: [night-prayer, waking, forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 2602", "url": "https://shamela.ws/book/1729/3833"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan sahih.", "quote": "حسن صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 766", "url": "https://shamela.ws/book/1726/1035"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan.", "quote": "إسناده حسن", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 766", "url": "https://shamela.ws/book/117359/698"}

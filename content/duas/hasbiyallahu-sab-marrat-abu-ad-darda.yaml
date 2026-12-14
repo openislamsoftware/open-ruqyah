@@ -1,0 +1,40 @@
+id: hasbiyallahu-sab-marrat-abu-ad-darda
+title: '"Allah is sufficient for me", seven times morning and evening (Abu al-Darda''s words)'
+arabic: حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ
+transliteration: Hasbiyallahu la ilaha illa Hu, 'alayhi tawakkaltu wa Huwa Rabbul-'arshil-'azim.
+translation: >-
+  Allah is sufficient for me; there is no god but Him. In Him I have put my trust, and He is the
+  Lord of the Mighty Throne.
+instructions: >-
+  Abu al-Darda' named seven times in the morning and the evening. The count and the promise are
+  his words, not the Prophet's ﷺ, and al-Albani graded the report fabricated. The words themselves
+  are the end of a verse of the Qur'an (al-Tawbah 9:129) and may be recited as Qur'an at any time.
+repeat: 7
+context: >-
+  Umm al-Darda' reports that Abu al-Darda' said: whoever says this in the morning and in the
+  evening seven times, Allah will suffice him in what concerns him, whether he says it truthfully
+  or lying. Abu Dawud reports it as Abu al-Darda's own words. One later narrator attributed it to
+  the Prophet ﷺ, without the words "truthfully or lying", but Ibn Hajar showed that the reliable
+  narrators report it only from Abu al-Darda'.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5081", url: "https://shamela.ws/book/1726/6941", note: "al-Albani: mawdu'" }
+  - { collection: "Sunan Abi Dawud (al-Arna'ut's edition)", number: "5081", url: "https://shamela.ws/book/117359/4304" }
+  - { collection: "'Amal al-Yawm wa al-Laylah (Ibn al-Sunni)", number: "71", url: "https://shamela.ws/book/13132/131", note: "attributed to the Prophet ﷺ by Ahmad ibn 'Abd al-Razzaq alone" }
+grading: { grade: mawdu, by: "al-Albani (Sunan Abi Dawud 5081): mawdu'. Al-Arna'ut: its narrators are reliable, but it is Abu al-Darda''s own saying with an objectionable addition" }
+said_by: { name: "Abu al-Darda'", role: companion }
+notes: >-
+  The Arabic follows Sunan Abi Dawud 5081 (Muhyi al-Din 'Abd al-Hamid's edition). The words are
+  those of al-Tawbah 9:129, which begins "But if they turn away, say: ...". The objectionable
+  addition is صَادِقًا كَانَ بِهَا أَوْ كَاذِبًا ("whether truthful or lying"). Ibn al-Sunni's
+  version (no. 71) is attributed to the Prophet ﷺ and promises that Allah will suffice him in his
+  concerns of this world and the Hereafter; al-Nawawi quotes it in al-Adhkar (no. 237). Ibn Hajar
+  says that Ahmad ibn 'Abd al-Razzaq alone attributed it to the Prophet ﷺ, while three hadith
+  masters (Abu Zur'ah al-Dimashqi, Yazid ibn Muhammad and Ibrahim ibn 'Abdullah ibn Safwan) narrated
+  it from the same teacher as Abu al-Darda's words. Ibn Hajar and al-Arna'ut note it is in Ibn
+  Dasah's transmission of Abu Dawud, not al-Lu'lu'i's.
+tags: [morning, evening]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Only Ahmad ibn 'Abd al-Razzaq attributed it to the Prophet ﷺ; three hadith masters narrated it from the same teacher without attributing it to him, and Abu Dawud reports it that way.", "quote": "وقد تفرد عن جده برفعه، ورواه أبو زرعة الدمشقي ويزيد بن محمد بن عبد الصمد وإبراهيم بن عبد الله بن صفوان وثلاثتهم من الحفاظ عن عبد الرزاق هذا بهذا السند ولم يرفعوه", "work": "Nata'ij al-Afkar", "ref": "2/423-424", "url": "https://shamela.ws/book/30108/1025"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Fabricated (mawdu').", "quote": "موضوع", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5081", "url": "https://shamela.ws/book/1726/6941"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Its narrators are reliable, but it is Abu al-Darda's own saying, and its text has an objectionable addition. Ibn Kathir called the addition strange.", "quote": "رجاله ثقات، وهو موقوف، وفي متنه زيادة منكرة", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5081", "url": "https://shamela.ws/book/117359/4304"}

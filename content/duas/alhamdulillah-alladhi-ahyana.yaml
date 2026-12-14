@@ -1,0 +1,21 @@
+id: alhamdulillah-alladhi-ahyana
+title: On waking up
+arabic: الْحَمْدُ لِلهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ
+transliteration: Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.
+translation: >-
+  All praise is for Allah, who gave us life after He had caused us to die, and to Him is the
+  rising up.
+instructions: Say it when you wake up from sleep.
+context: >-
+  Hudhayfah reports that when the Prophet ﷺ lay down at night he would say "Allahumma bismika
+  amutu wa ahya", and when he woke up he would say this. Al-Bara' ibn 'Azib reports the same in
+  Sahih Muslim.
+sources:
+  - { collection: Sahih al-Bukhari, number: "6314", url: "https://shamela.ws/book/1681/9466" }
+  - { collection: Sahih al-Bukhari, number: "6312", url: "https://shamela.ws/book/1681/9463" }
+  - { collection: Sahih Muslim, number: "2711", url: "https://shamela.ws/book/711/8247", note: "al-Bara'; written بَعْدَمَا" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows al-Bukhari 6314 in the Sultaniyya print; Muslim 2711 has the same words.
+tags: [waking, praise]
+review: { status: source-checked }

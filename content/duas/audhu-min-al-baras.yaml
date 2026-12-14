@@ -1,0 +1,26 @@
+id: audhu-min-al-baras
+title: Refuge from serious diseases
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ البَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ
+transliteration: Allahumma inni a'udhu bika minal-barasi, wal-jununi, wal-judhami, wa min sayyi'il-asqam.
+translation: >-
+  O Allah, I seek refuge in You from leprous skin disease, from madness, from leprosy, and from
+  all evil illnesses.
+context: Anas ibn Malik reports that the Prophet ﷺ used to say this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1554", url: "https://shamela.ws/book/1726/2077" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "1185", url: "https://shamela.ws/book/1956/389" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1944", url: "https://shamela.ws/book/2266/1979", note: "within a longer supplication" }
+grading: { grade: sahih, by: "al-Nawawi (two sahih chains); al-Hakim (sahih on the conditions of al-Bukhari and Muslim); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 1554 in the edition with al-Albani's rulings. Al-Nawawi's
+  quotation in al-Adhkar has وَسَيِّئِ الْأَسْقَامِ without مِنْ. Al-Hakim 1944 gives a longer
+  supplication from Anas that ends with refuge from deafness, dumbness, madness, leprosy,
+  leprous skin disease and evil illnesses. Al-baras is a skin disease that leaves white
+  patches; al-judham is leprosy.
+tags: [healing, wellbeing, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim (for the longer wording).", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ", "work": "al-Mustadrak", "ref": "no. 1944", "url": "https://shamela.ws/book/2266/1979"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "In Abu Dawud and al-Nasa'i with two sahih chains.", "quote": "بإسنادين صحيحين", "work": "al-Adhkar", "ref": "no. 1185", "url": "https://shamela.ws/book/1956/389"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1554", "url": "https://shamela.ws/book/1726/2077"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1554", "url": "https://shamela.ws/book/117359/1271"}

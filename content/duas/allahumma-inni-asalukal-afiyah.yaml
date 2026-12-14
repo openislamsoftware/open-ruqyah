@@ -1,0 +1,37 @@
+id: allahumma-inni-asalukal-afiyah
+title: Asking for well-being and protection from every side
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي
+transliteration: >-
+  Allahumma inni as'alukal-'afiyata fid-dunya wal-akhirah. Allahumma inni as'alukal-'afwa
+  wal-'afiyata fi dini wa dunyaya wa ahli wa mali. Allahummastur 'awrati wa amin raw'ati.
+  Allahummahfazni min bayni yadayya wa min khalfi, wa 'an yamini wa 'an shimali, wa min fawqi,
+  wa a'udhu bi 'azamatika an ughtala min tahti.
+translation: >-
+  O Allah, I ask You for well-being in this world and the next. O Allah, I ask You for pardon
+  and well-being in my religion and my worldly life, my family and my wealth. O Allah, cover my
+  faults and calm my fears. O Allah, guard me from in front of me and behind me, from my right
+  and my left, and from above me, and I seek refuge in Your greatness from being taken
+  unawares from beneath me.
+instructions: In the morning and in the evening.
+context: >-
+  Ibn 'Umar said the Messenger of Allah ﷺ never left these supplications in the evening and in
+  the morning. Waki', one of the narrators, explained "taken from beneath me" as being swallowed
+  by the earth.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5074", url: "https://shamela.ws/book/1726/6934" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1902", url: "https://shamela.ws/book/2266/1938" }
+  - { collection: Sunan Ibn Majah, number: "3871", note: "cited by al-Arna'ut" }
+grading: { grade: sahih, by: "al-Hakim (sahih isnad); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 5074 in the edition with al-Albani's rulings. Abu Dawud notes his
+  two teachers differ: one has عَوْرَتِي ("my fault"), the other عَوْرَاتِي ("my faults"); this
+  text uses the plural, as in al-Hakim 1902 and al-Nawawi's al-Adhkar. Al-Hakim's wording
+  leaves out the first sentence (well-being in this world and the next).
+tags: [morning, evening, protection, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "no. 1902", "url": "https://shamela.ws/book/2266/1938"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih (no. 961), as al-Arna'ut notes.", "work": "Sunan Abi Dawud (al-Arna'ut's edition)", "ref": "no. 5074, note", "url": "https://shamela.ws/book/117359/4298"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated with sahih chains in Abu Dawud, al-Nasa'i and Ibn Majah; he also quotes al-Hakim's verdict.", "quote": "بالأسانيد الصحيحة", "work": "al-Adhkar", "ref": "no. 217", "url": "https://shamela.ws/book/1956/77"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5074", "url": "https://shamela.ws/book/1726/6934"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5074", "url": "https://shamela.ws/book/117359/4298"}

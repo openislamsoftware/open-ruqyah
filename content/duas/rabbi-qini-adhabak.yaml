@@ -1,0 +1,20 @@
+id: rabbi-qini-adhabak
+title: '"My Lord, protect me from Your punishment"'
+arabic: رَبِّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ
+transliteration: Rabbi qini 'adhabaka yawma tab'athu 'ibadak.
+translation: My Lord, protect me from Your punishment on the Day You raise up Your servants.
+instructions: >-
+  Al-Bara' heard the Prophet ﷺ say it after the prayer, when he turned to face the people praying
+  behind him.
+context: >-
+  Al-Bara' ibn 'Azib said that when they prayed behind the Messenger of Allah ﷺ they liked to be on
+  his right, so that he would turn his face towards them, and he heard him say this.
+sources:
+  - { collection: Sahih Muslim, number: "709", url: "https://shamela.ws/book/711/1928" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The narrator was unsure whether the Prophet ﷺ said يَوْمَ تَبْعَثُ ("the Day You raise up") or
+  يَوْمَ تَجْمَعُ ("the Day You gather"); Muslim 709 records both. The Arabic shows the first.
+  The same words, opening with اللَّهُمَّ, are said at bedtime (see qini-adhabaka).
+tags: [after-salah]
+review: { status: source-checked }

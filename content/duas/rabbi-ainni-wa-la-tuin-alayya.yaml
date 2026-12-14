@@ -1,0 +1,33 @@
+id: rabbi-ainni-wa-la-tuin-alayya
+title: '"My Lord, help me and do not help others against me"'
+arabic: رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ، رَبِّ اجْعَلْنِي لَكَ شَكَّارًا، لَكَ ذَكَّارًا، لَكَ رَهَّابًا، لَكَ مِطْوَاعًا، لَكَ مُخْبِتًا، إِلَيْكَ أَوَّاهًا مُنِيبًا، رَبِّ تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَسَدِّدْ لِسَانِي، وَاهْدِ قَلْبِي، وَاسْلُلْ سَخِيمَةَ صَدْرِي
+transliteration: >-
+  Rabbi a'inni wa la tu'in 'alayy, wansurni wa la tansur 'alayy, wamkur li wa la tamkur 'alayy,
+  wahdini wa yassiril-huda li, wansurni 'ala man bagha 'alayy. Rabbij-'alni laka shakkara, laka
+  dhakkara, laka rahhaba, laka mitwa'a, laka mukhbita, ilayka awwahan muniba. Rabbi taqabbal
+  tawbati, waghsil hawbati, wa ajib da'wati, wa thabbit hujjati, wa saddid lisani, wahdi qalbi,
+  waslul sakhimata sadri.
+translation: >-
+  My Lord, help me and do not help others against me. Give me victory and do not give others
+  victory over me. Plan for me and do not plan against me. Guide me and make guidance easy for me,
+  and help me against whoever wrongs me. My Lord, make me always grateful to You, always
+  remembering You, fearing You, obedient to You, humble before You, and turning to You often in
+  repentance with sighs. My Lord, accept my repentance, wash away my sin, answer my prayer, make
+  my case firm, keep my tongue straight, guide my heart, and draw the resentment out of my chest.
+context: >-
+  Ibn 'Abbas reports that the Prophet ﷺ used to supplicate with these words.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3551", url: "https://shamela.ws/book/7895/6027", note: "at-Tirmidhi: hasan sahih" }
+  - { collection: Sunan Abi Dawud, number: "1510", url: "https://shamela.ws/book/1726/2026", note: "al-Albani: sahih" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi; al-Albani: sahih" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3551. Abu Dawud 1510 has وَيَسِّرْ هُدَايَ إِلَيَّ, begins the
+  second sentence اللَّهُمَّ اجْعَلْنِي لَكَ شَاكِرًا، لَكَ ذَاكِرًا، لَكَ رَاهِبًا, has لَكَ مِطْوَاعًا
+  إِلَيْكَ، مُخْبِتًا، أَوْ مُنِيبًا, puts وَاهْدِ قَلْبِي before وَسَدِّدْ لِسَانِي, and ends
+  سَخِيمَةَ قَلْبِي.
+tags: [forgiveness, enemies, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3551", "url": "https://shamela.ws/book/7895/6027"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1510", "url": "https://shamela.ws/book/1726/2026"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3551", "url": "https://shamela.ws/book/1435/5863"}

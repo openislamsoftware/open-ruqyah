@@ -1,0 +1,19 @@
+id: la-bas-tahur
+title: '"No harm: a purification, if Allah wills"'
+arabic: لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللهُ
+transliteration: La ba'sa, tahurun in sha' Allah.
+translation: No harm. It is a purification, if Allah wills.
+instructions: Say it to a sick person when you visit them.
+context: >-
+  Ibn 'Abbas reports that whenever the Prophet ﷺ visited a sick person he would say this. He said
+  it to a Bedouin he visited, who replied that it was rather a fever boiling in an old man that
+  would take him to the grave. The Prophet ﷺ said: "Then so be it."
+sources:
+  - { collection: Sahih al-Bukhari, number: "3616", url: "https://shamela.ws/book/1681/5537", note: "whenever he visited a sick person" }
+  - { collection: Sahih al-Bukhari, number: "5662", url: "https://shamela.ws/book/1681/8472" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: >-
+  The wording is identical in Bukhari 3616 and 5662 (Sultaniyya print). "Purification" means the
+  illness expiates sins.
+tags: [sick-visit, illness, others]
+review: { status: source-checked }

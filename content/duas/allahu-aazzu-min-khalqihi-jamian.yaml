@@ -1,0 +1,33 @@
+id: allahu-aazzu-min-khalqihi-jamian
+title: '"Allah is mightier than all His creation" (Ibn ''Abbas''s words)'
+arabic: اللَّهُ أَكْبَرُ، اللَّهُ أَعَزُّ مِنْ خَلْقِهِ جَمِيعًا، اللَّهُ أَعَزُّ مِمَّا أَخَافُ وَأَحْذَرُ، وَأَعُوذُ بِاللَّهِ الَّذِي لَا إِلَهَ إِلَّا هُوَ، الْمُمْسِكُ السَّمَاوَاتِ السَّبْعَ أَنْ يَقَعْنَ عَلَى الْأَرْضِ إِلَّا بِإِذْنِهِ، مِنْ شَرِّ عَبْدِكَ فُلَانٍ، وَجُنُودِهِ وَأَتْبَاعِهِ وَأَشْيَاعِهِ مِنَ الْجِنِّ وَالْإِنْسِ، اللَّهُمَّ كُنْ لِي جَارًا مِنْ شَرِّهِمْ، جَلَّ ثَنَاؤُكَ، وَعَزَّ جَارُكَ، وَتَبَارَكَ اسْمُكَ، وَلَا إِلَهَ غَيْرُكَ
+transliteration: Allahu akbar, Allahu a'azzu min khalqihi jami'a, Allahu a'azzu mimma akhafu wa ahdhar, wa a'udhu billahil-ladhi la ilaha illa huwa, al-mumsikus-samawatis-sab'a an yaqa'na 'alal-ardi illa bi-idhnih, min sharri 'abdika fulan, wa junudihi wa atba'ihi wa ashya'ihi minal-jinni wal-ins. Allahumma kun li jaran min sharrihim, jalla thana'uk, wa 'azza jaruk, wa tabarakasmuk, wa la ilaha ghayruk.
+translation: >-
+  Allah is the Greatest. Allah is mightier than all His creation. Allah is mightier than what
+  I fear and dread. I seek refuge in Allah, besides whom there is no god, who holds the seven
+  heavens back from falling onto the earth except by His leave, from the evil of Your servant
+  so-and-so, and his soldiers, followers and partisans among jinn and men. O Allah, be my
+  protector against their evil. Exalted is Your praise, mighty is the one You protect, blessed
+  is Your name, and there is no god but You.
+instructions: Said three times, naming the person in place of "so-and-so".
+repeat: 3
+context: >-
+  These are the words of 'Abdullah ibn 'Abbas, not of the Prophet ﷺ. Sa'id ibn Jubayr reports
+  that Ibn 'Abbas said: when you go to a powerful ruler and fear that he will attack you, say
+  this three times. Al-Bukhari reports it in al-Adab al-Mufrad.
+sources:
+  - { collection: "al-Adab al-Mufrad (al-Bukhari)", number: "708", url: "https://shamela.ws/book/12991/1024" }
+  - { collection: "al-Musannaf (Ibn Abi Shaybah)", number: "29177", url: "https://shamela.ws/book/9944/33052" }
+  - { collection: "Sahih al-Adab al-Mufrad (al-Albani)", number: "549/708", url: "https://shamela.ws/book/1341/232" }
+grading: { grade: sahih, by: "al-Mundhiri: its narrators are relied on in the Sahih; al-Albani: sahih" }
+said_by: { name: "'Abdullah ibn 'Abbas", role: companion }
+notes: >-
+  The Arabic follows al-Adab al-Mufrad 708 ('Abd al-Baqi edition), which ends "three times".
+  Ibn Abi Shaybah's wording is the same without the "and" before أَعُوذُ, and also ends "three
+  times"; al-Mundhiri notes that al-Tabarani's narration does not have "three times".
+tags: [enemies, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Ibn Abi Shaybah reports it as Ibn 'Abbas's words, with the fuller wording; al-Tabarani's narrators are relied on in the Sahih.", "quote": "ورجاله محتج بهم في الصحيح", "work": "al-Targhib wa al-Tarhib", "ref": "3/193", "url": "https://shamela.ws/book/13223/1420"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Adab al-Mufrad", "ref": "549/708", "url": "https://shamela.ws/book/1341/232"}
+  - {"scholar": "al-Dani ibn Munir Al Zahwi", "era": "contemporary", "says": "Sahih, as the words of Ibn 'Abbas.", "work": "Silsilat al-Athar al-Sahihah", "ref": "2/126, no. 448", "url": "https://shamela.ws/book/10442/467"}

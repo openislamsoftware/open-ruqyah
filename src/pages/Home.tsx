@@ -1,4 +1,5 @@
-import { content, getItem, getPassage } from '../lib/content'
+import { content, getPassage } from '../lib/content'
+import { countLabel, duaCollections } from './Duas'
 import { load } from '../lib/storage'
 import { SuggestLink } from '../components/Suggest'
 import { ChevronRight, StarMark } from '../components/Icons'
@@ -45,23 +46,33 @@ export function Home() {
 
       <h2 class="section-title">Collections</h2>
       <div class="group">
-        {content.collections.map((c) => {
-          const kinds = c.items.map((i) => getItem(i)?.kind)
-          const q = kinds.filter((k) => k === 'quran').length
-          const d = kinds.filter((k) => k === 'dua').length
-          return (
+        {content.collections
+          .filter((c) => c.group === 'ruqyah')
+          .map((c) => (
             <a class="group-row" href={`#/c/${c.id}`} key={c.id}>
               <span class="row-text">
                 <h3>{c.title}</h3>
                 {c.description ? <p class="muted">{c.description}</p> : null}
-                <p class="row-meta">
-                  {[q ? `${q} Qur'an` : '', d ? `${d} supplication${d > 1 ? 's' : ''}` : ''].filter(Boolean).join(' · ')}
-                </p>
+                <p class="row-meta">{countLabel(c)}</p>
               </span>
               <ChevronRight />
             </a>
-          )
-        })}
+          ))}
+      </div>
+
+      <h2 class="section-title">Duas</h2>
+      <div class="group">
+        <a class="group-row" href="#/duas">
+          <span class="row-text">
+            <h3>Duas for every day</h3>
+            <p class="muted">
+              Morning and evening, sleep, protection, illness, distress, forgiveness, prayer, travel and more, with
+              search.
+            </p>
+            <p class="row-meta">{duaCollections().length} topics</p>
+          </span>
+          <ChevronRight />
+        </a>
       </div>
       <SuggestLink page="home" label="Suggest a new collection or item" />
     </div>

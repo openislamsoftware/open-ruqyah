@@ -1,0 +1,48 @@
+id: istiftah-night-prayer
+title: Opening the night prayer and seeking refuge from Shaytan
+parts:
+  - arabic: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرَكَ
+    transliteration: Subhanakallahumma wa bihamdik, wa tabarakasmuk, wa ta'ala jadduk, wa la ilaha ghayruk.
+    translation: Glory be to You, O Allah, and praise. Blessed is Your name, exalted is Your majesty, and there is no god but You.
+  - arabic: لَا إِلَهَ إِلَّا اللَّهُ
+    transliteration: La ilaha illallah.
+    translation: There is no god but Allah.
+    repeat: 3
+  - arabic: اللَّهُ أَكْبَرُ كَبِيرًا
+    transliteration: Allahu akbaru kabira.
+    translation: Allah is the Greatest, truly great.
+    repeat: 3
+  - arabic: أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ مِنْ هَمْزِهِ، وَنَفْخِهِ، وَنَفْثِهِ
+    transliteration: A'udhu billahis-Sami'il-'Alimi minash-shaytanir-rajim, min hamzihi wa nafkhihi wa nafthih.
+    translation: I seek refuge in Allah, the All-Hearing, the All-Knowing, from Shaytan the outcast, from his madness, his pride and his poetry.
+translation: >-
+  Glory be to You, O Allah, and praise. Blessed is Your name, exalted is Your majesty, and
+  there is no god but You. There is no god but Allah (three times). Allah is the Greatest,
+  truly great (three times). I seek refuge in Allah, the All-Hearing, the All-Knowing, from
+  Shaytan the outcast, from his madness, his pride and his poetry.
+instructions: >-
+  At the start of the night prayer, after the opening takbir and before reciting.
+context: >-
+  Abu Sa'id al-Khudri reports that when the Prophet ﷺ stood to pray at night he said the
+  takbir and then said these words, then recited.
+sources:
+  - { collection: Sunan Abi Dawud, number: "775", url: "https://shamela.ws/book/1726/1045" }
+  - { collection: "Jami' at-Tirmidhi", number: "242", url: "https://shamela.ws/book/7895/423" }
+  - { collection: Sunan Abi Dawud, number: "764", url: "https://shamela.ws/book/1726/1033", note: "Jubayr ibn Mut'im: refuge from Shaytan's hamz, nafkh and nafth in the prayer" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan, Nata'ij al-Afkar 1/417); al-Albani (sahih); disputed by Ahmad and Abu Dawud" }
+notes: >-
+  The Arabic follows Abu Dawud 775. At-Tirmidhi 242 has "wa la ilaha ghayruk" and mentions
+  "Allahu akbaru kabira" once, without "la ilaha illallah" three times. The words hamz, nafkh
+  and nafth are explained in the narration of Jubayr ibn Mut'im (Abu Dawud 764) as madness,
+  pride and poetry. The opening glorification on its own is well established: 'Umar used to
+  say it aloud (Muslim 399) and 'A'ishah narrates it from the Prophet ﷺ (Abu Dawud 776).
+  The grading of this fuller narration is disputed; see "What scholars said".
+tags: [whispers, protection, night-prayer]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ahmad ibn Hanbal", "died": "241 AH", "era": "classical", "says": "This hadith is not authentic (quoted by al-Tirmidhi, who adds that Yahya ibn Sa'id criticised 'Ali ibn 'Ali al-Rifa'i).", "quote": "لَا يَصِحُّ هَذَا الْحَدِيثُ", "work": "Jami' al-Tirmidhi", "ref": "no. 242", "url": "https://shamela.ws/book/7895/423"}
+  - {"scholar": "Abu Dawud al-Sijistani", "died": "275 AH", "era": "classical", "says": "Others narrate it from 'Ali ibn 'Ali from al-Hasan without the Companion; the error is from Ja'far.", "quote": "الْوَهْمُ مِنْ جَعْفَرٍ", "work": "Sunan Abi Dawud", "ref": "no. 775", "url": "https://shamela.ws/book/1726/1045"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "The best-known hadith on this topic; some scholars act on it, though its chain has been criticised.", "quote": "وَحَدِيثُ أَبِي سَعِيدٍ أَشْهَرُ حَدِيثٍ فِي هَذَا الْبَابِ", "work": "Jami' al-Tirmidhi", "ref": "no. 242", "url": "https://shamela.ws/book/7895/423"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan, for the full narration including the refuge from Shaytan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "1/417", "url": "https://shamela.ws/book/30108/451"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 775", "url": "https://shamela.ws/book/1726/1045"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "The opening glorification is sahih through supporting narrations; this chain has weakness because Ja'far ibn Sulayman and 'Ali ibn 'Ali are not relied on when alone.", "quote": "دعاء الاستفتاح منه صحيح لغيره، وهذا إسناد فيه مقال", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 775", "url": "https://shamela.ws/book/117359/703"}

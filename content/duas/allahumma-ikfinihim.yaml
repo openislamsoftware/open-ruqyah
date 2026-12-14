@@ -1,0 +1,20 @@
+id: allahumma-ikfinihim
+title: '"O Allah, suffice me against them however You will"'
+arabic: اللَّهُمَّ اكْفِنِيهِمْ بِمَ شِئْتَ
+transliteration: Allahummak-finihim bima shi't.
+translation: O Allah, suffice me against them in whatever way You will.
+context: >-
+  Suhayb reports a story the Prophet ﷺ told of a believing boy whom a king tried to kill for his
+  faith. The king's men took him up a mountain to throw him off, and he said this; the mountain
+  shook and they fell. They then took him out to sea to drown him, and he said it again; the boat
+  capsized and they drowned, and he walked back unharmed.
+sources:
+  - { collection: Sahih Muslim, number: "3005", url: "https://shamela.ws/book/711/8978" }
+  - { collection: Musnad Ahmad, number: "23931", url: "https://shamela.ws/book/25794/19963" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 3005 in the edition on al-Maktabah al-Shamilah, which writes بِمَ.
+  Musnad Ahmad 23931 (al-Risalah edition) has بِمَا شِئْتَ; the meaning is the same. These are the
+  words of the boy in the story, which the Prophet ﷺ narrated.
+tags: [enemies, protection, distress]
+review: { status: source-checked }

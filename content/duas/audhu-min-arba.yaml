@@ -1,0 +1,31 @@
+id: audhu-min-arba
+title: Seeking refuge from four things after the tashahhud
+arabic: >-
+  اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا
+  وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ
+transliteration: >-
+  Allahumma inni a'udhu bika min 'adhabi jahannam, wa min 'adhabil-qabr, wa min fitnatil-mahya
+  wal-mamat, wa min sharri fitnatil-masihid-dajjal.
+translation: >-
+  O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave,
+  from the trials of life and death, and from the evil of the trial of the False Messiah.
+instructions: In the prayer, after the tashahhud and before the salam.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: when one of you has recited the
+  tashahhud, let him seek refuge in Allah from four things, saying this.
+sources:
+  - { collection: Sahih Muslim, number: "588", url: "https://shamela.ws/book/711/1568" }
+  - { collection: Musnad Ahmad, number: "2778", url: "https://shamela.ws/book/25794/2006", note: "Ibn 'Abbas, 'after every prayer', with a weak chain" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Sahih Muslim 588 (the Turkish print). A narration in Musnad Ahmad (2667,
+  2778) from Ibn 'Abbas says the Prophet ﷺ sought refuge from four things "after every
+  prayer", naming the punishment of the grave, the punishment of the Fire, trials "both
+  open and hidden" and the trial of the one-eyed liar. Its chain runs through al-Bara' ibn
+  'Abd Allah al-Ghanawi, who is weak; Shu'ayb al-Arna'ut grades it sahih only through other
+  narrations such as this one, so that wording is not given here.
+tags: [after-salah, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muslim", "died": "261 AH", "era": "classical", "says": "In his Sahih, after the tashahhud.", "work": "Sahih Muslim", "ref": "no. 588", "url": "https://shamela.ws/book/711/1568"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "On Ahmad's narration from Ibn 'Abbas ('after every prayer'): the hadith is sahih, but this chain is weak because of al-Bara' al-Ghanawi.", "quote": "حديث صحيح، وهذا إسناد ضعيف لضعف البراء بن عبد الله الغنوي", "work": "Musnad Ahmad (his edition)", "ref": "no. 2778", "url": "https://shamela.ws/book/25794/2006"}

@@ -1,0 +1,24 @@
+id: dua-entering-mosque
+title: On entering the mosque
+arabic: اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ
+transliteration: Allahummaf-tah li abwaba rahmatik.
+translation: O Allah, open for me the gates of Your mercy.
+instructions: >-
+  On entering the mosque, send peace on the Prophet ﷺ, then say this.
+context: >-
+  Abu Humayd or Abu Usayd reports that the Messenger of Allah ﷺ said: when one of you enters the
+  mosque, let him say this, and when he leaves, let him say, "O Allah, I ask You of Your
+  bounty." In Abu Dawud's narration he first sends peace on the Prophet ﷺ.
+sources:
+  - { collection: Sahih Muslim, number: "713", url: "https://shamela.ws/book/711/1940" }
+  - { collection: Sunan Abi Dawud, number: "465", url: "https://shamela.ws/book/1726/628", note: "sending peace on the Prophet ﷺ first" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 713 (Turkish print); Abu Dawud 465 has the same words. Sending peace
+  on the Prophet ﷺ is in Abu Dawud's narration, not Muslim's; al-Nawawi says the other
+  collections narrate it with sahih chains (al-Adhkar no. 81), and al-Bayhaqi said the addition
+  is well preserved (quoted by al-Arna'ut in his edition of Abu Dawud, no. 465).
+tags: [mosque]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated by Muslim, and by Abu Dawud, al-Nasa'i and Ibn Majah with sahih chains; sending peace on the Prophet ﷺ is in their narrations but not Muslim's.", "quote": "بأسانيد صحيحة", "work": "al-Adhkar", "ref": "no. 81", "url": "https://shamela.ws/book/1956/29"}

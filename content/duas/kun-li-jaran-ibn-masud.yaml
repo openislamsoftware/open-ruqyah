@@ -1,0 +1,34 @@
+id: kun-li-jaran-ibn-masud
+title: '"Be my protector against so-and-so" (Ibn Mas''ud''s words)'
+arabic: اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، كُنْ لِي جَارًا مِنْ فُلَانِ بْنِ فُلَانٍ وَأَحْزَابِهِ مِنْ خَلَائِقِكَ، أَنْ يَفْرُطَ عَلَيَّ أَحَدٌ مِنْهُمْ أَوْ يَطْغَى، عَزَّ جَارُكَ، وَجَلَّ ثَنَاؤُكَ، وَلَا إِلَهَ إِلَّا أَنْتَ
+transliteration: Allahumma Rabbas-samawatis-sab', wa Rabbal-'arshil-'azim, kun li jaran min fulanibni fulanin wa ahzabihi min khala'iqik, an yafruta 'alayya ahadun minhum aw yatgha, 'azza jaruk, wa jalla thana'uk, wa la ilaha illa ant.
+translation: >-
+  O Allah, Lord of the seven heavens and Lord of the Mighty Throne, be my protector against
+  so-and-so son of so-and-so and his allies among Your creatures, so that none of them acts
+  hastily against me or transgresses. Mighty is the one You protect, exalted is Your praise,
+  and there is no god but You.
+instructions: Name the person you fear in place of "so-and-so son of so-and-so".
+context: >-
+  These are the words of 'Abdullah ibn Mas'ud, not of the Prophet ﷺ. Al-Harith ibn Suwayd heard
+  him say: if one of you has a ruler over him whose arrogance or injustice he fears, let him say
+  this. Al-Bukhari reports it in al-Adab al-Mufrad.
+sources:
+  - { collection: "al-Adab al-Mufrad (al-Bukhari)", number: "707", url: "https://shamela.ws/book/12991/1023" }
+  - { collection: "Sahih al-Adab al-Mufrad (al-Albani)", number: "548/707", url: "https://shamela.ws/book/1341/231" }
+  - { collection: "Nata'ij al-Afkar (Ibn Hajar)", number: "4/107-108", url: "https://shamela.ws/book/30108/1502" }
+grading: { grade: sahih, by: "Ibn Hajar (Nata'ij al-Afkar 4/108): sahih chain to Ibn Mas'ud; al-Albani: sahih" }
+said_by: { name: "'Abdullah ibn Mas'ud", role: companion }
+notes: >-
+  The Arabic follows al-Adab al-Mufrad 707 ('Abd al-Baqi edition); al-Albani's Sahih al-Adab
+  al-Mufrad has the same wording. Similar wordings are also reported from Ibn Mas'ud as words of
+  the Prophet ﷺ, through other chains: Ibn Hajar called one of them hasan though its chain is
+  broken, and noted that another has a narrator (Junadah ibn Salm) some called weak (Nata'ij
+  al-Afkar 4/107-108); al-Mundhiri said al-Tabarani's narrators are those of the Sahih except
+  Junadah, and that others report it as Ibn Mas'ud's own words (al-Targhib 3/193). The wording
+  shown here is the one with a sahih chain, as Ibn Mas'ud's own words.
+tags: [enemies, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Al-Bukhari's narration in al-Adab al-Mufrad, as Ibn Mas'ud's own words, has a sahih chain.", "quote": "فذكره موقوفًا. وسنده صحيح", "work": "Nata'ij al-Afkar", "ref": "4/108", "url": "https://shamela.ws/book/30108/1502"}
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Al-Tabarani's narrators (of a version from the Prophet ﷺ) are those of the Sahih except Junadah ibn Salm, who was declared reliable; others report it as Ibn Mas'ud's own words.", "work": "al-Targhib wa al-Tarhib", "ref": "3/193", "url": "https://shamela.ws/book/13223/1420"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih al-Adab al-Mufrad", "ref": "548/707", "url": "https://shamela.ws/book/1341/231"}

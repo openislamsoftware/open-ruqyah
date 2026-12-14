@@ -1,0 +1,46 @@
+id: allahumma-asaluka-ath-thabat
+title: Asking for steadfastness, a sound heart and a truthful tongue
+arabic: >-
+  اللهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الْأَمْرِ، وَالْعَزِيمَةَ عَلَى الرُّشْدِ، وَأَسْأَلُكَ
+  مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَأَسْأَلُكَ شُكْرَ نِعْمَتِكَ، وَحُسْنَ عِبَادَتِكَ،
+  وَأَسْأَلُكَ قَلْبًا سَلِيمًا، وَلِسَانًا صَادِقًا، وَأَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ، وَأَعُوذُ بِكَ
+  مِنْ شَرِّ مَا تَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا تَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ
+transliteration: >-
+  Allahumma inni as'alukath-thabata fil-amr, wal-'azimata 'alar-rushd, wa as'aluka mujibati
+  rahmatik, wa 'aza'ima maghfiratik, wa as'aluka shukra ni'matik, wa husna 'ibadatik, wa as'aluka
+  qalban salima, wa lisanan sadiqa, wa as'aluka min khayri ma ta'lam, wa a'udhu bika min sharri ma
+  ta'lam, wa astaghfiruka lima ta'lam, innaka anta 'allamul-ghuyub.
+translation: >-
+  O Allah, I ask You for steadfastness in the matter of faith and firm resolve to follow right
+  guidance. I ask You for what makes Your mercy certain and what secures Your forgiveness. I ask
+  You to make me grateful for Your favour and to worship You well. I ask You for a sound heart and
+  a truthful tongue. I ask You for the good of what You know, I seek refuge in You from the evil of
+  what You know, and I ask Your forgiveness for what You know. You are the Knower of all that is
+  hidden.
+context: >-
+  Shaddad ibn Aws reports that the Prophet ﷺ said to him: "O Shaddad ibn Aws, when you see people
+  hoarding gold and silver, then store up these words," and taught him this supplication.
+sources:
+  - { collection: "al-Mu'jam al-Kabir (al-Tabarani)", number: "7135", url: "https://shamela.ws/book/1733/8779" }
+  - { collection: Musnad Ahmad, number: "17114", url: "https://shamela.ws/book/25794/13638", note: "shorter wording; editors: hasan through its routes" }
+  - { collection: Sahih Ibn Hibban, number: "935", url: "https://shamela.ws/book/1729/1390", note: "shorter wording" }
+  - { collection: al-Mustadrak, number: "1872", url: "https://shamela.ws/book/2266/1905" }
+  - { collection: "Jami' at-Tirmidhi", number: "3407", url: "https://shamela.ws/book/7895/5771", note: "shorter wording; at-Tirmidhi gave no grade" }
+grading: { grade: hasan, by: "al-Arna'ut (hasan through its routes; al-Tabarani's chain hasan); Ibn Hibban (in his Sahih); al-Hakim (sahih on Muslim's condition)" }
+notes: >-
+  The Arabic follows al-Tabarani, al-Mu'jam al-Kabir 7135, the fullest wording; the commas stand
+  where the edition has commas and spaced commas. Musnad Ahmad 17114 and Ibn Hibban 935 do not have
+  "what makes Your mercy certain and what secures Your forgiveness". Ibn Hibban 935 also leaves out
+  "a sound heart and a truthful tongue", and at-Tirmidhi 3407 puts "a truthful tongue" before "a
+  sound heart". Al-Hakim 1872 reads التَّثْبِيتَ فِي الْأُمُورِ وَعَزِيمَةَ الرُّشْدِ and adds
+  وَخُلُقًا مُسْتَقِيمًا ("and upright character"). Al-Arna'ut says Ahmad's chain is broken, that
+  al-Tabarani's chain is hasan, and that al-Hakim's chain has a weak narrator (Muhammad ibn Sinan
+  al-Qazzaz), despite al-Hakim and al-Dhahabi calling it sahih.
+tags: [forgiveness, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 935", "url": "https://shamela.ws/book/1729/1390"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on Muslim's condition.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ", "work": "al-Mustadrak", "ref": "no. 1872", "url": "https://shamela.ws/book/2266/1905"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agreed with al-Hakim, as al-Arna'ut reports in his notes on Ibn Hibban.", "work": "al-Talkhis (reported in Sahih Ibn Hibban, al-Arna'ut's notes)", "ref": "no. 935", "url": "https://shamela.ws/book/1729/1390"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gives no grade; says he knows it only from this route, which has an unnamed narrator.", "quote": "هَذَا حَدِيثٌ إِنَّمَا نَعْرِفُهُ مِنْ هَذَا الْوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3407", "url": "https://shamela.ws/book/7895/5771"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan through its routes; al-Tabarani's chain (no. 7135) is hasan.", "quote": "حديث حسن بطرقه", "work": "Musnad Ahmad (his edition)", "ref": "no. 17114", "url": "https://shamela.ws/book/25794/13638"}

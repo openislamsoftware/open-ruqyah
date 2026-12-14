@@ -1,0 +1,19 @@
+id: imsah-al-bas
+title: '"Wipe away the harm, Lord of mankind"'
+arabic: امْسَحِ الْبَاسَ رَبَّ النَّاسِ، بِيَدِكَ الشِّفَاءُ، لَا كَاشِفَ لَهُ إِلَّا أَنْتَ
+transliteration: Imsahil-ba's, Rabban-nas, bi yadikash-shifa', la kashifa lahu illa Ant.
+translation: >-
+  Wipe away the harm, O Lord of mankind. In Your hand is the cure; there is none who removes it
+  but You.
+context: >-
+  'A'ishah reports that the Messenger of Allah ﷺ used to perform ruqyah with these words.
+sources:
+  - { collection: Sahih al-Bukhari, number: "5744", url: "https://shamela.ws/book/1681/8595" }
+  - { collection: Sahih Muslim, number: "2191", url: "https://shamela.ws/book/711/6813", note: "begins أَذْهِبِ الْبَاسَ" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows Bukhari 5744 (Sultaniyya print), which writes الْبَاسَ without hamza. In
+  Muslim 2191 (Ibn Numayr's narration from Hisham) it begins أَذْهِبِ الْبَاسَ ("remove the
+  harm") in place of امْسَحِ.
+tags: [illness]
+review: { status: source-checked }

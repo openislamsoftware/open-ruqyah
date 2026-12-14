@@ -1,0 +1,24 @@
+id: audhu-billahil-azim-mosque
+title: Seeking refuge from Shaytan on entering the mosque
+arabic: أَعُوذُ بِاللَّهِ الْعَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ
+transliteration: A'udhu billahil-'Azim, wa bi wajhihil-Karim, wa sultanihil-qadim, minash-shaytanir-rajim.
+translation: >-
+  I seek refuge in Allah the Mighty, in His noble Face and His eternal authority, from Shaytan
+  the outcast.
+instructions: Said on entering the mosque.
+context: >-
+  'Abdullah ibn 'Amr ibn al-'As reports that when the Prophet ﷺ entered the mosque he would say
+  this. The narrator 'Uqbah ibn Muslim added: when a person says it, Shaytan says, "He is
+  protected from me for the rest of the day."
+sources:
+  - { collection: Sunan Abi Dawud, number: "466", url: "https://shamela.ws/book/1726/629" }
+grading: { grade: hasan, by: "al-Nawawi (hasan, with a good chain); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 466 in Muhyi al-Din 'Abd al-Hamid's edition; al-Arna'ut's
+  edition has the same wording.
+tags: [protection, mosque]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Hasan; Abu Dawud narrates it with a good chain.", "quote": "حديث حسن، رواه أبو داود بإسناد جيد", "work": "al-Adhkar", "ref": "no. 82", "url": "https://shamela.ws/book/1956/29"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 466", "url": "https://shamela.ws/book/1726/629"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad jayyid, as al-Nawawi said; the other narrators are trustworthy.", "quote": "إسناده جيد", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 466", "url": "https://shamela.ws/book/117359/478"}

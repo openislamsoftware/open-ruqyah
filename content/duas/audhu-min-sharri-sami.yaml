@@ -1,0 +1,30 @@
+id: audhu-min-sharri-sami
+title: Refuge from the evil of one's hearing, sight, tongue and heart
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ سَمْعِي، وَمِنْ شَرِّ بَصَرِي، وَمِنْ شَرِّ لِسَانِي، وَمِنْ شَرِّ قَلْبِي، وَمِنْ شَرِّ مَنِيِّي
+transliteration: >-
+  Allahumma inni a'udhu bika min sharri sam'i, wa min sharri basari, wa min sharri lisani, wa
+  min sharri qalbi, wa min sharri maniyyi.
+translation: >-
+  O Allah, I seek refuge in You from the evil of my hearing, the evil of my sight, the evil of
+  my tongue, the evil of my heart and the evil of my desire.
+context: >-
+  Shakal ibn Humayd asked the Prophet ﷺ to teach him a prayer for refuge. The Prophet ﷺ took
+  his hand and taught him this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1551", url: "https://shamela.ws/book/1726/2074" }
+  - { collection: "Jami' at-Tirmidhi", number: "3492", url: "https://shamela.ws/book/7895/5919", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1953", url: "https://shamela.ws/book/2266/1988" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan gharib); al-Hakim (sahih isnad); al-Albani (sahih); al-Arna'ut (sahih isnad)" }
+notes: >-
+  The Arabic follows Abu Dawud 1551; at-Tirmidhi 3492 has the same wording. "Maniyyi"
+  literally means "my seed"; at-Tirmidhi's narrator explains it as the private parts, and
+  al-Sindi as desire overpowering a person until he falls into zina. Al-Hakim's wording has
+  "min sharri nafsi" (my self) in place of the tongue and the heart.
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3492", "url": "https://shamela.ws/book/7895/5919"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "no. 1953", "url": "https://shamela.ws/book/2266/1988"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Quotes at-Tirmidhi's grading of hasan.", "work": "al-Adhkar", "ref": "no. 1184", "url": "https://shamela.ws/book/1956/389"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1551", "url": "https://shamela.ws/book/1726/2074"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1551", "url": "https://shamela.ws/book/117359/1270"}

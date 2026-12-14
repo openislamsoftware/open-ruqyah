@@ -7,6 +7,16 @@ import { Check, ChevronRight, Download, Play, Stop } from './Icons'
 
 type Player = ReturnType<typeof usePassagePlayer>
 
+const BASIS_LABEL: Record<Passage['basis'], string> = {
+  textual: 'Named in authentic hadith',
+  general: 'Recommended by scholars',
+  quran: 'Supplication or reminder in the Qur\'an',
+}
+
+function BasisBadge({ basis }: { basis: Passage['basis'] }) {
+  return <span class={`badge ${basis === 'textual' ? 'badge-blue' : 'badge-grey'}`}>{BASIS_LABEL[basis]}</span>
+}
+
 /** Shows QuranEnc's inline footnote markers such as "[1]" as superscripts, text unchanged. */
 function Footnoted({ text }: { text: string }) {
   return (
@@ -108,26 +118,22 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
       {compact ? (
         <section class="item-meta">
           <p>
-            <span class={`badge ${p.basis === 'textual' ? 'badge-blue' : 'badge-grey'}`}>
-              {p.basis === 'textual' ? 'Named in authentic hadith' : 'Recommended by scholars'}
-            </span>
+            <BasisBadge basis={p.basis} />
           </p>
           <p class="small">{p.summary}</p>
           {p.evidence.map((e) => (
             <EvidenceLine id={e} key={e} />
           ))}
           <a class="more-link" href={`#/quran/${p.id}`}>
-            Full hadith and sources <ChevronRight size={14} />
+            {p.evidence.length ? 'Full hadith and sources' : 'More on this verse'} <ChevronRight size={14} />
           </a>
         </section>
       ) : (
         <>
           <section class="item-meta">
-            <h3>Why this is recited</h3>
+            <h3>{p.basis === 'quran' ? 'About this verse' : 'Why this is recited'}</h3>
             <p>
-              <span class={`badge ${p.basis === 'textual' ? 'badge-blue' : 'badge-grey'}`}>
-                {p.basis === 'textual' ? 'Named in authentic hadith' : 'Recommended by scholars'}
-              </span>
+              <BasisBadge basis={p.basis} />
             </p>
             <p>{p.summary}</p>
             {p.evidence.map((e) => (

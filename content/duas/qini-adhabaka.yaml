@@ -1,0 +1,27 @@
+id: qini-adhabaka
+title: '"O Allah, protect me from Your punishment"'
+arabic: اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ
+transliteration: Allahumma qini 'adhabaka yawma tab'athu 'ibadak.
+translation: O Allah, protect me from Your punishment on the Day You raise Your servants.
+instructions: When you lie down to sleep, with your right hand under your cheek.
+context: >-
+  Hafsah, the wife of the Prophet ﷺ, reports that when the Messenger of Allah ﷺ wanted to sleep
+  he would put his right hand under his cheek and say this. Hudhayfah and al-Bara' report the
+  same.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5045", url: "https://shamela.ws/book/1726/6902" }
+  - { collection: "Jami' at-Tirmidhi", number: "3398", url: "https://shamela.ws/book/7895/5756", note: "Hudhayfah; at-Tirmidhi: hasan sahih" }
+  - { collection: "Jami' at-Tirmidhi", number: "3399", url: "https://shamela.ws/book/7895/5757", note: "al-Bara': رَبِّ قِنِي; at-Tirmidhi: hasan gharib" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih, Hudhayfah's report); al-Albani (sahih, without 'three times'); al-Arna'ut (sahih through its supports)" }
+notes: >-
+  The Arabic follows Abu Dawud 5045 (Muhyi al-Din 'Abd al-Hamid's edition) without its closing
+  words "three times". Al-Albani graded the hadith sahih except for "three times", so no count is
+  given here. In at-Tirmidhi 3398 the narrator was unsure whether it was "yawma tajma'u" (the Day
+  You gather) or "tab'athu" (You raise); in 3399 it begins "Rabbi qini".
+tags: [sleep]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih (Hudhayfah's report).", "quote": "هذا حديث حسن صحيح", "work": "Jami' al-Tirmidhi", "ref": "no. 3398", "url": "https://shamela.ws/book/7895/5756"}
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib from this route (al-Bara''s report).", "quote": "هذا حديث حسن غريب من هذا الوجه", "work": "Jami' al-Tirmidhi", "ref": "no. 3399", "url": "https://shamela.ws/book/7895/5757"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih, except the words \"three times\".", "quote": "صحيح دون قوله ثلاث مرار", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5045", "url": "https://shamela.ws/book/1726/6902"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih through its supports; this chain is weak because Sawa' al-Khuza'i is unknown and 'Asim was inconsistent in it.", "quote": "صحيح لغيره، وهذا إسناد ضعيف", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5045", "url": "https://shamela.ws/book/117359/4276"}

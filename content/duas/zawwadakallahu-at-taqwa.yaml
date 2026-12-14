@@ -1,0 +1,34 @@
+id: zawwadakallahu-at-taqwa
+title: '"May Allah provide you with taqwa", for a traveller'
+parts:
+  - arabic: زَوَّدَكَ اللهُ التَّقْوَى
+    transliteration: Zawwadakallahut-taqwa.
+    translation: May Allah provide you with taqwa (mindfulness of Him) for your journey.
+  - arabic: وَغَفَرَ ذَنْبَكَ
+    transliteration: Wa ghafara dhanbak.
+    translation: And may He forgive your sins.
+  - arabic: وَيَسَّرَ لَكَ الْخَيْرَ حَيْثُمَا كُنْتَ
+    transliteration: Wa yassara lakal-khayra haythuma kunt.
+    translation: And may He make good easy for you wherever you are.
+translation: >-
+  May Allah provide you with taqwa, forgive your sins, and make good easy for you wherever you
+  are.
+instructions: Said to someone who is about to travel.
+context: >-
+  Anas reports that a man came to the Prophet ﷺ and said, "Messenger of Allah, I am about to
+  travel, so give me provision." He said, "May Allah provide you with taqwa." The man said,
+  "Give me more." He said, "And may He forgive your sins." The man said, "Give me more, may my
+  father and mother be your ransom." He said, "And may He make good easy for you wherever you
+  are."
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3444", url: "https://shamela.ws/book/7895/5834", note: "at-Tirmidhi: hasan gharib" }
+grading: { grade: hasan, by: "at-Tirmidhi (hasan gharib); al-Albani (hasan sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3444 (Bashshar's edition). The three phrases were said one
+  after another as the man asked for more; they are usually said together. The narration gives
+  no number of times.
+tags: [travel]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3444", "url": "https://shamela.ws/book/7895/5834"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan sahih.", "quote": "حسن صحيح", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3444", "url": "https://shamela.ws/book/1435/5680"}

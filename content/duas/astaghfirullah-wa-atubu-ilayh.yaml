@@ -1,0 +1,21 @@
+id: astaghfirullah-wa-atubu-ilayh
+title: '"I seek Allah''s forgiveness and turn to Him in repentance"'
+arabic: أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ
+transliteration: Astaghfirullaha wa atubu ilayh.
+translation: I ask Allah's forgiveness and I turn to Him in repentance.
+context: >-
+  Abu Hurayrah heard the Messenger of Allah ﷺ say: "By Allah, I ask Allah's forgiveness and turn
+  to Him in repentance more than seventy times a day."
+sources:
+  - { collection: Sahih al-Bukhari, number: "6307", url: "https://shamela.ws/book/1681/9454" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "1221", url: "https://shamela.ws/book/1956/400", note: "quoting al-Bukhari with وَأَتُوبُ إِلَيْهِ" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: >-
+  The words are the Prophet's ﷺ own description of what he said: "wallahi inni la-astaghfirullaha
+  wa atubu ilayhi fil-yawmi akthara min sab'ina marrah". The Sultaniyya print of al-Bukhari on
+  Shamela reads وَأَتُوبُ without إِلَيْهِ; al-Nawawi quotes the hadith from al-Bukhari with
+  إِلَيْهِ (al-Adhkar 1221), and that is the form given here. "More than seventy times" describes
+  the Prophet's ﷺ own practice, so no fixed count is set here. In Muslim 2702 he says he seeks
+  forgiveness a hundred times a day (see the "Astaghfirullah" entry).
+tags: [forgiveness]
+review: { status: source-checked }

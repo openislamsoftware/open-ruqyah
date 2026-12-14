@@ -1,0 +1,25 @@
+id: amantu-billah
+title: '"I believe in Allah", against whispers about Allah'
+arabic: آمَنْتُ بِاللهِ
+transliteration: Amantu billah.
+translation: I believe in Allah.
+instructions: >-
+  Say it when a whisper comes asking "Who created Allah?", and stop following the thought.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: people will keep asking questions
+  until it is said, "Allah created creation, so who created Allah?" Whoever finds anything of
+  this should say, "I believe in Allah." In another narration Shaytan comes and asks "Who
+  created this, who created that?" until he asks "Who created your Lord?", and the Prophet ﷺ
+  said: when it reaches that, seek refuge in Allah and stop.
+sources:
+  - { collection: Sahih Muslim, number: "134", url: "https://shamela.ws/book/711/393" }
+  - { collection: Sahih Muslim, number: "134", url: "https://shamela.ws/book/711/395", note: "seek refuge in Allah and stop" }
+  - { collection: Sunan Abi Dawud, number: "4721", url: "https://shamela.ws/book/1726/6457" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 134 (Turkish print) and Abu Dawud 4721. In the narration of Abu
+  Sa'id al-Mu'addib (Muslim 134) the words are آمَنْتُ بِاللهِ وَرُسُلِهِ ("I believe in Allah and
+  His messengers"). Al-Bukhari (3276) and Muslim also narrate "let him seek refuge in Allah and
+  stop" (فَلْيَسْتَعِذْ بِاللهِ وَلْيَنْتَهِ).
+tags: [whispers]
+review: { status: source-checked }

@@ -1,0 +1,39 @@
+id: allahu-akbar-kabiran-adad-ash-shaf
+title: '"Allah is the Greatest, as many as even and odd" (Ibn ''Umar''s words)'
+parts:
+  - arabic: اللَّهُ أَكْبَرُ كَبِيرًا عَدَدَ الشَّفْعِ، وَالْوِتْرِ، وَكَلِمَاتِ اللَّهِ التَّامَّاتِ الطَّيِّبَاتِ الْمُبَارَكَاتِ
+    transliteration: Allahu akbaru kabiran 'adadash-shaf'i wal-witr, wa kalimatillahit-tammatit-tayyibatil-mubarakat.
+    translation: Allah is the Greatest, greatly, as many times as the even and the odd, and as the perfect, good and blessed words of Allah.
+    repeat: 3
+  - arabic: لَا إِلَهَ إِلَّا اللَّهُ
+    transliteration: La ilaha illallah.
+    translation: There is no god but Allah ("likewise", see notes).
+    repeat: 3
+translation: >-
+  Allah is the Greatest, greatly, as many times as the even and the odd, and as the perfect,
+  good and blessed words of Allah (three times). Then "There is no god but Allah" likewise.
+instructions: After every prayer and when lying down to sleep.
+context: >-
+  These are the words of 'Abdullah ibn 'Umar, not of the Prophet ﷺ. Taysalah reports that Ibn
+  'Umar said: whoever says this after every prayer and when he lies down in bed, three times,
+  and "la ilaha illallah" likewise, they will be a light for him in his grave, a light on the
+  bridge and a light on the path, until they bring him into Paradise.
+sources:
+  - { collection: "al-Musannaf (Ibn Abi Shaybah, ed. al-Hut)", number: "29256", url: "https://shamela.ws/book/9944/33145" }
+  - { collection: "Jam' al-Jawami' (al-Suyuti)", number: "422/83", url: "https://shamela.ws/book/127677/16084" }
+grading: { grade: hasan, by: "al-Suyuti (Jam' al-Jawami'): hasan chain to Ibn 'Umar" }
+said_by: { name: "'Abdullah ibn 'Umar", role: companion }
+notes: >-
+  The Arabic follows Ibn Abi Shaybah 29256 (al-Hut edition). The narration says "and la ilaha
+  illallah likewise" (وَلَا إِلَهَ إِلَّا اللَّهُ مِثْلُ ذَلِكَ) without spelling the words out;
+  the dua app repeats the whole phrase after it, but the text itself does not. Ibn Rajab notes
+  that a version is reported (رُوِيَ) from the Prophet ﷺ, while Ibn Abi Shaybah reports it as
+  Ibn 'Umar's own words; he adds that Ibn Ma'in declared Taysalah reliable. Mustafa al-'Adawi
+  has reservations about the chain: Taysalah is the only one to report it from Ibn 'Umar, and if
+  Muhammad ibn 'Abd al-Rahman is Ibn Abi Layla he is weak.
+tags: [after-salah, sleep, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Suyuti", "died": "911 AH", "era": "classical", "says": "Hasan chain.", "quote": "وسنده حسن", "work": "Jam' al-Jawami'", "ref": "21/91, no. 422/83", "url": "https://shamela.ws/book/127677/16084"}
+  - {"scholar": "Ibn Rajab al-Hanbali", "died": "795 AH", "era": "classical", "says": "Ibn Abi Shaybah reports it as Ibn 'Umar's own words; Taysalah was declared reliable by Ibn Ma'in.", "quote": "موقوفاً على ابن عمر", "work": "Fath al-Bari", "ref": "7/397-398", "url": "https://shamela.ws/book/137/3652"}
+  - {"scholar": "Mustafa al-'Adawi", "era": "contemporary", "says": "There is some criticism of the chain: Taysalah alone reports it from Ibn 'Umar, and the narrator Muhammad ibn 'Abd al-Rahman is weak if he is Ibn Abi Layla.", "quote": "السند فيه بعض المقال", "work": "Silsilat al-Fawa'id al-Hadithiyyah wa al-Fiqhiyyah", "ref": "2/327", "url": "https://shamela.ws/book/1146/786"}

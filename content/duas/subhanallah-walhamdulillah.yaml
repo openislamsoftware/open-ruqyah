@@ -1,0 +1,15 @@
+id: subhanallah-walhamdulillah
+title: Four words dearer than all the sun rises on
+arabic: سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ
+transliteration: Subhanallah, walhamdulillah, wa la ilaha illallah, wallahu akbar.
+translation: Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the Greatest.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: "That I say: glory be to Allah, praise be to
+  Allah, there is no god but Allah, and Allah is the Greatest, is dearer to me than everything the
+  sun rises upon."
+sources:
+  - { collection: Sahih Muslim, number: "2695", url: "https://shamela.ws/book/711/8200" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: The Arabic follows Muslim 2695.
+tags: [praise]
+review: { status: source-checked }

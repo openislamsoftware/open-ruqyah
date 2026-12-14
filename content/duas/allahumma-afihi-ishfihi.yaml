@@ -1,0 +1,29 @@
+id: allahumma-afihi-ishfihi
+title: '"O Allah, grant him well-being, O Allah, cure him"'
+arabic: اللهُمَّ عَافِهِ، اللهُمَّ اشْفِهِ
+transliteration: Allahumma 'afihi, Allahumma-shfih.
+translation: O Allah, grant him well-being. O Allah, cure him.
+instructions: Say it for a sick person you are visiting. For a woman, say 'afiha and ishfiha.
+context: >-
+  'Ali ibn Abi Talib reports that he was ill and was praying, "O Allah, if my time has come,
+  give me rest; if it is later, raise me up; and if it is a trial, give me patience." The
+  Prophet ﷺ passed by, asked him to repeat it, tapped him with his foot and said this prayer
+  for him. 'Ali said he never suffered that pain again.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3564", url: "https://shamela.ws/book/7895/6053", note: "at-Tirmidhi: hasan sahih" }
+  - { collection: Musnad Ahmad, number: "637, 638", url: "https://shamela.ws/book/25794/605" }
+  - { collection: Sahih Ibn Hibban, number: "6940", url: "https://shamela.ws/book/1729/10158" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "4239", url: "https://shamela.ws/book/2266/4506" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi (hasan sahih); al-Hakim (sahih); Ibn Hibban (in his Sahih); al-Arna'ut (hasan isnad)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 638, which has both phrases. In at-Tirmidhi 3564 and Ahmad
+  637 the narrator Shu'bah was unsure which one was said ("'afihi" or "ishfihi"); al-Hakim
+  4239 has "Allahumma-shfihi, Allahumma 'afihi". At-Tirmidhi's wording is
+  اللَّهُمَّ عَافِهِ أَوِ اشْفِهِ.
+tags: [sick-visit, healing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3564", "url": "https://shamela.ws/book/7895/6053"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ", "work": "al-Mustadrak", "ref": "no. 4239", "url": "https://shamela.ws/book/2266/4506"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 6940", "url": "https://shamela.ws/book/1729/10158"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan; 'Abdullah ibn Salimah's narrations can be graded hasan. He notes that al-Hakim and al-Dhahabi were wrong to call it sahih on the conditions of al-Bukhari and Muslim.", "quote": "إسناده حسن", "work": "Musnad Ahmad (his edition)", "ref": "nos. 637, 638", "url": "https://shamela.ws/book/25794/605"}

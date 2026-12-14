@@ -1,0 +1,43 @@
+id: janazah-ihtaja-ila-rahmatik
+title: '"Your servant is in need of Your mercy" (funeral prayer)'
+arabic: اللهمَّ عبدُك وابنُ أَمَتِك، احتاجَ إلى رَحمتِك، وأنت غنيٌ عن عذابِه، إن كان مُحسنًا فزِدْ في إحسانِه، وإن كان مُسيئًا فتجاوَزْ عنه
+transliteration: >-
+  Allahumma 'abduka wabnu amatik, ihtaja ila rahmatik, wa anta ghaniyyun 'an 'adhabih. In kana
+  muhsinan fazid fi ihsanih, wa in kana musi'an fatajawaz 'anh.
+translation: >-
+  O Allah, Your servant, the son of Your female servant, is in need of Your mercy, and You have no
+  need to punish him. If he did good, increase his good; and if he did wrong, overlook it.
+instructions: >-
+  In the funeral prayer. For a woman people change the words to the feminine; that adaptation is
+  not itself in the narration.
+context: >-
+  Yazid ibn Rukanah reports that when the Messenger of Allah ﷺ stood to pray over a funeral he
+  would say this. Al-Hakim reports it and called its chain sahih, but Abu Hatim al-Razi called it
+  munkar with no basis, the editors of al-Mustadrak (al-Risalah edition) found weakness in its
+  chain, and Ibn Hajar treats it as a report whose narrator did not hear it from the Prophet ﷺ
+  himself (mursal). A similar supplication is authentic as Abu Hurayrah's own practice (see notes).
+sources:
+  - { collection: "al-Mustadrak (al-Hakim, al-Risalah edition)", number: "1344", url: "https://shamela.ws/book/1424/1110" }
+  - { collection: "al-Mustadrak (al-Hakim, with al-Dhahabi's Talkhis)", number: "1328", url: "https://shamela.ws/book/2266/1341" }
+  - { collection: "al-'Ilal (Ibn Abi Hatim)", number: "472", url: "https://shamela.ws/book/1350/1027" }
+grading: { grade: daif, by: "Abu Hatim al-Razi: munkar, no basis (Ibn Abi Hatim, al-'Ilal 472); al-Risalah editors of al-Mustadrak: weakness in the chain. Al-Hakim called the chain sahih and al-Albani accepted it (Ahkam al-Jana'iz)" }
+notes: >-
+  The Arabic follows al-Mustadrak 1344 in the al-Risalah edition. The other print (no. 1328) has
+  the same words. Al-Hakim names the narrator Yazid ibn 'Abdullah ibn Rukanah; the editors say this
+  is a slip for Yazid ibn Rukanah ibn 'Abd Yazid, as al-Hakim himself calls him straight after. Ibn
+  Abi Hatim's wording has وَأَنْتَ أَغْنَى عَنْ عَذَابِهِ ("You are most free of need to punish
+  him"). Abu Hurayrah's own funeral supplication, with a sahih chain in al-Muwatta' (quoted by the
+  editors and by al-Albani), says: "O Allah, he is Your servant, the son of Your servant and of Your
+  female servant; he used to bear witness that there is no god but You and that Muhammad is Your
+  servant and messenger, and You know him best. O Allah, if he did good, increase his good, and if
+  he did wrong, overlook his wrongs. O Allah, do not deny us his reward, and do not try us after
+  him." Al-Albani notes that al-Dhahabi agreed with al-Hakim, and that al-Tabarani's version adds
+  "then he would supplicate as much as Allah willed".
+tags: [deceased]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "The chain is sahih; Yazid ibn Rukanah and his father are Companions.", "quote": "هَذَا إِسْنَادٌ صَحِيحٌ", "work": "al-Mustadrak", "ref": "no. 1328", "url": "https://shamela.ws/book/2266/1341"}
+  - {"scholar": "Abu Hatim al-Razi", "died": "277 AH", "era": "classical", "says": "Munkar; it has no basis.", "quote": "هَذَا حديثٌ مُنكَرٌ لا أصلَ له", "work": "al-'Ilal (Ibn Abi Hatim)", "ref": "no. 472", "url": "https://shamela.ws/book/1350/1027"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Some counted the narrator among the Companions because of a hadith he narrated without hearing it from the Prophet ﷺ (mursal).", "quote": "ذكره بعضهم في الصّحابة لحديث أرسله", "work": "al-Isabah", "ref": "entry 9464", "url": "https://shamela.ws/book/9767/3526"}
+  - {"scholar": "The editors of al-Mustadrak (al-Risalah edition)", "era": "contemporary", "says": "There is weakness in the chain: al-Husayn ibn Zayd was weakened by Ibn Ma'in, Ibn al-Madini and Abu Hatim, and 'Abd al-Rahman ibn Ishaq al-Katib is unidentified, though he is followed by others. Abu Hurayrah's mawquf report shows it has a basis.", "quote": "إسناده فيه لين", "work": "al-Mustadrak (al-Risalah edition)", "ref": "no. 1344", "url": "https://shamela.ws/book/1424/1110"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Lists it among the funeral-prayer supplications, citing al-Hakim's sahih verdict and al-Dhahabi's agreement.", "work": "Ahkam al-Jana'iz", "ref": "p. 125", "url": "https://shamela.ws/book/854/132"}

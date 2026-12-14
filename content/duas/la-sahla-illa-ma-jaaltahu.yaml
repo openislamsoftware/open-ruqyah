@@ -1,0 +1,26 @@
+id: la-sahla-illa-ma-jaaltahu
+title: '"Nothing is easy except what You make easy"'
+arabic: اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ سَهْلًا إِذَا شِئْتَ
+transliteration: Allahumma la sahla illa ma ja'altahu sahla, wa anta taj'alul-hazna sahlan idha shi't.
+translation: >-
+  O Allah, nothing is easy except what You make easy, and You make the hard ground easy when You
+  will.
+instructions: When something becomes difficult.
+context: >-
+  Anas ibn Malik reports that the Prophet ﷺ used to supplicate with these words. Ibn Hibban places
+  it under asking Allah to make matters easy when they become hard, and al-Nawawi under what to say
+  when a matter becomes difficult.
+sources:
+  - { collection: Sahih Ibn Hibban, number: "974", url: "https://shamela.ws/book/1729/1429" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "364", url: "https://shamela.ws/book/1956/123", note: "from Ibn al-Sunni" }
+grading: { grade: sahih, by: "Ibn Hajar (sahih); Ibn Hibban (in his Sahih); al-Arna'ut (isnad sahih)" }
+notes: >-
+  The Arabic follows Ibn Hibban 974. In Ibn al-Sunni's narration (quoted in al-Adhkar and by Ibn
+  Hajar) the order is وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا. Al-hazn is rough, hard
+  ground.
+tags: [distress]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 974", "url": "https://shamela.ws/book/1729/1429"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Sahih.", "quote": "هذا حديث صحيح", "work": "Nata'ij al-Afkar", "ref": "4/119", "url": "https://shamela.ws/book/30108/1513"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sahih Ibn Hibban (his edition)", "ref": "no. 974", "url": "https://shamela.ws/book/1729/1429"}

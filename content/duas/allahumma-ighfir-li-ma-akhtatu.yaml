@@ -1,0 +1,29 @@
+id: allahumma-ighfir-li-ma-akhtatu
+title: '"O Allah, forgive me what I did by mistake and on purpose"'
+arabic: اللهُمَّ اغْفِرْ لِي مَا أَخْطَأْتُ وَمَا تَعَمَّدْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا جَهِلْتُ وَمَا تَعَمَّدْتُ
+transliteration: >-
+  Allahummaghfir li ma akhta'tu wa ma ta'ammadt, wa ma asrartu wa ma a'lant, wa ma jahiltu wa
+  ma ta'ammadt.
+translation: >-
+  O Allah, forgive me what I did by mistake and what I did on purpose, what I did in secret
+  and what I did openly, what I did in ignorance and what I did deliberately.
+context: >-
+  'Imran ibn Husayn reports that this was the supplication the Prophet ﷺ made most often. The
+  Prophet ﷺ also taught it to 'Imran's father Husayn when he accepted Islam.
+sources:
+  - { collection: Musnad Ahmad, number: "19925", url: "https://shamela.ws/book/25794/16456" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1880", url: "https://shamela.ws/book/2266/1913", note: "Husayn's Islam" }
+  - { collection: Sahih Ibn Hibban, number: "899", url: "https://shamela.ws/book/1729/1356", note: "Husayn's Islam" }
+grading: { grade: sahih, by: "al-Hakim (sahih on the conditions of al-Bukhari and Muslim); Ibn Hibban (in his Sahih); al-Arna'ut (sahih isnad)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 19925 (al-Risalah edition). In the story of Husayn (al-Hakim
+  1880, Ibn Hibban 899) the Prophet ﷺ taught him first "Allahumma qini sharra nafsi, wa'zim li
+  'ala arshadi amri" (O Allah, protect me from the evil of my self and set me firmly on the
+  most right course in my affairs), and after he became Muslim added "Allahummaghfir li ma
+  asrartu wa ma a'lant, wa ma akhta'tu wa ma 'amadt, wa ma 'alimtu wa ma jahilt".
+tags: [forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim (the narration of Husayn's Islam).", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ", "work": "al-Mustadrak", "ref": "no. 1880", "url": "https://shamela.ws/book/2266/1913"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes the narration of Husayn's Islam in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 899", "url": "https://shamela.ws/book/1729/1356"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih; its men are those of the Sahih except 'Awn al-'Uqayli, who was declared reliable.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 19925", "url": "https://shamela.ws/book/25794/16456"}

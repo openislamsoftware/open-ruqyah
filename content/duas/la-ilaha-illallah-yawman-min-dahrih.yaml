@@ -1,0 +1,30 @@
+id: la-ilaha-illallah-yawman-min-dahrih
+title: '"La ilaha illallah" will benefit its sayer one day'
+arabic: لَا إِلَهَ إِلَّا اللَّهُ
+transliteration: La ilaha illallah.
+translation: There is no god but Allah.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ said: "Whoever says la ilaha illallah, it will benefit
+  him one day of his life, whatever befell him before that." In a related narration in Ibn
+  Hibban's Sahih, the Prophet ﷺ told people to prompt the dying to say it, and said that whoever's
+  last words at death are la ilaha illallah will enter Paradise one day, even if something befell
+  him before that.
+sources:
+  - { collection: "al-Mu'jam al-Awsat (al-Tabarani)", number: "6396", url: "https://shamela.ws/book/28171/6702" }
+  - { collection: Musnad al-Bazzar, number: "3", note: "cited by al-Mundhiri, al-Haythami and al-Arna'ut" }
+  - { collection: Sahih Ibn Hibban, number: "3004", url: "https://shamela.ws/book/1729/4373", note: "the related wording about the dying" }
+grading: { grade: sahih, by: "al-Mundhiri and al-Haythami (its narrators are those of the Sahih); al-Arna'ut (al-Bazzar's chain sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic is from al-Tabarani, al-Mu'jam al-Awsat 6396. Al-Bazzar said it was also narrated
+  from Abu Hurayrah as his own words, but that the attribution to the Prophet ﷺ is more correct
+  (quoted by al-Arna'ut in his notes on Ibn Hibban 3004). The narration is about the benefit of the
+  testimony of faith in the Hereafter, not a supplication for a particular hardship, though the
+  source app lists it under distress.
+tags: [praise, deceased]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Mundhiri", "died": "656 AH", "era": "classical", "says": "Narrated by al-Bazzar and al-Tabarani; its narrators are those of the Sahih.", "quote": "رَوَاهُ الْبَزَّار وَالطَّبَرَانيُّ وَرُوَاته رُوَاة الصَّحِيح", "work": "al-Targhib wa al-Tarhib (in Fath al-Qarib al-Mujib)", "ref": "no. 2348", "url": "https://shamela.ws/book/660/4692"}
+  - {"scholar": "Nur al-Din al-Haythami", "died": "807 AH", "era": "classical", "says": "Its narrators are those of the Sahih (as quoted by the editor of Fath al-Qarib al-Mujib).", "work": "Majma' al-Zawa'id", "ref": "1/17", "url": "https://shamela.ws/book/660/4692"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes the related wording about the dying in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 3004", "url": "https://shamela.ws/book/1729/4373"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Al-Bazzar's chain is sahih, with narrators of al-Bukhari and Muslim except Hilal ibn Yasaf, who is a narrator of Muslim.", "quote": "وهذا إسناد صحيح", "work": "Sahih Ibn Hibban (his edition)", "ref": "no. 3004", "url": "https://shamela.ws/book/1729/4373"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih (as cited by the editor of Fath al-Qarib al-Mujib).", "work": "Sahih al-Jami'", "ref": "no. 6434", "url": "https://shamela.ws/book/660/4692"}

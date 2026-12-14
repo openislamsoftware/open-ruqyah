@@ -1,0 +1,32 @@
+id: la-ilaha-illallah-morning-evening
+title: La ilaha illallah wahdahu, once morning and evening
+arabic: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli
+  shay'in qadir.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise, and He has power over all things.
+instructions: Once in the morning and once in the evening.
+context: >-
+  Abu 'Ayyash reports that the Prophet ﷺ said whoever says this in the morning has the like
+  of freeing a slave from the descendants of Isma'il; ten good deeds are written for him,
+  ten bad deeds are removed, he is raised ten degrees and is guarded from Shaytan until
+  evening. If he says it in the evening he has the same until morning.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5077", url: "https://shamela.ws/book/1726/6937" }
+  - { collection: Sunan Abi Dawud (al-Arna'ut edition), number: "5077", url: "https://shamela.ws/book/117359/4300" }
+  - { collection: Sunan Ibn Majah, number: "3867", note: "cited by al-Arna'ut and Ibn Hajar" }
+grading: { grade: sahih, by: "Ibn Hajar (Nata'ij al-Afkar 2/386); al-Nawawi (good chains); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 5077 and was compared with al-Arna'ut's edition. The narrators
+  differ over the Companion's name (Abu 'Ayyash or Ibn 'A'ish); Ibn Hajar says this does not
+  harm the soundness of the chain. This is a different narration from the one hundred times
+  in the day (tahlil-100).
+tags: [morning, evening, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated by Abu Dawud and Ibn Majah with good chains.", "quote": "بأسانيد جيدة", "work": "al-Adhkar", "ref": "no. 219", "url": "https://shamela.ws/book/1956/78"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Sahih; the difference over the Companion's name does not harm the chain.", "quote": "هذا حديث صحيح", "work": "Nata'ij al-Afkar", "ref": "2/386-387", "url": "https://shamela.ws/book/30108/981"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5077", "url": "https://shamela.ws/book/1726/6937"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5077", "url": "https://shamela.ws/book/117359/4300"}

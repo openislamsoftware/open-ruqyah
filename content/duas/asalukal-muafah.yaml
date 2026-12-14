@@ -1,0 +1,22 @@
+id: asalukal-muafah
+title: Asking for well-being in this world and the next
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ الْمُعَافَاةَ فِي الدُّنْيَا وَالْآخِرَةِ
+transliteration: Allahumma inni as'alukal-mu'afata fid-dunya wal-akhirah.
+translation: O Allah, I ask You for well-being in this world and the Hereafter.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ said: there is no supplication a servant
+  makes that is better than this.
+sources:
+  - { collection: Sunan Ibn Majah, number: "3851", url: "https://shamela.ws/book/1198/5318" }
+  - { collection: Sunan Ibn Majah, number: "3849", url: "https://shamela.ws/book/1198/5316", note: "Abu Bakr: \"Ask Allah for well-being; no one has been given anything better, after certainty, than well-being\"" }
+grading: { grade: sahih, by: "al-Busiri (sahih chain); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Ibn Majah 3851 (Muhammad Fu'ad 'Abd al-Baqi's edition). The narration of
+  Anas that the best supplication is to ask for pardon and well-being in this world and the
+  next (at-Tirmidhi 3512, Ibn Majah 3848, al-Adab al-Mufrad 637) goes through Salamah ibn
+  Wardan; at-Tirmidhi called it hasan gharib and al-Albani weak, so it is not relied on here.
+tags: [wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Shihab al-Din al-Busiri", "died": "840 AH", "era": "classical", "says": "The chain of Abu Hurayrah's hadith is sahih and its narrators trustworthy (quoted in the edition's notes).", "quote": "في الزوائد إسناد حديث أبي هريرة صحيح. رجاله ثقات", "work": "Misbah al-Zujajah (Zawa'id Ibn Majah)", "ref": "no. 3851", "url": "https://shamela.ws/book/1198/5318"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Ibn Majah (with his rulings)", "ref": "no. 3851", "url": "https://shamela.ws/book/1198/5318"}

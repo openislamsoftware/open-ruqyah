@@ -1,0 +1,41 @@
+id: tasbih-33-33-34
+title: Subhanallah 33, alhamdulillah 33, Allahu akbar 34
+parts:
+  - arabic: سُبْحَانَ اللهِ
+    transliteration: Subhanallah.
+    translation: Glory be to Allah.
+    repeat: 33
+  - arabic: الْحَمْدُ لِلهِ
+    transliteration: Alhamdulillah.
+    translation: All praise is for Allah.
+    repeat: 33
+  - arabic: اللهُ أَكْبَرُ
+    transliteration: Allahu akbar.
+    translation: Allah is the Greatest.
+    repeat: 34
+translation: >-
+  Glory be to Allah (33 times). All praise is for Allah (33 times). Allah is the Greatest (34
+  times).
+instructions: After each obligatory prayer, and when you go to bed.
+context: >-
+  Ka'b ibn 'Ujrah reports that the Messenger of Allah ﷺ said: there are words said after each
+  obligatory prayer whose sayer is never disappointed: thirty-three glorifications, thirty-three
+  praises and thirty-four takbirs. 'Ali reports that Fatimah, whose hands were worn from the hand
+  mill, asked the Prophet ﷺ for a servant. He came to them as they lay down to sleep and said,
+  "Shall I not teach you something better than what you asked for? When you go to bed, say
+  Allahu akbar thirty-four times, subhanallah thirty-three times and alhamdulillah thirty-three
+  times. That is better for you than a servant."
+sources:
+  - { collection: Sahih Muslim, number: "596", url: "https://shamela.ws/book/711/1594", note: "after each obligatory prayer" }
+  - { collection: Sahih Muslim, number: "2727", url: "https://shamela.ws/book/711/8277", note: "at bedtime" }
+  - { collection: Sahih al-Bukhari, number: "6318", url: "https://shamela.ws/book/1681/9473", note: "at bedtime" }
+  - { collection: Sahih Muslim, number: "595", url: "https://shamela.ws/book/711/1592", note: "the wording of the three phrases, from Abu Salih" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The words of the three phrases are copied from Abu Salih's explanation in Muslim 595. The
+  bedtime narrations put the takbir first (Muslim 2727: takbir 34, tasbih 33, tahmid 33). In al-
+  Bukhari 6318 all three are thirty-three, followed by Ibn Sirin's remark that the tasbih is
+  thirty-four. After the prayer there is also the form in Muslim 597: thirty-three of each,
+  completing one hundred with "la ilaha illallahu wahdahu la sharika lah ...".
+tags: [after-salah, sleep, praise]
+review: { status: source-checked }

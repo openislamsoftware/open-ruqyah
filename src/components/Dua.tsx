@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks'
-import type { Dua, DuaPart } from '../lib/content'
+import { caution, type Dua, type DuaPart } from '../lib/content'
 import { useSettings } from '../lib/storage'
 import { Opinions, ReviewBadge, SourceChip, SourceList } from './Badges'
 import { Check, ChevronRight } from './Icons'
@@ -72,10 +72,11 @@ export function DuaView({ d, compact = false }: { d: Dua; compact?: boolean }) {
     <article class="sheet-card dua">
       <header class="item-head">
         <p class="item-ref">
-          Sunnah <SourceChip sources={d.sources} grading={d.grading} />
+          {d.said_by ? d.said_by.name : 'Sunnah'} <SourceChip sources={d.sources} grading={d.grading} />
         </p>
         <h2>{compact ? <a href={`#/dua/${d.id}`}>{d.title}</a> : d.title}</h2>
       </header>
+      {caution(d) ? <p class="caution">{caution(d)}</p> : null}
       {d.instructions ? <p class="instructions">{d.instructions}</p> : null}
       {parts.map((part, i) => (
         <Part part={part} showTranslation={settings.showTranslation} key={i} />

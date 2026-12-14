@@ -1,0 +1,34 @@
+id: dua-between-two-prostrations
+title: Supplication between the two prostrations
+arabic: اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي
+transliteration: Allahummaghfir li, warhamni, wa 'afini, wahdini, warzuqni.
+translation: O Allah, forgive me, have mercy on me, keep me well, guide me and provide for me.
+instructions: Said while sitting between the two prostrations of the prayer.
+context: >-
+  Ibn 'Abbas reports that the Prophet ﷺ used to say this between the two prostrations. In
+  Ahmad's narration Ibn 'Abbas describes the night he stayed with his aunt Maymunah and watched
+  the Prophet ﷺ pray.
+sources:
+  - { collection: Sunan Abi Dawud, number: "850", url: "https://shamela.ws/book/1726/1143" }
+  - { collection: "Jami' at-Tirmidhi", number: "284", url: "https://shamela.ws/book/7895/496", note: "with وَاجْبُرْنِي in place of وَعَافِنِي" }
+  - { collection: Musnad Ahmad, number: "3514", url: "https://shamela.ws/book/98139/1586", note: "six-word wording" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1004", url: "https://shamela.ws/book/2266/997" }
+grading: { grade: hasan, by: "al-Nawawi and al-Albani (hasan); al-Hakim (sahih isnad); Ahmad Shakir (isnad sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 850 in the edition with al-Albani's rulings. The narrations differ
+  in a word or two. At-Tirmidhi 284 has وَاجْبُرْنِي ("set right my affairs") in place of
+  وَعَافِنِي. Ahmad 3514 has six words: "Rabbighfir li, warhamni, wajburni, warfa'ni, warzuqni,
+  wahdini" (My Lord, forgive me, have mercy on me, set right my affairs, raise me, provide for me
+  and guide me). Al-Hakim 1004 has "wajburni, warfa'ni" and no "'afini". Ibn Hajar lists these
+  variants and notes that every narration has "forgive me and have mercy on me". The chain
+  turns on Kamil Abu al-'Ala', whom al-Arna'ut calls truthful and good in hadith.
+tags: [salah, forgiveness, wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib (known through one route); some narrate it from Kamil as mursal. He adds that al-Shafi'i, Ahmad and Ishaq held it permissible in obligatory and voluntary prayers.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "nos. 284-285", "url": "https://shamela.ws/book/7895/497"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "no. 1004", "url": "https://shamela.ws/book/2266/997"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Its chain is hasan (quoted by Ibn Hajar, who adds that al-Nawawi relied on Abu Dawud's silence).", "quote": "وإسناده حسن", "work": "Nata'ij al-Afkar (Ibn Hajar)", "ref": "vol. 2, majlis 141", "url": "https://shamela.ws/book/30108/682"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Gharib (single route), and notes that al-Hakim graded it sahih and al-Nawawi hasan.", "quote": "هذا حديث غريب", "work": "Nata'ij al-Afkar", "ref": "vol. 2, majlis 140-141", "url": "https://shamela.ws/book/30108/678"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 850", "url": "https://shamela.ws/book/1726/1143"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad hasan.", "quote": "إسناده حسن", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 850", "url": "https://shamela.ws/book/117359/759"}
+  - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad sahih; al-Hakim graded it sahih and al-Dhahabi agreed.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 3514", "url": "https://shamela.ws/book/98139/1586"}

@@ -1,0 +1,22 @@
+id: graveyard-salam-baqi
+title: Greeting the people of the graves (al-Baqi')
+arabic: السَّلَامُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ، وَأَتَاكُمْ مَا تُوعَدُونَ، غَدًا مُؤَجَّلُونَ، وَإِنَّا إِنْ شَاءَ اللهُ بِكُمْ لَاحِقُونَ، اللَّهُمَّ اغْفِرْ لِأَهْلِ بَقِيعِ الْغَرْقَدِ
+transliteration: As-salamu 'alaykum dara qawmin mu'minin, wa atakum ma tu'adun, ghadan mu'ajjalun, wa inna in sha' Allahu bikum lahiqun. Allahummagh-fir li ahli Baqi'il-Gharqad.
+translation: >-
+  Peace be upon you, abode of believing people. What you were promised has come to you,
+  deferred until tomorrow, and we will join you, if Allah wills. O Allah, forgive the people of
+  Baqi' al-Gharqad.
+instructions: >-
+  Said when visiting graves. The last sentence names the graveyard of Madinah; at other graves
+  people ask forgiveness for the people buried there.
+context: >-
+  'A'ishah reports that on the nights the Prophet ﷺ spent with her, he would go out at the end of
+  the night to al-Baqi', the graveyard of Madinah, and say this.
+sources:
+  - { collection: Sahih Muslim, number: "974", url: "https://shamela.ws/book/711/2666" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 974 in the edition on al-Maktabah al-Shamilah. Muslim notes that
+  Qutaybah's version does not have وَأَتَاكُمْ.
+tags: [graveyard, deceased]
+review: { status: source-checked }

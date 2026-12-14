@@ -1,0 +1,48 @@
+id: la-ilaha-illallah-wallahu-akbar
+title: Words of tawhid that Allah confirms
+parts:
+  - arabic: لَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ
+    transliteration: La ilaha illallah, wallahu akbar.
+    translation: There is no god but Allah, and Allah is the Greatest.
+  - arabic: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ
+    transliteration: La ilaha illallahu wahdah.
+    translation: There is no god but Allah alone.
+  - arabic: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ
+    transliteration: La ilaha illallahu wahdahu la sharika lah.
+    translation: There is no god but Allah alone, He has no partner.
+  - arabic: لَا إِلَهَ إِلَّا اللهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ
+    transliteration: La ilaha illallahu lahul-mulku wa lahul-hamd.
+    translation: There is no god but Allah; His is the dominion and His is the praise.
+  - arabic: لَا إِلَهَ إِلَّا اللهُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ
+    transliteration: La ilaha illallahu wa la hawla wa la quwwata illa billah.
+    translation: There is no god but Allah, and there is no might and no power except through Allah.
+translation: >-
+  There is no god but Allah, and Allah is the Greatest. There is no god but Allah alone. There
+  is no god but Allah alone, He has no partner. There is no god but Allah; His is the dominion
+  and His is the praise. There is no god but Allah, and there is no might and no power except
+  through Allah.
+instructions: Any time; the narration mentions in particular saying it during an illness.
+context: >-
+  Abu Sa'id al-Khudri and Abu Hurayrah testify that the Prophet ﷺ said: whoever says "There is
+  no god but Allah, and Allah is the Greatest", his Lord confirms him and says, "There is no god
+  but Me, and I am the Greatest", and so on for each phrase, Allah answering each in His own
+  words. He also used to say: whoever says them in his illness and then dies, the Fire will not
+  consume him.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3430", url: "https://shamela.ws/book/7895/5808", note: "at-Tirmidhi: hasan" }
+  - { collection: "Sahih Ibn Hibban", number: "851", url: "https://shamela.ws/book/1729/1305" }
+  - { collection: "al-Mustadrak", number: "8", url: "https://shamela.ws/book/2266/10" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan); al-Hakim (sahih); Ibn Hibban (in his Sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3430 (Bashar 'Awwad's edition). Ibn Hibban's wording has
+  "la ilaha illallah, la sharika lah" without "wahdah" in the third phrase, and "lahul-mulk"
+  without "wa lahul-hamd" in the fourth. At-Tirmidhi and al-Dhahabi note that Shu'bah narrated
+  it from Abu Ishaq as the words of the two Companions rather than of the Prophet ﷺ.
+tags: [praise, illness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan. Notes that Shu'bah narrated it without attributing it to the Prophet ﷺ.", "quote": "هَذَا حَدِيثٌ حَسَنٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3430", "url": "https://shamela.ws/book/7895/5808"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih, not narrated in the two Sahihs.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ لَمْ يُخَرَّجْ فِي الصَّحِيحَيْنِ", "work": "al-Mustadrak", "ref": "no. 8", "url": "https://shamela.ws/book/2266/10"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Notes that Shu'bah and others narrated it as the Companions' words (mawquf).", "quote": "أوقفه شعبة وغيره", "work": "al-Talkhis", "ref": "no. 8", "url": "https://shamela.ws/book/2266/10"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 851", "url": "https://shamela.ws/book/1729/1305"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3430", "url": "https://shamela.ws/book/1435/5657"}

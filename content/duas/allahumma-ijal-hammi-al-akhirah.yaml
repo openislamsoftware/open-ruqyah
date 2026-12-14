@@ -1,0 +1,30 @@
+id: allahumma-ijal-hammi-al-akhirah
+title: Asking that the Hereafter be your concern (no narration found)
+arabic: اللَّهُمَّ اجْعَلْ هَمِّي الْآخِرَةَ
+transliteration: Allahummaj'al hammiyal-akhirah.
+translation: O Allah, make the Hereafter my concern.
+instructions: >-
+  This is not a narrated supplication. Its meaning is sound and may be asked in your own words.
+context: >-
+  This short supplication appears in a popular dua collection without any reference, and no
+  narration with these words was found in the hadith books. It is not a hadith. Its meaning
+  matches an authentic teaching: the Prophet ﷺ said that whoever makes the Hereafter his concern,
+  Allah puts his richness in his heart, gathers his affairs together, and the world comes to him
+  in spite of itself (see sources).
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "2465", url: "https://shamela.ws/book/1435/4250", note: "the related teaching, not this supplication; al-Albani: sahih" }
+  - { collection: "Jami' at-Tirmidhi", number: "3502", url: "https://shamela.ws/book/1435/5776", note: "the authentic supplication closest in meaning: \"do not make this world our greatest concern\"" }
+  - { collection: Sunan Ibn Majah, number: "4105", url: "https://shamela.ws/book/1198/5638", note: "the related teaching, not this supplication; al-Busiri: sahih chain" }
+grading: { grade: unknown, by: "No narration found. Searches of the hadith collections, takhrij works and books of supplications on Shamela found no report with this wording" }
+notes: >-
+  The Arabic is the wording given in the dua collection the app's list came from; there is no
+  edition to copy it from. The authentic supplication that comes closest in meaning is the
+  Prophet's ﷺ "and do not make this world our greatest concern" (وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ
+  هَمِّنَا), from Ibn 'Umar's narration at-Tirmidhi 3502; it is reported from 'Isa ﷺ too (Ibn Abi
+  Shaybah). At-Tirmidhi 2465 (Anas) and Ibn Majah 4105 (Zayd ibn Thabit) are statements about
+  whoever makes the Hereafter his concern, not supplications.
+tags: [asking]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "On the related statement in at-Tirmidhi 2465 (whoever makes the Hereafter his concern): sahih.", "quote": "صحيح", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 2465", "url": "https://shamela.ws/book/1435/4250"}
+  - {"scholar": "Shihab al-Din al-Busiri", "died": "840 AH", "era": "classical", "says": "On the related statement in Ibn Majah 4105: its chain is sahih and its narrators trustworthy (quoted in the edition's notes).", "quote": "في الزوائد إسناده صحيح رجاله ثقات", "work": "Misbah al-Zujajah (Zawa'id Ibn Majah)", "ref": "no. 4105", "url": "https://shamela.ws/book/1198/5638"}

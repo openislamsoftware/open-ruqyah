@@ -1,0 +1,25 @@
+id: allahumma-ainni-ala-dhikrika
+title: '"O Allah, help me to remember You, thank You and worship You well"'
+arabic: اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ
+transliteration: Allahumma a'inni 'ala dhikrika wa shukrika wa husni 'ibadatik.
+translation: O Allah, help me to remember You, to thank You and to worship You well.
+instructions: At the end of every prayer.
+context: >-
+  Mu'adh ibn Jabal reports that the Prophet ﷺ took his hand and said, "Mu'adh, by Allah, I
+  love you," and then advised him never to leave saying this at the end of every prayer.
+sources:
+  - { collection: Sunan Abi Dawud, number: "1522", url: "https://shamela.ws/book/1726/2039" }
+  - { collection: Sahih Ibn Hibban, number: "2020", url: "https://shamela.ws/book/1729/3117" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1010", url: "https://shamela.ws/book/2266/1003" }
+grading: { grade: sahih, by: "al-Nawawi (sahih isnad); al-Hakim (sahih on the conditions of al-Bukhari and Muslim); Ibn Hibban (in his Sahih); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 1522; al-Hakim and Ibn Hibban have "an taqula" with the same
+  words of the supplication. "Dubur kulli salah" can mean the last part of the prayer before
+  the salam or straight after it; scholars differ, and both are reported.
+tags: [after-salah]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Sahih; narrated by Abu Dawud and al-Nasa'i with a sahih chain.", "quote": "حديث صحيح، رواه أَبُو داود والنسائي بإسناد صحيح", "work": "Riyad al-Salihin", "ref": "no. 384", "url": "https://shamela.ws/book/2348/449"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the conditions of al-Bukhari and Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ", "work": "al-Mustadrak", "ref": "no. 1010", "url": "https://shamela.ws/book/2266/1003"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 2020", "url": "https://shamela.ws/book/1729/3117"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1522", "url": "https://shamela.ws/book/1726/2039"}

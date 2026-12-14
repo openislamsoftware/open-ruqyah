@@ -1,0 +1,19 @@
+id: innaka-afuwwun
+title: '"You are Pardoning and love to pardon"'
+arabic: اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
+transliteration: Allahumma innaka 'Afuwwun tuhibbul-'afwa fa'fu 'anni.
+translation: O Allah, You are Pardoning and You love to pardon, so pardon me.
+instructions: Especially on the nights when Laylat al-Qadr is hoped for.
+context: >-
+  'A'ishah reports that she asked: Messenger of Allah, if I knew which night is Laylat al-Qadr,
+  what should I say in it? He said: say this.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3513", url: "https://shamela.ws/book/7895/5955", note: "at-Tirmidhi: hasan sahih" }
+  - { collection: Sunan Ibn Majah, number: "3850", url: "https://shamela.ws/book/1198/5317" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi; al-Albani (sahih)" }
+notes: The Arabic follows at-Tirmidhi 3513 and Ibn Majah 3850, which have the same wording.
+tags: [forgiveness, ramadan]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3513", "url": "https://shamela.ws/book/7895/5955"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Ibn Majah (with his rulings)", "ref": "no. 3850", "url": "https://shamela.ws/book/1198/5317"}

@@ -1,0 +1,27 @@
+id: dawat-dhin-nun
+title: The supplication of Yunus in the belly of the whale
+arabic: لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ
+transliteration: La ilaha illa anta subhanaka inni kuntu minaz-zalimin.
+translation: There is no god but You. Glory be to You. I have been one of the wrongdoers.
+context: >-
+  Sa'd ibn Abi Waqqas reports that the Prophet ﷺ said: "The supplication of Dhu al-Nun (Yunus)
+  when he called out in the belly of the whale was: There is no god but You, glory be to You, I
+  have been one of the wrongdoers. No Muslim man supplicates with it for anything except that Allah
+  answers him."
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3505", url: "https://shamela.ws/book/7895/5942" }
+  - { collection: al-Mustadrak, number: "4121", url: "https://shamela.ws/book/2266/4375" }
+  - { collection: al-Mustadrak, number: "1862", url: "https://shamela.ws/book/2266/1896" }
+grading: { grade: hasan, by: "Ibn Hajar and al-Arna'ut (hasan); al-Hakim and al-Dhahabi (sahih)" }
+notes: >-
+  The words are also in the Qur'an (al-Anbiya' 21:87); the Arabic here is copied from at-Tirmidhi
+  3505. At-Tirmidhi gives no grade and notes that the narrators differ over the chain. In al-Hakim
+  4121 the promise is for one who supplicates with it "in distress" (فِي كُرْبَةٍ).
+tags: [distress, forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gives no grade; notes that the narrators differ over whether Muhammad ibn Sa'd is named in the chain.", "work": "Jami' al-Tirmidhi", "ref": "no. 3505", "url": "https://shamela.ws/book/7895/5942"}
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih isnad.", "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ", "work": "al-Mustadrak", "ref": "nos. 1862, 4121", "url": "https://shamela.ws/book/2266/4375"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Sahih.", "quote": "صحيح", "work": "al-Talkhis", "ref": "no. 4121", "url": "https://shamela.ws/book/2266/4375"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/93", "url": "https://shamela.ws/book/30108/1485"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan.", "quote": "حديث حسن", "work": "Jami' al-Tirmidhi (al-Risalah edition)", "ref": "no. 3813 (= 3505)", "url": "https://shamela.ws/book/1363/3160"}

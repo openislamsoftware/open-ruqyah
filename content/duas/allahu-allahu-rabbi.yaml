@@ -1,0 +1,28 @@
+id: allahu-allahu-rabbi
+title: '"Allah, Allah is my Lord", for distress'
+arabic: أَللَّهُ أَللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا
+transliteration: Allahu Allahu Rabbi, la ushriku bihi shay'a.
+translation: Allah, Allah is my Lord. I associate nothing with Him.
+instructions: Say it at a time of distress.
+context: >-
+  Asma' bint 'Umays reports that the Prophet ﷺ said to her: "Shall I not teach you words to say at
+  a time of distress, or in distress? Allah, Allah is my Lord; I associate nothing with Him."
+sources:
+  - { collection: Sunan Abi Dawud, number: "1525", url: "https://shamela.ws/book/1726/2042" }
+  - { collection: "Sunan Abi Dawud (al-Arna'ut edition)", number: "1525", url: "https://shamela.ws/book/117359/1253" }
+  - { collection: Sunan Ibn Majah, number: "3882", note: "cited by al-Arna'ut and Ibn Hajar" }
+  - { collection: Sahih Ibn Hibban, number: "864", url: "https://shamela.ws/book/1729/1320", note: "from 'A'ishah" }
+grading: { grade: sahih, by: "al-Albani (sahih); al-Arna'ut (isnad sahih); Ibn Hajar (hasan)" }
+notes: >-
+  The Arabic follows Abu Dawud 1525 (Muhyi al-Din 'Abd al-Hamid's edition), which spells أَللَّهُ
+  with a hamzah. In Ibn Hibban 864, from 'A'ishah, the Prophet ﷺ gathered his household and said:
+  "When grief or distress befalls one of you, let him say: Allah, Allah is my Lord, I associate
+  nothing with Him." Al-Arna'ut grades that chain weak but the hadith sahih through Asma's
+  narration and others.
+tags: [distress]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "4/90", "url": "https://shamela.ws/book/30108/1482"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes 'A'ishah's narration with the same words in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 864", "url": "https://shamela.ws/book/1729/1320"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1525", "url": "https://shamela.ws/book/1726/2042"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1525", "url": "https://shamela.ws/book/117359/1253"}

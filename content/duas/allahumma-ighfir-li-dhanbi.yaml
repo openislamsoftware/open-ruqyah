@@ -1,0 +1,20 @@
+id: allahumma-ighfir-li-dhanbi
+title: '"O Allah, forgive me my sin"'
+arabic: اللَّهُمَّ اغْفِرْ لِي ذَنْبِي
+transliteration: Allahummagh-fir li dhanbi.
+translation: O Allah, forgive me my sin.
+instructions: Say it after a sin, and again whenever you fall back into it.
+context: >-
+  Abu Hurayrah reports that the Prophet ﷺ, relating from his Lord, said: a servant committed a sin
+  and said this. Allah said: "My servant committed a sin and knew that he has a Lord who forgives
+  sin and takes to account for it." The servant sinned again and said, "My Lord, forgive me my
+  sin," and so a third time, and Allah said that He had forgiven him.
+sources:
+  - { collection: Sahih Muslim, number: "2758", url: "https://shamela.ws/book/711/8360" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The first time the servant says اللَّهُمَّ اغْفِرْ لِي ذَنْبِي; the second and third times the
+  narration has أَيْ رَبِّ اغْفِرْ لِي ذَنْبِي ("My Lord, forgive me my sin"). Al-Bukhari has the
+  same hadith (no. 7507) with different wording.
+tags: [forgiveness]
+review: { status: source-checked }

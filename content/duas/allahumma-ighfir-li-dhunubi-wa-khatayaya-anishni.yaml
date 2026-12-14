@@ -1,0 +1,40 @@
+id: allahumma-ighfir-li-dhunubi-wa-khatayaya-anishni
+title: Forgiveness of all sins, and guidance to good deeds and character
+arabic: اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي وَخَطَايَايَ كُلَّهَا، اللَّهُمَّ أَنْعِشْنِي، وَاجْبُرْنِي، وَاهْدِنِي لِصَالِحِ الْأَعْمَالِ وَالْأَخْلَاقِ، إِنَّهُ لَا يَهْدِي لِصَالِحِهَا، وَلَا يَصْرِفُ سَيِّئَهَا إِلَّا أَنْتَ
+transliteration: >-
+  Allahummaghfir li dhunubi wa khatayaya kullaha. Allahumma an'ishni, wajburni, wahdini li
+  salihil-a'mali wal-akhlaq, innahu la yahdi li salihiha wa la yasrifu sayyi'aha illa ant.
+translation: >-
+  O Allah, forgive me my sins and my mistakes, all of them. O Allah, revive me, mend me, and guide
+  me to righteous deeds and good character, for none guides to the good of them and none turns
+  away the bad of them except You.
+instructions: After a prayer, obligatory or voluntary.
+context: >-
+  Abu Umamah said that whenever he came near the Prophet ﷺ after an obligatory or a voluntary
+  prayer, he heard him say this. Ibn al-Sunni and al-Tabarani report it. Ibn Hajar called it
+  gharib and said every chain of this full wording rests on 'Ali ibn Yazid al-Alhani, whom the
+  scholars agree is weak. Al-Albani graded it hasan. A shorter wording through another narrator
+  is described in the notes.
+sources:
+  - { collection: "'Amal al-Yawm wa al-Laylah (Ibn al-Sunni)", number: "116", url: "https://shamela.ws/book/13132/220" }
+  - { collection: "al-Mu'jam al-Kabir (al-Tabarani)", number: "7811", url: "https://shamela.ws/book/1733/9673" }
+  - { collection: "al-Mu'jam al-Kabir (al-Tabarani)", number: "7982", url: "https://shamela.ws/book/1733/9892", note: "shorter wording, through al-Zubayr ibn Khurayq" }
+  - { collection: "al-Jami' al-Saghir wa Ziyadatuh (with al-Albani's rulings)", number: "2146", url: "https://shamela.ws/book/21659/2146", note: "al-Albani: hasan, Sahih al-Jami' 1266" }
+grading: { grade: daif, by: "Ibn Hajar (Nata'ij al-Afkar 2/302-303): gharib; its common narrator 'Ali ibn Yazid is weak by agreement. Al-Albani graded it hasan (Sahih al-Jami' 1266)" }
+notes: >-
+  The Arabic follows Ibn al-Sunni 116. Al-Tabarani's al-Kabir 7811 leaves out كُلَّهَا and has
+  فَإِنَّهُ ("for indeed"); al-Jami' al-Saghir has both كُلَّهَا and فَإِنَّهُ. Ibn al-Sunni's
+  chain also has 'Ubayd Allah ibn Zahr, whom most scholars call weak (Ibn Hajar). Al-Tabarani
+  also reports, through al-Zubayr ibn Khurayq from Abu Umamah (al-Kabir 7982), only the last part:
+  اللهُمَّ، اهْدِنِي لِصَالِحِ الْأَعْمَالِ وَالْأَخْلَاقِ، فَإِنَّهُ لَا يَهْدِي لِصَالِحِهَا إِلَّا
+  أَنْتَ، وَلَا يَصْرِفُ سَيِّئَهَا إِلَّا أَنْتَ. Al-Haythami quotes the full wording and says its
+  narrators are those of the Sahih except al-Zubayr ibn Khurayq, who is reliable; that remark
+  appears to fit this shorter route, since the full wording goes through 'Ali ibn Yazid. The
+  app cites "Sahih al-Jami' 2146"; 2146 is the number in al-Jami' al-Saghir, and al-Albani's
+  number in Sahih al-Jami' is 1266.
+tags: [forgiveness, after-salah, guidance]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Gharib. 'Ubayd Allah ibn Zahr is weak according to most, and 'Ali ibn Yazid, on whom the hadith turns, is weak by agreement.", "quote": "وشيخهما علي بن يزيد متفق على تضعيفه، ومدار هذا الحديث عليه", "work": "Nata'ij al-Afkar", "ref": "2/302-303", "url": "https://shamela.ws/book/30108/885"}
+  - {"scholar": "al-Haythami", "died": "807 AH", "era": "classical", "says": "Narrated by al-Tabarani; its narrators are those of the Sahih except al-Zubayr ibn Khurayq, who is reliable.", "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَرِجَالُهُ رِجَالُ الصَّحِيحِ غَيْرَ الزُّبَيْرِ بْنِ خُرَيْقٍ، وَهُوَ ثِقَةٌ", "work": "Majma' al-Zawa'id", "ref": "10/112, no. 16982", "url": "https://shamela.ws/book/61/3174"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "quote": "(حسن) انظر حديث رقم: ١٢٦٦ في صحيح الجامع", "work": "Sahih al-Jami' (ruling shown in al-Jami' al-Saghir wa Ziyadatuh)", "ref": "no. 1266", "url": "https://shamela.ws/book/21659/2146"}

@@ -1,0 +1,30 @@
+id: tawban-tawban
+title: On coming home to one's family from a journey
+arabic: تَوْبًا تَوْبًا، لِرَبِّنَا أَوْبًا، لَا يُغَادِرُ عَلَيْنَا حَوْبًا
+transliteration: Tawban tawba, li-Rabbina awba, la yughadiru 'alayna hawba.
+translation: >-
+  Repentance, repentance; to our Lord we return, with a repentance that leaves no sin upon us.
+instructions: Said on coming in to your family after a journey.
+context: >-
+  Ibn 'Abbas reports that when the Messenger of Allah ﷺ set out on a journey he said a
+  supplication for travel; when he set off back he said "We are returning, repenting,
+  worshipping, and praising our Lord"; and when he came in to his family he said this.
+sources:
+  - { collection: Musnad Ahmad, number: "2311", url: "https://shamela.ws/book/25794/1666" }
+  - { collection: Sahih Ibn Hibban, number: "2716", url: "https://shamela.ws/book/1729/3927" }
+  - { collection: al-Mustadrak, number: "1795", url: "https://shamela.ws/book/2266/1829" }
+  - { collection: al-Mu'jam al-Kabir (al-Tabarani), number: "11735", url: "https://shamela.ws/book/1733/13798", note: "with the order awban awban, li-rabbina tawban" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan); al-Hakim (sahih) and al-Dhahabi; al-Arna'ut (hasan)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 2311 (al-Risalah edition), which matches Sahih Ibn Hibban 2716.
+  Al-Tabarani (al-Kabir 11735) has أَوْبًا أَوْبًا، لِرَبِّنَا تَوْبًا, and al-Hakim has أَوْبًا
+  أَوْبًا إِلَى رَبِّنَا تَوْبًا. "Awb" is returning and "hawb" is sin. All routes run through
+  Simak ibn Harb from 'Ikrimah, a route the editors say has some inconsistency, so al-Arna'ut
+  and Ibn Hajar grade it hasan rather than sahih. The narration gives no number of times.
+tags: [travel]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih between the two Shaykhs' conditions (al-Bukhari relied on 'Ikrimah, Muslim on Simak).", "quote": "هَذَا حَدِيثٌ صَحِيحٌ بَيْنَ الشَّيْخَيْنِ", "work": "al-Mustadrak", "ref": "no. 1795", "url": "https://shamela.ws/book/2266/1829"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih, under what to say on entering one's house on return from a journey.", "work": "Sahih Ibn Hibban", "ref": "no. 2716", "url": "https://shamela.ws/book/1729/3927"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan (in his takhrij of al-Adhkar, as quoted by al-Arna'ut).", "quote": "حديث حسن كما قال الحافظ ابن حجر في \"تخريح الأذكار\"", "work": "Musnad Ahmad (al-Arna'ut's notes)", "ref": "no. 2311", "url": "https://shamela.ws/book/25794/1666"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan; its narrators are those of the Sahih, but Simak's narration from 'Ikrimah has some inconsistency. He notes al-Dhahabi agreed with al-Hakim.", "quote": "حديث حسن", "work": "Musnad Ahmad (his edition)", "ref": "no. 2311", "url": "https://shamela.ws/book/25794/1666"}

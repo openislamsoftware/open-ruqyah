@@ -1,0 +1,38 @@
+id: audhu-bika-min-jari-as-su
+title: Refuge from a bad neighbour, a scheming friend and a trying family
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَارِ السُّوءِ، وَمِنْ زَوْجٍ تُشَيِّبُنِي قَبْلَ الْمَشِيبِ، وَمِنْ وَلَدٍ يَكُونُ عَلَيَّ رَبًّا، وَمِنْ مَالٍ يَكُونُ عَلَيَّ عَذَابًا، وَمِنْ خَلِيلٍ مَاكِرٍ عَيْنَهُ تَرَانِي وَقَلْبُهُ يَرْعَانِي، إِنْ رَأَى حَسَنَةً دَفَنَهَا، وَإِذَا رَأَى سَيِّئَةً أَذَاعَهَا
+transliteration: Allahumma inni a'udhu bika min jaris-su', wa min zawjin tushayyibuni qablal-mashib, wa min waladin yakunu 'alayya rabba, wa min malin yakunu 'alayya 'adhaba, wa min khalilin makirin 'aynuhu tarani wa qalbuhu yar'ani, in ra'a hasanatan dafanaha, wa idha ra'a sayyi'atan adha'aha.
+translation: >-
+  O Allah, I seek refuge in You from a bad neighbour, from a spouse who turns me grey before old
+  age, from a child who becomes a master over me, from wealth that becomes a punishment for me,
+  and from a scheming friend whose eye is on me and whose heart is watching me: if he sees a good
+  deed he buries it, and if he sees a bad one he spreads it.
+context: >-
+  Al-Tabarani reports in his book al-Du'a, from Abu Hurayrah, that this was one of the Prophet's ﷺ
+  supplications. Al-Albani judged its chain good. Muhammad 'Amr 'Abd al-Latif agrees the chain is
+  good but says a narrator slipped in tracing it to the Prophet ﷺ: other reliable narrators report
+  the same words, through the same chain, as Sa'id al-Maqburi (one of the Successors) describing a
+  supplication of the Prophet Dawud (David). Ibn 'Abbas is also reported to have described a similar
+  supplication of Dawud, through a chain al-Haythami could not verify. Seeking refuge from a bad
+  neighbour on its own is authentic.
+sources:
+  - { collection: "al-Du'a (al-Tabarani)", number: "1339", url: "https://shamela.ws/book/13016/1456" }
+  - { collection: "al-Zuhd (Hannad ibn al-Sari)", number: "p. 645", url: "https://shamela.ws/book/13027/1511", note: "the same chain stopping at Sa'id al-Maqburi, as Dawud's supplication (the scheming friend only)" }
+  - { collection: "Majma' al-Zawa'id (al-Haythami)", number: "17429", url: "https://shamela.ws/book/61/3245", note: "Ibn 'Abbas's report of Dawud's supplication" }
+grading: { grade: daif, by: "Muhammad 'Amr 'Abd al-Latif: weak as the Prophet's ﷺ words (it is Sa'id al-Maqburi's report of Dawud's supplication). Al-Albani: good chain" }
+notes: >-
+  The Arabic follows al-Tabarani's al-Du'a 1339 on Shamela, except that the
+  edition has رِبًا and وَقَلْبُهُ تَرْعَانِي; this follows al-Albani's text in al-Silsilah al-Sahihah
+  3137 (رَبًّا, يَرْعَانِي). Ibn 'Abbas's version (al-Mu'jam al-Awsat 6180) has a different order:
+  wealth that is a trial, a child that is a burden, a bad wife who brings grey hair before old age,
+  and a bad neighbour whose eyes watch and whose ears listen. Ibn Abi Shaybah reports the scheming
+  neighbour part from Abu 'Abdullah al-Jadali as Dawud's supplication (al-Musannaf 31881). Seeking
+  refuge "from a bad neighbour in a settled home, for a neighbour in the desert moves on" is a
+  separate narration from Abu Hurayrah (al-Du'a 1340), and from 'Uqbah ibn 'Amir with a chain
+  'Abd al-Latif calls sahih (al-Du'a 1338).
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Haythami", "died": "807 AH", "era": "classical", "says": "Ibn 'Abbas's report of Dawud's supplication (al-Tabarani, al-Awsat) has narrators he did not know.", "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَفِيهِ مَنْ لَمْ أَعْرِفْهُمْ", "work": "Majma' al-Zawa'id", "ref": "10/183, no. 17429", "url": "https://shamela.ws/book/61/3245"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "A good chain; he would have called it sahih but for the known dispute about Ibn 'Ajlan.", "quote": "وهذا إسناد جيد، رجاله كلهم من رجال التهذيب، ولولا الخلاف المعروف في ابن عجلان؛ لقلت بصحته", "work": "al-Silsilah al-Sahihah", "ref": "no. 3137", "url": "https://shamela.ws/book/9442/5186"}
+  - {"scholar": "Muhammad 'Amr 'Abd al-Latif", "era": "contemporary", "says": "Weak. The chain is good, but joining it to Abu Hurayrah and the Prophet ﷺ is a mistake; correctly it is Sa'id al-Maqburi's saying about Dawud, as Ibn Abi Shaybah, Hannad and al-Ashajj report it. Ibn 'Abbas's route is very weak.", "quote": "وهذا إسناد جيد لكن وصله ورفعه وهم، والصحيح أنَّه من قول سعيد المقبرى رحمه الله - يحكيه عن داود عليه السلام", "work": "Tabyid al-Sahifah bi-Usul al-Ahadith al-Da'ifah", "ref": "hadith 11, 1/36-39", "url": "https://shamela.ws/book/10280/36"}

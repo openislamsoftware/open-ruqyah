@@ -1,0 +1,30 @@
+id: allahumma-bika-amsayna
+title: '"O Allah, by You we enter the evening" (evening)'
+arabic: اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ
+transliteration: Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namut, wa ilaykan-nushur.
+translation: >-
+  O Allah, by You we have entered the evening and by You we enter the morning, by You we live
+  and by You we die, and to You is the resurrection.
+instructions: Say it in the evening. The morning form is a separate entry.
+context: >-
+  Abu Hurayrah reports that the Messenger of Allah ﷺ used to teach his Companions: when one of
+  you enters the morning, let him say, "O Allah, by You we have entered the morning and by You we
+  enter the evening, by You we live and by You we die, and to You is the return"; and when he
+  enters the evening, let him say this.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3391", url: "https://shamela.ws/book/7895/5744", note: "at-Tirmidhi: hasan" }
+  - { collection: Sunan Abi Dawud, number: "5068", url: "https://shamela.ws/book/1726/6928", note: "evening form without وَبِكَ أَصْبَحْنَا" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan); al-Nawawi (sahih chains); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3391 (Bashshar's edition), where the morning form ends "wa
+  ilaykal-masir" (to You is the return) and the evening form "wa ilayka n-nushur" (to You is
+  the resurrection). In Abu Dawud 5068 both end with "wa ilayka n-nushur", and the evening form
+  there leaves out "wa bika asbahna".
+tags: [evening]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Jami' al-Tirmidhi", "ref": "no. 3391", "url": "https://shamela.ws/book/7895/5744"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated in Abu Dawud, al-Tirmidhi, Ibn Majah and others with sahih chains.", "quote": "بالأسانيد الصحيحة", "work": "al-Adhkar", "ref": "no. 208", "url": "https://shamela.ws/book/1956/75"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5068", "url": "https://shamela.ws/book/1726/6928"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sahih wa Da'if Sunan al-Tirmidhi", "ref": "no. 3391", "url": "https://shamela.ws/book/1435/5594"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5068", "url": "https://shamela.ws/book/117359/4293"}

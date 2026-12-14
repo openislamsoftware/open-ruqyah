@@ -1,0 +1,28 @@
+id: audhu-bi-wajhillahil-azim-kab
+title: '"I seek refuge in the Mighty Face of Allah" (Ka''b al-Ahbar''s words)'
+arabic: أَعُوذُ بِوَجْهِ اللَّهِ الْعَظِيمِ، الَّذِي لَيْسَ شَيْءٌ أَعْظَمَ مِنْهُ، وَبِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، وَبِأَسْمَاءِ اللَّهِ الْحُسْنَى كُلِّهَا مَا عَلِمْتُ مِنْهَا وَمَا لَمْ أَعْلَمْ، مِنْ شَرِّ مَا خَلَقَ وَبَرَأَ وَذَرَأَ
+transliteration: A'udhu bi-wajhillahil-'azim, alladhi laysa shay'un a'zama minh, wa bi-kalimatillahit-tammatil-lati la yujawizuhunna barrun wa la fajir, wa bi-asma'illahil-husna kulliha ma 'alimtu minha wa ma lam a'lam, min sharri ma khalaqa wa bara'a wa dhara'.
+translation: >-
+  I seek refuge in the Face of Allah the Mighty, than whom nothing is mightier; in the perfect
+  words of Allah, which no righteous or wicked person can pass beyond; and in all the most
+  beautiful names of Allah, those I know and those I do not know, from the evil of what He
+  created, brought into being and spread about.
+context: >-
+  These are the words of Ka'b al-Ahbar, one of the Successors and a former Jewish scholar, not
+  of the Prophet ﷺ. Al-Qa'qa' ibn Hakim reports that Ka'b said: "Were it not for words I say,
+  the Jews would have turned me into a donkey." He was asked what they were, and he said this.
+  Malik reports it in al-Muwatta', in the Book of Poetry.
+sources:
+  - { collection: "al-Muwatta' (Yahya's narration, ed. 'Abd al-Baqi)", number: "Kitab al-Shi'r 12", url: "https://shamela.ws/book/1699/2475" }
+  - { collection: "Sharh al-Zurqani 'ala al-Muwatta'", number: "4/540", url: "https://shamela.ws/book/551/3917" }
+grading: { grade: sahih, by: "Salim al-Hilali: maqtu' sahih (the words of Ka'b, sahih chain), as quoted in Sahih al-Kutub al-Tis'ah" }
+said_by: { name: "Ka'b al-Ahbar", role: successor }
+notes: >-
+  The Arabic follows the 'Abd al-Baqi edition of al-Muwatta'; al-Zurqani's text has the same
+  wording. Al-Zurqani explains "turned me into a donkey" as by their sorcery. The Prophet's ﷺ
+  own refuge "in the perfect words of Allah from the evil of what He created" is in Sahih
+  Muslim (see audhu-bi-kalimatillah).
+tags: [protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Salim ibn 'Id al-Hilali", "era": "contemporary", "says": "The words of Ka'b (maqtu'), with a sahih chain.", "quote": "مقطوع صحيح", "work": "his edition of al-Muwatta', as quoted in Sahih al-Kutub al-Tis'ah wa Zawa'iduh", "ref": "no. 7514, n. 3", "url": "https://shamela.ws/book/561/1036"}

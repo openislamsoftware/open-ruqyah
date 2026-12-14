@@ -1,0 +1,22 @@
+id: sami-a-sami-un
+title: A traveller's words before dawn
+arabic: سَمِعَ سَامِعٌ بِحَمْدِ اللهِ وَحُسْنِ بَلَائِهِ عَلَيْنَا، رَبَّنَا صَاحِبْنَا وَأَفْضِلْ عَلَيْنَا، عَائِذًا بِاللهِ مِنَ النَّارِ
+transliteration: Sami'a sami'un bi hamdillahi wa husni bala'ihi 'alayna. Rabbana sahibna wa afdil 'alayna, 'a'idhan billahi minan-nar.
+translation: >-
+  A listener has heard us praise Allah and acknowledge His good favour upon us. Our Lord, be
+  with us and be generous to us. [I say this] seeking refuge in Allah from the Fire.
+instructions: Said on a journey, in the last part of the night before dawn.
+context: >-
+  Abu Hurayrah reports that when the Prophet ﷺ was on a journey and the last part of the night
+  before dawn came, he would say this.
+sources:
+  - { collection: Sahih Muslim, number: "2718", url: "https://shamela.ws/book/711/8261" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "209", url: "https://shamela.ws/book/1956/75", note: "explains the two readings" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: >-
+  The Arabic follows Muslim 2718 (Turkish print). Al-Nawawi notes two readings: "sammi'a sami'un"
+  (let the one who hears pass on our praise), given by Qadi 'Iyad, and "sami'a sami'un" (let a
+  witness bear witness to our praise), given by al-Khattabi. The narration is about the time
+  before dawn (al-sahar) while travelling, not every morning.
+tags: [travel, morning, praise]
+review: { status: source-checked }

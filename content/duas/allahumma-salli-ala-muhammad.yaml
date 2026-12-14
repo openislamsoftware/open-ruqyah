@@ -1,0 +1,32 @@
+id: allahumma-salli-ala-muhammad
+title: Sending blessings on the Prophet ﷺ (short form)
+arabic: اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ
+transliteration: Allahumma salli 'ala Muhammad, wa 'ala ali Muhammad.
+translation: O Allah, send blessings on Muhammad and on the family of Muhammad.
+instructions: >-
+  Say it often, and before you ask Allah for what you need: praise Allah, send blessings on the
+  Prophet ﷺ, then make your supplication.
+context: >-
+  Zayd ibn Kharijah reports that he asked the Messenger of Allah ﷺ how to send blessings on
+  him, and he said, "Send blessings on me, strive in supplication, and say: O Allah, send
+  blessings on Muhammad and on the family of Muhammad." Fadalah ibn 'Ubayd reports that the
+  Prophet ﷺ heard a man supplicate in his prayer without sending blessings on him and said,
+  "This man has rushed." He then taught that one should begin by praising Allah, then send
+  blessings on the Prophet ﷺ, then ask for whatever one wishes.
+sources:
+  - { collection: "Sunan al-Nasa'i", number: "1292", url: "https://shamela.ws/book/829/2078" }
+  - { collection: "Sunan al-Nasa'i (al-Risalah ed.)", number: "1292", url: "https://shamela.ws/book/1339/1040", note: "editors: isnad sahih" }
+  - { collection: Sahih al-Bukhari, number: "3370", url: "https://shamela.ws/book/1681/5232", note: "the full salawat taught by the Prophet ﷺ, which opens with these words" }
+  - { collection: "Jami' at-Tirmidhi", number: "3477", url: "https://shamela.ws/book/7895/5892", note: "praise Allah, then send blessings, then ask; at-Tirmidhi: hasan sahih" }
+grading: { grade: sahih, by: "al-Nasa'i 1292, isnad sahih (al-Albani; editors of the al-Risalah edition); the fuller wording is in al-Bukhari 3370" }
+notes: >-
+  The Arabic follows al-Nasa'i 1292 (Egyptian print). The fuller wording in al-Bukhari 3370
+  continues "kama sallayta 'ala Ibrahima wa 'ala ali Ibrahim, innaka Hamidun Majid", followed by
+  the same request for blessing (baraka). Other narrations of Zayd ibn Kharijah's hadith
+  (Musnad Ahmad) include the request for baraka as well.
+tags: [salawat, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih: the hadith of Fadalah on praising Allah and sending blessings on the Prophet ﷺ before supplicating.", "quote": "هذا حديث حسن صحيح", "work": "Jami' al-Tirmidhi", "ref": "no. 3477", "url": "https://shamela.ws/book/7895/5892"}
+  - {"scholar": "Editors of the al-Risalah edition of Sunan al-Nasa'i", "era": "contemporary", "says": "Isnad sahih (al-Nasa'i 1292). They cite al-Daraqutni (al-'Ilal 4/202) that this chain, through Khalid ibn Salamah from Zayd ibn Kharijah, is the correct one.", "quote": "إسناده صحيح", "work": "Sunan al-Nasa'i (al-Risalah ed.)", "ref": "no. 1292", "url": "https://shamela.ws/book/1339/1040"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih (the longer wording of Zayd ibn Kharijah's hadith, with the request for baraka).", "work": "Sahih al-Jami'", "ref": "no. 3783", "url": "https://shamela.ws/book/10757/640"}

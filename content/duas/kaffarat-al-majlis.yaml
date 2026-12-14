@@ -1,0 +1,28 @@
+id: kaffarat-al-majlis
+title: Expiation for a gathering
+arabic: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ
+transliteration: Subhanakallahumma wa bihamdik, ashhadu an la ilaha illa ant, astaghfiruka wa atubu ilayk.
+translation: >-
+  Glory be to You, O Allah, and praise be to You. I bear witness that there is no god but You. I
+  ask Your forgiveness and I turn to You in repentance.
+instructions: Say it before getting up from a gathering.
+context: >-
+  Abu Barzah al-Aslami reports that towards the end of his life, when the Prophet ﷺ wanted to get
+  up from a gathering, he would say this. A man said: "You say something you did not use to say."
+  He said: "It is an expiation for what happens in the gathering." Abu Hurayrah reports that the
+  Prophet ﷺ said whoever sits in a gathering with much idle talk and says this before getting up is
+  forgiven what happened in that gathering.
+sources:
+  - { collection: Sunan Abi Dawud, number: "4859", url: "https://shamela.ws/book/1726/6641" }
+  - { collection: "Sunan Abi Dawud (al-Arna'ut edition)", number: "4859", url: "https://shamela.ws/book/117359/4112" }
+  - { collection: "Jami' at-Tirmidhi", number: "3433", url: "https://shamela.ws/book/7895/5814", note: "from Abu Hurayrah; at-Tirmidhi: hasan sahih gharib" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan sahih gharib, Abu Hurayrah's narration); al-Arna'ut (isnad sahih); al-Albani (hasan sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 4859 (Muhyi al-Din 'Abd al-Hamid's edition); at-Tirmidhi 3433 has
+  the same words. At-Tirmidhi notes that the subject is also narrated from Abu Barzah and 'A'ishah.
+tags: [forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib (Abu Hurayrah's narration).", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3433", "url": "https://shamela.ws/book/7895/5814"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 4859", "url": "https://shamela.ws/book/1726/6641"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 4859", "url": "https://shamela.ws/book/117359/4113"}

@@ -1,0 +1,32 @@
+id: kalimat-al-karb-ali
+title: Words for distress taught to 'Ali
+arabic: لَا إِلَهَ إِلا اللهُ الْكَرِيمُ الْحَلِيمُ، سُبْحَانَهُ، وَتَبَارَكَ اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+transliteration: >-
+  La ilaha illallahul-Karimul-Halim, subhanahu, wa tabarakallahu Rabbul-'arshil-'azim,
+  wal-hamdu lillahi Rabbil-'alamin.
+translation: >-
+  There is no god but Allah, the Generous, the Forbearing. Glory be to Him, and blessed is
+  Allah, Lord of the Mighty Throne. All praise is for Allah, Lord of the worlds.
+instructions: Said when distress or hardship comes upon you.
+context: >-
+  'Ali ibn Abi Talib said the Messenger of Allah ﷺ taught him these words and told him to say
+  them if distress or hardship came upon him.
+sources:
+  - { collection: Musnad Ahmad, number: "726", url: "https://shamela.ws/book/25794/666" }
+  - { collection: Sahih Ibn Hibban, number: "865", url: "https://shamela.ws/book/1729/1321" }
+  - { collection: al-Mustadrak, number: "1873-1874", url: "https://shamela.ws/book/2266/1906" }
+grading: { grade: sahih, by: "al-Hakim (sahih on Muslim's condition); Ibn Hibban; Ahmad Shakir and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Musnad Ahmad 726 (al-Risalah edition). Ibn Hibban 865 has the same words
+  with الْحَلِيمُ الْكَرِيمُ in the reverse order, and al-Hakim's narrations have سُبْحَانَ اللهِ
+  or سُبْحَانَهُ وَتَعَالَى. In al-Hakim 1874, 'Abd Allah ibn Ja'far, the narrator from 'Ali,
+  used to prompt the dying with these words and blow them over the feverish. A different
+  supplication for distress, from Ibn 'Abbas, is in al-Bukhari (6345) and Muslim (2730).
+  The narration gives no number of times.
+tags: [distress, praise]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the condition of Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ", "work": "al-Mustadrak", "ref": "no. 1873", "url": "https://shamela.ws/book/2266/1906"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih, for one struck by hardship or distress.", "work": "Sahih Ibn Hibban", "ref": "no. 865", "url": "https://shamela.ws/book/1729/1321"}
+  - {"scholar": "Ahmad Muhammad Shakir", "died": "1377 AH", "era": "contemporary", "says": "Isnad sahih.", "quote": "إسناده صحيح", "work": "Musnad Ahmad (his edition)", "ref": "no. 726", "url": "https://shamela.ws/book/98139/483"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih; this chain is hasan because of Muhammad ibn 'Ajlan, who is followed by others. He notes al-Dhahabi agreed with al-Hakim.", "quote": "حديث صحيح، وهذا إسناد حسن", "work": "Musnad Ahmad (his edition)", "ref": "no. 726", "url": "https://shamela.ws/book/25794/666"}

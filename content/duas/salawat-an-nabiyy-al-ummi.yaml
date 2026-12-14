@@ -1,0 +1,40 @@
+id: salawat-an-nabiyy-al-ummi
+title: Blessings on the Prophet ﷺ, "the unlettered Prophet"
+arabic: >-
+  اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ، وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى
+  إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ، وَعَلَى آلِ مُحَمَّدٍ
+  كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ
+transliteration: >-
+  Allahumma salli 'ala Muhammadin an-nabiyyil-ummiyy, wa 'ala ali Muhammad, kama sallayta 'ala
+  Ibrahima wa 'ala ali Ibrahim, wa barik 'ala Muhammadin an-nabiyyil-ummiyy, wa 'ala ali
+  Muhammad, kama barakta 'ala Ibrahima wa 'ala ali Ibrahim, innaka Hamidun Majid.
+translation: >-
+  O Allah, send Your blessings on Muhammad, the unlettered Prophet, and on the family of
+  Muhammad, as You sent blessings on Ibrahim and the family of Ibrahim; and bless Muhammad, the
+  unlettered Prophet, and the family of Muhammad, as You blessed Ibrahim and the family of
+  Ibrahim. You are Praiseworthy, Glorious.
+instructions: In the prayer, after the tashahhud, or whenever sending blessings on the Prophet ﷺ.
+context: >-
+  Abu Mas'ud 'Uqbah ibn 'Amr reports that a man sat before the Prophet ﷺ and said: we know how
+  to greet you, so how should we send blessings on you when we pray? The Prophet ﷺ was silent
+  until they wished the man had not asked, then said: when you send blessings on me, say this.
+sources:
+  - { collection: "al-Mustadrak", number: "988", url: "https://shamela.ws/book/2266/982" }
+  - { collection: "Sahih Ibn Hibban", number: "1959", url: "https://shamela.ws/book/1729/3015" }
+  - { collection: Sunan Abi Dawud, number: "981", url: "https://shamela.ws/book/1726/1314", note: "gives only the opening words and refers to the preceding hadith for the rest" }
+grading: { grade: hasan, by: "al-Hakim and al-Dhahabi (sahih); al-Daraqutni (hasan); al-Albani and al-Arna'ut (hasan)" }
+notes: >-
+  The Arabic follows al-Mustadrak 988, and Ibn Hibban 1959 has the same wording. Abu Dawud 981
+  quotes only "Allahumma salli 'ala Muhammadin an-nabiyyil-ummiyy wa 'ala ali Muhammad" and
+  refers back to the previous narration. The same Companion's narration in Sahih Muslim (405)
+  does not have "the unlettered Prophet"; the extra words come through Muhammad ibn Ishaq, who
+  states that he heard it directly.
+tags: [salawat, salah]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Sahih on the condition of Muslim.", "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ مُسْلِمٍ وَلَمْ يُخَرِّجَاهُ", "work": "al-Mustadrak", "ref": "no. 988", "url": "https://shamela.ws/book/2266/982"}
+  - {"scholar": "al-Dhahabi", "died": "748 AH", "era": "classical", "says": "Agrees: on the condition of Muslim.", "quote": "على شرط مسلم", "work": "al-Talkhis", "ref": "no. 988", "url": "https://shamela.ws/book/2266/982"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih (from Ibn Khuzaymah, who also includes it in his Sahih).", "work": "Sahih Ibn Hibban", "ref": "no. 1959", "url": "https://shamela.ws/book/1729/3015"}
+  - {"scholar": "al-Daraqutni", "died": "385 AH", "era": "classical", "says": "A hasan, connected chain (quoted by the editor of Sahih Ibn Hibban).", "quote": "هذا إسناد حسن متصل", "work": "Sunan al-Daraqutni", "ref": "1/354-355", "url": "https://shamela.ws/book/1729/3015"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 981", "url": "https://shamela.ws/book/1726/1314"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan chain because of Muhammad ibn Ishaq, who states he heard it directly.", "quote": "إسناده حسن من أجل محمد بن إسحاق، وقد صرح بالتحديث", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 981", "url": "https://shamela.ws/book/117359/848"}

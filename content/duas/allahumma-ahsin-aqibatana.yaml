@@ -1,0 +1,31 @@
+id: allahumma-ahsin-aqibatana
+title: Asking for a good outcome in every matter
+arabic: اللهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا، وَعَذَابِ الْآخِرَةِ
+transliteration: Allahumma ahsin 'aqibatana fil-umuri kulliha, wa ajirna min khizyid-dunya wa 'adhabil-akhirah.
+translation: >-
+  O Allah, make the outcome of all our affairs good, and protect us from disgrace in this world and
+  punishment in the Hereafter.
+context: >-
+  Busr ibn Artah reports that he heard the Prophet ﷺ supplicate with these words. Ahmad, Ibn
+  Hibban and al-Tabarani report it. Scholars differ on it: Ibn Hibban included it in his Sahih
+  and al-Haythami called Ahmad's narrators reliable, while al-Albani graded it weak, because one
+  narrator, Ayyub ibn Maysarah, is little known, and whether Busr was a Companion is disputed.
+sources:
+  - { collection: Musnad Ahmad, number: "17628", url: "https://shamela.ws/book/25794/14125" }
+  - { collection: Sahih Ibn Hibban, number: "949", url: "https://shamela.ws/book/1729/1404" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "6508", url: "https://shamela.ws/book/2266/7145", note: "another route, through Yazid the client of Busr" }
+grading: { grade: daif, by: "al-Albani: weak. Ibn Hibban, al-Haythami and Nasr al-Maqdisi accepted it; the Musnad editors did not authenticate it" }
+notes: >-
+  The Arabic follows Musnad Ahmad 17628 (al-Risalah edition). In Ibn Hibban one route reads
+  عَافِيَتَنَا ("our well-being") and the other عَاقِبَتَنَا. One of al-Tabarani's narrations adds:
+  "Whoever makes this his supplication dies before trial befalls him" (al-Haythami, Majma'
+  17390).
+tags: [asking, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 949", "url": "https://shamela.ws/book/1729/1404"}
+  - {"scholar": "Nasr al-Maqdisi", "died": "490 AH", "era": "classical", "says": "Hasan gharib; only Muhammad ibn Ayyub narrates it (quoted by al-Albani).", "quote": "هذا حديث حسن غريب، تفرد به محمد بن أيوب", "work": "al-Arba'in", "ref": "no. 23", "url": "https://shamela.ws/book/12762/3946"}
+  - {"scholar": "al-Haythami", "died": "807 AH", "era": "classical", "says": "Ahmad's narrators, and those of one of al-Tabarani's chains, are reliable.", "quote": "وَرِجَالُ أَحْمَدَ وَأَحَدُ أَسَانِيدِ الطَّبَرَانِيِّ ثِقَاتٌ", "work": "Majma' al-Zawa'id", "ref": "10/178, no. 17390", "url": "https://shamela.ws/book/61/3240"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak: Ayyub ibn Maysarah is unknown and criticised, the supporting route has a narrator he did not know, and Busr's companionship is disputed.", "quote": "فهو مجهول مغموز", "work": "al-Silsilah al-Da'ifah", "ref": "no. 2907", "url": "https://shamela.ws/book/12762/3946"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak.", "quote": "(ضعيف)", "work": "Da'if al-Jami' al-Saghir", "ref": "no. 1169", "url": "https://shamela.ws/book/1663/1170"}
+  - {"scholar": "Shu'ayb al-Arna'ut and the Musnad editors", "died": "1438 AH", "era": "contemporary", "says": "Gives no grading: the narrators are reliable except Ayyub ibn Maysarah (two people narrate from him and Ibn Hibban lists him as reliable), and Busr's companionship is disputed.", "quote": "رجاله موثقون غير أيوب بن ميسرة", "work": "Musnad Ahmad (their edition)", "ref": "no. 17628", "url": "https://shamela.ws/book/25794/14125"}

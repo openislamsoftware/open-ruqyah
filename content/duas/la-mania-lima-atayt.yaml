@@ -1,0 +1,27 @@
+id: la-mania-lima-atayt
+title: '"None can withhold what You give", after every obligatory prayer'
+arabic: >-
+  لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ
+  شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ
+  ذَا الْجَدِّ مِنْكَ الْجَدُّ
+transliteration: >-
+  La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli shay'in
+  qadir. Allahumma la mani'a lima a'tayt, wa la mu'tiya lima mana't, wa la yanfa'u dhal-jaddi
+  minkal-jadd.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him belongs
+  all praise, and He has power over all things. O Allah, none can withhold what You give and none
+  can give what You withhold, and a person's wealth and standing are of no use to him against You.
+instructions: Say it after every obligatory prayer.
+context: >-
+  Warrad, the scribe of al-Mughirah ibn Shu'bah, reports that al-Mughirah dictated to him a letter
+  to Mu'awiyah saying that the Prophet ﷺ used to say this at the end of every obligatory prayer.
+sources:
+  - { collection: Sahih al-Bukhari, number: "844", url: "https://shamela.ws/book/1681/1385" }
+  - { collection: Sahih al-Bukhari, number: "6330", url: "https://shamela.ws/book/1681/9492", note: "\"after every prayer, when he gave the salam\"" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: >-
+  The Arabic follows al-Bukhari 844 in the Sultaniyya print. At the end of that narration al-Hasan
+  al-Basri explains al-jadd as wealth.
+tags: [after-salah, praise]
+review: { status: source-checked }

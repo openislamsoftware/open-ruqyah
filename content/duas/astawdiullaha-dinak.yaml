@@ -1,0 +1,26 @@
+id: astawdiullaha-dinak
+title: Bidding farewell to a traveller
+arabic: أَسْتَوْدِعُ اللهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ
+transliteration: Astawdi'ullaha dinaka wa amanataka wa khawatima 'amalik.
+translation: I entrust to Allah your religion, what you have been entrusted with, and the final outcomes of your deeds.
+instructions: Said to someone setting out on a journey, when you bid them farewell.
+context: >-
+  Salim reports that when a man wanted to travel, Ibn 'Umar would say to him, "Come close so
+  that I can bid you farewell as the Messenger of Allah ﷺ used to bid us farewell," and then
+  he would say this.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3443", url: "https://shamela.ws/book/7895/5832", note: "at-Tirmidhi: hasan sahih gharib" }
+grading: { grade: hasan-sahih, by: "at-Tirmidhi (hasan sahih gharib); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows at-Tirmidhi 3443 (Bashshar's edition). Al-Nawawi quotes the same wording
+  in al-Adhkar and also cites Ibn 'Umar's narration in Abu Dawud, and that of 'Abd Allah ibn
+  Yazid al-Khatmi with the plural (دِينَكُمْ وَأَمَانَتَكُمْ وَخَوَاتِيمَ أَعْمَالِكُمْ) for
+  bidding farewell to an army. Al-Khattabi explains "amanah" here as the traveller's family,
+  those he leaves behind and his property held by others. The narration gives no number of
+  times.
+tags: [travel]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan sahih gharib by this route.", "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3443", "url": "https://shamela.ws/book/7895/5832"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Cites it as the Sunnah for the one bidding farewell, quoting al-Tirmidhi's verdict.", "quote": "والسنَّة أن يقول له مَن يودّعه", "work": "al-Adhkar", "ref": "nos. 611-614", "url": "https://shamela.ws/book/1956/216"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3443", "url": "https://shamela.ws/book/1435/5678"}

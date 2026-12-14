@@ -1,0 +1,31 @@
+id: bismillah-wadatu-janbi-ighfir-dhanbi
+title: '"In the name of Allah I lie down; O Allah, forgive my sin"'
+arabic: بِسْمِ اللَّهِ وَضَعْتُ جَنْبِي، اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَأَخْسِئْ شَيْطَانِي، وَفُكَّ رِهَانِي، وَاجْعَلْنِي فِي النَّدِيِّ الْأَعْلَى
+transliteration: >-
+  Bismillahi wada'tu janbi. Allahummaghfir li dhanbi, wa akhsi' shaytani, wa fukka rihani,
+  waj'alni fin-nadiyyil-a'la.
+translation: >-
+  In the name of Allah I lay down my side. O Allah, forgive me my sin, drive away my devil, free
+  me from what I am held for, and place me in the highest assembly.
+instructions: When you lie down at night.
+context: >-
+  Abu al-Azhar al-Anmari (also called Abu Zuhayr) reports that when the Messenger of Allah ﷺ lay
+  down in his bed at night he would say this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5054", url: "https://shamela.ws/book/1726/6911" }
+  - { collection: "al-Mustadrak (al-Hakim)", number: "1982", url: "https://shamela.ws/book/2266/2025", note: "adds وَثَقِّلْ مِيزَانِي; Dar al-Kutub al-'Ilmiyyah numbering" }
+grading: { grade: sahih, by: "al-Nawawi and Ibn Hajar (hasan); al-Hakim (sahih isnad), with al-Dhahabi; al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 5054 (Muhyi al-Din 'Abd al-Hamid's edition). Al-Arna'ut's edition
+  reads "wakhsa' shaytani". Al-Hakim's wording begins "Allahummaghfir li" without "bismillahi
+  wada'tu janbi" and adds "wa thaqqil mizani" (make my scale heavy); in one of his reports the
+  end is "fil-mala'il-a'la" (in the highest company). The "highest assembly" is explained as the
+  gathering of the angels; "what I am held for" refers to the soul held in pledge for its deeds.
+tags: [sleep, forgiveness, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Hakim al-Naysaburi", "died": "405 AH", "era": "classical", "says": "Its chain is sahih.", "quote": "هذا حديث صحيح الإسناد", "work": "al-Mustadrak", "ref": "no. 1982", "url": "https://shamela.ws/book/2266/2025"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Narrated in Sunan Abi Dawud with a hasan chain.", "quote": "وروينا بالإِسناد الحسن في سنن أبي داود", "work": "al-Adhkar", "ref": "no. 263", "url": "https://shamela.ws/book/1956/89"}
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "3/60", "url": "https://shamela.ws/book/30108/1109"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5054", "url": "https://shamela.ws/book/1726/6911"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih; this chain is good. He notes that al-Hakim graded its chain sahih and al-Dhahabi agreed.", "quote": "حديث صحيح، وهذا إسناد جيد", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5054", "url": "https://shamela.ws/book/117359/4283"}

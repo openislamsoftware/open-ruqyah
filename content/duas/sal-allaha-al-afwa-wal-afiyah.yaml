@@ -1,0 +1,37 @@
+id: sal-allaha-al-afwa-wal-afiyah
+title: '"Ask Allah for pardon and well-being": the best supplication (Anas''s report)'
+arabic: سَلِ اللَّهَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ
+transliteration: Salillahal-'afwa wal-'afiyata fid-dunya wal-akhirah.
+translation: Ask Allah for pardon and well-being in this world and the Hereafter.
+instructions: >-
+  This is the Prophet's ﷺ instruction, not the words of a supplication: ask Allah for pardon and
+  well-being in your own words. An authentic wording to use is "Allahumma inni as'alukal-mu'afata
+  fid-dunya wal-akhirah" (Abu Hurayrah's narration, in this app).
+context: >-
+  Anas ibn Malik reports that a man came to the Prophet ﷺ and asked, "Messenger of Allah, which
+  supplication is best?" He said: "Ask Allah for pardon and well-being in this world and the
+  Hereafter." The man came the next day and asked again, and he gave the same answer, adding: "If
+  you are given well-being in this world and the Hereafter, you have succeeded." Every chain of
+  this report goes through Salamah ibn Wardan, whom the graders below call weak. The same teaching
+  is authentic through Abu Hurayrah and other Companions.
+sources:
+  - { collection: "al-Adab al-Mufrad (al-Bukhari)", number: "637", url: "https://shamela.ws/book/12991/935", note: "same chain as no. 635: Abu Nu'aym, from Salamah, from Anas" }
+  - { collection: "Jami' at-Tirmidhi", number: "3512", url: "https://shamela.ws/book/1435/5792", note: "at-Tirmidhi: hasan gharib; al-Albani: da'if" }
+  - { collection: Sunan Ibn Majah, number: "3848", url: "https://shamela.ws/book/1198/5315", note: "al-Albani: da'if" }
+grading: { grade: daif, by: "al-Albani (Sunan at-Tirmidhi 3512 and Ibn Majah 3848): da'if, because of Salamah ibn Wardan. At-Tirmidhi called it hasan gharib, and al-Albani graded the al-Adab al-Mufrad text sahih through its supporting reports" }
+notes: >-
+  The Arabic follows al-Adab al-Mufrad 637 (Muhammad Fu'ad 'Abd al-Baqi's edition); Ibn Majah 3848
+  has the same words with سَلْ رَبَّكَ ("ask your Lord"). At-Tirmidhi 3512 reads سَلْ رَبَّكَ
+  الْعَافِيَةَ وَالْمُعَافَاةَ فِي الدُّنْيَا وَالْآخِرَةِ ("well-being and safety"), and the man
+  comes on three days. Al-Albani's sahih verdict in al-Adab al-Mufrad refers to al-Silsilah
+  al-Sahihah 1523, where the Prophet ﷺ tells his uncle al-'Abbas to ask often for well-being, and
+  he mentions Anas's report as a similar narration. The authentic supplication for well-being in
+  this world and the Hereafter is in the entry "Asking for well-being in this world and the next"
+  (Ibn Majah 3851).
+tags: [wellbeing]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib by this route; known only through Salamah ibn Wardan.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ، إِنَّمَا نَعْرِفُهُ مِنْ حَدِيثِ سَلَمَةَ بْنِ وَرْدَانَ", "work": "Jami' al-Tirmidhi", "ref": "no. 3512", "url": "https://shamela.ws/book/7895/5954"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Da'if.", "quote": "ضعيف", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3512", "url": "https://shamela.ws/book/1435/5792"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Da'if.", "quote": "ضعيف", "work": "Sunan Ibn Majah (with his rulings)", "ref": "no. 3848", "url": "https://shamela.ws/book/1198/5315"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih, referring to al-Silsilah al-Sahihah 1523 (the text is supported by other reports). On no. 635, from the same chain, he notes that Salamah ibn Wardan is weak.", "quote": "صحيح - «الصحيحة» (١٥٢٣)", "work": "al-Adab al-Mufrad (al-Zuhayri's edition, with al-Albani's rulings)", "ref": "no. 637", "url": "https://shamela.ws/book/9647/326"}

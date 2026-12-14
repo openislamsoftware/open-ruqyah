@@ -1,0 +1,37 @@
+id: janazah-fi-dhimmatik
+title: '"O Allah, so-and-so is under Your protection" (funeral prayer)'
+arabic: اللَّهُمَّ إِنَّ فُلَانَ بْنَ فُلَانٍ فِي ذِمَّتِكَ وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَمْدِ، اللَّهُمَّ فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ
+transliteration: >-
+  Allahumma inna fulanabna fulanin fi dhimmatika wa habli jiwarik, fa qihi min fitnatil-qabri
+  wa 'adhabin-nar, wa anta ahlul-wafa'i wal-hamd. Allahumma faghfir lahu warhamh, innaka
+  antal-Ghafurur-Rahim.
+translation: >-
+  O Allah, so-and-so, son of so-and-so, is under Your protection and in the bond of Your
+  safekeeping, so protect him from the trial of the grave and the punishment of the Fire. You
+  are the One who keeps faith and is worthy of praise. O Allah, forgive him and have mercy on
+  him; You are the Forgiving, the Merciful.
+instructions: >-
+  In the funeral prayer. Say the deceased person's name and his
+  father's name in place of "fulanabna fulan".
+context: >-
+  Wathilah ibn al-Asqa' reports that the Prophet ﷺ led them in the funeral prayer over a
+  Muslim man, and he heard him say this.
+sources:
+  - { collection: Sunan Abi Dawud, number: "3202", url: "https://shamela.ws/book/1726/4413" }
+  - { collection: Sunan Abi Dawud (al-Arna'ut edition), number: "3202", url: "https://shamela.ws/book/117359/2695" }
+  - { collection: Sahih Ibn Hibban, number: "3074", url: "https://shamela.ws/book/1729/4474" }
+  - { collection: Sunan Ibn Majah, number: "1499", note: "cited by al-Arna'ut" }
+grading: { grade: sahih, by: "Ibn Hibban (in his Sahih); al-Albani (sahih); al-Arna'ut (sahih isnad)" }
+notes: >-
+  The Arabic is the fuller wording of 'Abd al-Rahman ibn Ibrahim in Abu Dawud 3202, as given
+  in al-Arna'ut's edition and vocalised as in Muhyi al-Din's print. The shorter wording ends
+  at "fa qihi fitnatal-qabr". Ibn Hibban 3074 has "fa a'idh-hu" (give him refuge) and "ahlul-
+  wafa'i wal-haqq" (keeps faith and is true). For a woman: "inna fulanata binta fulanin fi
+  dhimmatiki..." with the pronouns changed to "-ha".
+tags: [deceased]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 3074", "url": "https://shamela.ws/book/1729/4474"}
+  - {"scholar": "al-Nawawi", "died": "676 AH", "era": "classical", "says": "Lists it among the funeral supplications narrated by Abu Dawud and Ibn Majah.", "work": "al-Adhkar", "ref": "no. 462", "url": "https://shamela.ws/book/1956/156"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 3202", "url": "https://shamela.ws/book/1726/4413"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad sahih; al-Walid ibn Muslim states hearing at every level in Ibn Majah's chain.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 3202", "url": "https://shamela.ws/book/117359/2695"}

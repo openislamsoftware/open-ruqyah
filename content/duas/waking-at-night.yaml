@@ -1,0 +1,36 @@
+id: waking-at-night
+title: On waking in the night
+parts:
+  - arabic: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلهِ، وَسُبْحَانَ اللهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ
+    transliteration: >-
+      La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa 'ala kulli
+      shay'in qadir. Alhamdu lillah, wa subhanallah, wa la ilaha illallah, wallahu akbar, wa la
+      hawla wa la quwwata illa billah.
+    translation: >-
+      There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+      belongs all praise, and He has power over all things. All praise is for Allah, glory be to
+      Allah, there is no god but Allah, Allah is the Greatest, and there is no power and no
+      strength except by Allah.
+  - arabic: اللَّهُمَّ اغْفِرْ لِي
+    transliteration: Allahummaghfir li.
+    translation: O Allah, forgive me.
+translation: >-
+  There is no god but Allah alone, with no partner. To Him belongs the dominion and to Him
+  belongs all praise, and He has power over all things. All praise is for Allah, glory be to
+  Allah, there is no god but Allah, Allah is the Greatest, and there is no power and no strength
+  except by Allah. Then: O Allah, forgive me (or ask for anything else).
+instructions: >-
+  When you wake up in the night, say the first part, then "O Allah, forgive me" or any other
+  supplication. If you then make wudu and pray, your prayer is accepted.
+context: >-
+  'Ubadah ibn al-Samit reports that the Prophet ﷺ said: whoever wakes in the night and says this,
+  then says "O Allah, forgive me", or makes a supplication, it is answered; and if he makes wudu
+  and prays, his prayer is accepted.
+sources:
+  - { collection: Sahih al-Bukhari, number: "1154", url: "https://shamela.ws/book/1681/1873" }
+grading: { grade: sahih, by: "al-Bukhari (in his Sahih)" }
+notes: >-
+  The Arabic follows al-Bukhari 1154 (Sultaniyya print). Some later books add "al-'Aliyyil-
+  'Azim" after "illa billah"; those words are not in al-Bukhari's wording.
+tags: [waking, forgiveness, praise]
+review: { status: source-checked }

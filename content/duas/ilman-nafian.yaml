@@ -1,0 +1,27 @@
+id: ilman-nafian
+title: Asking for beneficial knowledge after Fajr
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا
+transliteration: Allahumma inni as'aluka 'ilman nafi'a, wa rizqan tayyiba, wa 'amalan mutaqabbala.
+translation: O Allah, I ask You for knowledge that benefits, provision that is good and pure, and deeds that are accepted.
+instructions: After the Fajr prayer, when you give the salam.
+context: >-
+  Umm Salamah reports that when the Prophet ﷺ prayed the dawn prayer, he would say this as he
+  gave the salam.
+sources:
+  - { collection: Sunan Ibn Majah, number: "925", url: "https://shamela.ws/book/1198/1189" }
+  - { collection: Sunan Ibn Majah (al-Arna'ut ed.), number: "925", url: "https://shamela.ws/book/98138/655" }
+grading: { grade: hasan, by: "Ibn Hajar (hasan, Nata'ij al-Afkar 2/330); al-Albani (sahih)" }
+notes: >-
+  The Arabic follows Ibn Majah 925 (Muhammad Fu'ad 'Abd al-Baqi's edition), which matches
+  al-Arna'ut's edition. Ibn Hajar notes that some narrators have "salihan" (righteous) in
+  place of "mutaqabbalan", and that Ibn Majah's wording has a doubt between "when he prayed"
+  and "when he gave the salam". The narrator from Umm Salamah is not named, which is why
+  al-Busiri and al-Arna'ut call the chain weak; Ibn Hajar grades the hadith hasan and al-Albani
+  sahih. The narration gives no number of times.
+tags: [after-salah, morning]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن", "work": "Nata'ij al-Afkar", "ref": "2/330", "url": "https://shamela.ws/book/30108/916"}
+  - {"scholar": "al-Busiri", "died": "840 AH", "era": "classical", "says": "Its narrators are trustworthy except the client of Umm Salamah, who is not known (quoted in 'Abd al-Baqi's notes).", "quote": "رجال إسناده ثقات. خلا مولى أم سلمة", "work": "Misbah al-Zujajah", "ref": "on Ibn Majah 925", "url": "https://shamela.ws/book/1198/1189"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "quote": "صحيح", "work": "Sunan Ibn Majah (with his rulings)", "ref": "no. 925", "url": "https://shamela.ws/book/1198/1189"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Isnad weak, because the client of Umm Salamah is not named.", "quote": "إسناده ضعيف لإبهام مولى أم سلمة", "work": "Sunan Ibn Majah (his edition)", "ref": "no. 925", "url": "https://shamela.ws/book/98138/655"}

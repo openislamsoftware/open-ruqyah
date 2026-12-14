@@ -1,0 +1,32 @@
+id: ismullah-al-azam-al-ahad-as-samad
+title: Asking by Allah's greatest name ("al-Ahad, al-Samad")
+arabic: >-
+  اللَّهُمَّ إِنِّي أَسْأَلُكَ أَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ، لَا إِلَهَ إِلَّا أَنْتَ، الْأَحَدُ
+  الصَّمَدُ الَّذِي لَمْ يَلِدْ، وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ
+transliteration: >-
+  Allahumma inni as'aluka anni ashhadu annaka antallah, la ilaha illa ant, al-Ahadus-Samad,
+  alladhi lam yalid wa lam yulad wa lam yakun lahu kufuwan ahad.
+translation: >-
+  O Allah, I ask You, as I bear witness that You are Allah, there is no god but You, the One,
+  the Self-Sufficient, who has not begotten and was not begotten, and to whom no one is equal.
+instructions: Then ask Allah for what you need.
+context: >-
+  Buraydah reports that the Messenger of Allah ﷺ heard a man saying this and said: "You have
+  asked Allah by the name by which, when He is asked, He gives, and when He is called, He
+  answers." In another narration: "He has asked Allah by His greatest name."
+sources:
+  - { collection: Sunan Abi Dawud, number: "1493", url: "https://shamela.ws/book/1726/2007" }
+  - { collection: "Jami' at-Tirmidhi", number: "3475", url: "https://shamela.ws/book/7895/5889", note: "at-Tirmidhi: hasan gharib" }
+  - { collection: "Sahih Ibn Hibban", number: "891", url: "https://shamela.ws/book/1729/1347" }
+grading: { grade: sahih, by: "at-Tirmidhi (hasan gharib); Ibn Hibban (in his Sahih); al-Albani and al-Arna'ut (sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 1493 (Muhyi al-Din 'Abd al-Hamid's edition) and matches the
+  al-Arna'ut edition. At-Tirmidhi's wording begins "as'aluka bi-anni ashhadu"; Ibn Hibban's has
+  "bi-anni ushhiduka annaka la ilaha illa ant".
+tags: [praise, asking]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Hasan gharib.", "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ", "work": "Jami' al-Tirmidhi", "ref": "no. 3475", "url": "https://shamela.ws/book/7895/5889"}
+  - {"scholar": "Ibn Hibban", "died": "354 AH", "era": "classical", "says": "Includes it in his Sahih.", "work": "Sahih Ibn Hibban", "ref": "no. 891", "url": "https://shamela.ws/book/1729/1347"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Sahih.", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 1493", "url": "https://shamela.ws/book/1726/2007"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Sahih chain.", "quote": "إسناده صحيح", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 1493", "url": "https://shamela.ws/book/117359/1233"}

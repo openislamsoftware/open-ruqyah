@@ -1,0 +1,35 @@
+id: audhu-min-diq-ad-dunya
+title: Refuge from the constriction of this world and of the Day of Resurrection
+arabic: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ ضِيقِ الدُّنْيَا، وَضِيقِ يَوْمِ الْقِيَامَةِ
+transliteration: Allahumma inni a'udhu bika min diqid-dunya, wa diqi yawmil-qiyamah.
+translation: >-
+  O Allah, I seek refuge in You from the constriction of this world and the constriction of the
+  Day of Resurrection.
+instructions: >-
+  When you wake in the night, before starting the prayer: "Allahu akbar" ten times, "al-hamdu
+  lillah" ten times, "subhanallahi wa bihamdih" ten times, "subhanal-malikil-quddus" ten times,
+  "astaghfirullah" ten times and "la ilaha illallah" ten times, then this ten times.
+repeat: 10
+context: >-
+  Shariq al-Hawzani asked 'A'ishah what the Prophet ﷺ began with when he woke in the night. She
+  said no one had asked her before: when he woke in the night he said the takbir ten times,
+  praised Allah ten times, said "subhanallahi wa bihamdih" ten times and "subhanal-malikil-quddus"
+  ten times, asked forgiveness ten times and said la ilaha illallah ten times, then said this ten
+  times, and then began the prayer.
+sources:
+  - { collection: Sunan Abi Dawud, number: "5085", url: "https://shamela.ws/book/1726/6945" }
+  - { collection: "al-Adhkar (al-Nawawi)", number: "41", url: "https://shamela.ws/book/1956/18" }
+  - { collection: Sunan Abi Dawud, number: "766", url: "https://shamela.ws/book/1726/1035", note: "another route from 'A'ishah, which supports it" }
+grading: { grade: hasan, by: "Ibn Hajar (Nata'ij al-Afkar 1/120); al-Arna'ut; al-Albani (hasan sahih)" }
+notes: >-
+  The Arabic follows Abu Dawud 5085 in Muhyi al-Din 'Abd al-Hamid's edition; Ibn Hajar's copy has
+  وَمِنْ ضِيقِ يَوْمِ الْقِيَامَةِ, and al-Nawawi's quotation has "subhanal-quddus". The narration
+  describes the takbir, tahmid, istighfar and tahlil without giving their words; the words in the
+  instructions are the usual phrases. Al-Arna'ut grades it hasan through the route in Abu Dawud
+  766.
+tags: [night-prayer, waking, protection]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Hajar al-'Asqalani", "died": "852 AH", "era": "classical", "says": "Hasan.", "quote": "هذا حديث حسن، أخرجه أبو داود هكذا", "work": "Nata'ij al-Afkar", "ref": "1/120", "url": "https://shamela.ws/book/30108/131"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Hasan sahih.", "quote": "حسن صحيح", "work": "Sunan Abi Dawud (with his rulings)", "ref": "no. 5085", "url": "https://shamela.ws/book/1726/6945"}
+  - {"scholar": "Shu'ayb al-Arna'ut", "died": "1438 AH", "era": "contemporary", "says": "Hasan; sound through the other route in Abu Dawud 766.", "quote": "حديث حسن", "work": "Sunan Abi Dawud (his edition)", "ref": "no. 5085", "url": "https://shamela.ws/book/117359/4307"}

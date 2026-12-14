@@ -1,0 +1,28 @@
+id: allahumma-in-kunta-katabta-alayya-shiqwah
+title: '"If You have written misery or sin for me, erase it" (''Umar''s words)'
+arabic: اللهم إن كنتَ كَتَبْتَ عليَّ شِقْوَةً أو ذنبًا فامْحُه، فإنك تَمحو ما تشاءُ وتُثْبِتُ، وعندك أم الكتاب، فاجْعَلْه سعادةً ومغفرةً
+transliteration: Allahumma in kunta katabta 'alayya shiqwatan aw dhanban famhuh, fa-innaka tamhu ma tasha'u wa tuthbit, wa 'indaka ummul-kitab, faj'alhu sa'adatan wa maghfirah.
+translation: >-
+  O Allah, if You have written misery or a sin for me, erase it. For You erase what You will
+  and confirm what You will, and with You is the Mother of the Book. So make it happiness and
+  forgiveness instead.
+context: >-
+  These are the words of 'Umar ibn al-Khattab, not of the Prophet ﷺ. Abu 'Uthman al-Nahdi
+  reports that he heard 'Umar say this, weeping, while he walked around the Ka'bah. Al-Tabari
+  quotes it in his commentary on al-Ra'd 13:39.
+sources:
+  - { collection: "Tafsir al-Tabari (al-Turki edition)", number: "13/563-564", url: "https://shamela.ws/book/7798/9281", note: "several chains from Abu Hukaymah, from Abu 'Uthman al-Nahdi" }
+  - { collection: "Musnad al-Faruq (Ibn Kathir)", number: "841", url: "https://shamela.ws/book/16555/1082" }
+grading: { grade: hasan, by: "Ibn Kathir (Musnad al-Faruq 2/549): hasan chain to 'Umar" }
+said_by: { name: "'Umar ibn al-Khattab", role: companion }
+notes: >-
+  The Arabic follows al-Tabari's narration through Mu'adh ibn Hisham, from his father, from Abu
+  Hukaymah, from Abu 'Uthman (al-Turki edition). In Hammad's narration (13/564) 'Umar asks to
+  be kept among the people of happiness if he has been written among them, and to be erased
+  from wretchedness and sin and confirmed among the people of happiness if not. Ibn Kathir's
+  wording from al-Barqani is اللهمَّ إن كنتَ كَتَبتنا عندك في شِقوة وذنب، فإنَّك تمحو ما تشاء
+  وتُثبِتُ، وعندك أُمُّ الكتاب، فاجعلها سعادةً ومغفرةً.
+tags: [protection, forgiveness]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "Ibn Kathir", "died": "774 AH", "era": "classical", "says": "A hasan chain to 'Umar.", "quote": "إسناد حسن", "work": "Musnad al-Faruq", "ref": "2/549, no. 841", "url": "https://shamela.ws/book/16555/1082"}

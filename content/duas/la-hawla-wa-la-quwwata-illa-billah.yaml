@@ -1,0 +1,20 @@
+id: la-hawla-wa-la-quwwata-illa-billah
+title: '"La hawla wa la quwwata illa billah", a treasure of Paradise'
+arabic: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ
+transliteration: La hawla wa la quwwata illa billah.
+translation: There is no might and no power except through Allah.
+context: >-
+  Abu Musa al-Ash'ari reports that on a journey people were calling out "Allahu akbar" loudly, and
+  the Prophet ﷺ told them to go easy on themselves, for they were not calling on someone deaf or
+  absent. Abu Musa was saying "la hawla wa la quwwata illa billah" to himself, and the Prophet ﷺ
+  said to him: "O 'Abdullah ibn Qays, say la hawla wa la quwwata illa billah, for it is one of the
+  treasures of Paradise."
+sources:
+  - { collection: Sahih al-Bukhari, number: "6384", url: "https://shamela.ws/book/1681/9577" }
+  - { collection: Sahih Muslim, number: "2704", url: "https://shamela.ws/book/711/8218" }
+grading: { grade: sahih, by: "al-Bukhari and Muslim (in their Sahihs)" }
+notes: >-
+  The Arabic follows al-Bukhari 6384. Muslim 2704 has the same words, with the question "Shall I
+  not direct you to a treasure of the treasures of Paradise?"
+tags: [praise]
+review: { status: source-checked }

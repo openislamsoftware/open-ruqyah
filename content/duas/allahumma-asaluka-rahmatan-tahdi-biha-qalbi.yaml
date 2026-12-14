@@ -1,0 +1,29 @@
+id: allahumma-asaluka-rahmatan-tahdi-biha-qalbi
+title: Asking for a mercy that guides the heart
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تَهْدِي بِهَا قَلْبِي، وَتَجْمَعُ بِهَا أَمْرِي، وَتَلُمُّ بِهَا شَعَثِي، وَتُصْلِحُ بِهَا غَائِبِي، وَتَرْفَعُ بِهَا شَاهِدِي، وَتُزَكِّي بِهَا عَمَلِي، وَتُلْهِمُنِي بِهَا رُشْدِي، وَتَرُدُّ بِهَا أُلْفَتِي، وَتَعْصِمُنِي بِهَا مِنْ كُلِّ سُوءٍ
+transliteration: Allahumma inni as'aluka rahmatan min 'indika tahdi biha qalbi, wa tajma'u biha amri, wa talummu biha sha'athi, wa tuslihu biha gha'ibi, wa tarfa'u biha shahidi, wa tuzakki biha 'amali, wa tulhimuni biha rushdi, wa taruddu biha ulfati, wa ta'simuni biha min kulli su'.
+translation: >-
+  O Allah, I ask You for a mercy from You by which You guide my heart, bring my affairs together,
+  gather what is scattered in me, set right what is hidden of me, raise up what is seen of me,
+  purify my deeds, inspire me to what is right, bring back those I hold dear, and protect me from
+  every evil.
+context: >-
+  Ibn 'Abbas is reported to have said that he heard the Prophet ﷺ say this one night when he had
+  finished his prayer. It is the opening of a long supplication in Jami' at-Tirmidhi. At-Tirmidhi
+  called it gharib (known only through this one chain), and its chain is weak.
+sources:
+  - { collection: "Jami' at-Tirmidhi", number: "3419", url: "https://shamela.ws/book/1435/5639" }
+grading: { grade: daif, by: "al-Albani (weak chain); at-Tirmidhi: gharib" }
+notes: >-
+  The Arabic follows Jami' at-Tirmidhi 3419. The full supplication goes on to ask for faith and
+  certainty, success at the Judgement, protection from the Fire and the trial of the grave, and
+  light in every part of the body, and ends with words of glorification. At-Tirmidhi notes that
+  Shu'bah and Sufyan al-Thawri report part of it from Salamah ibn Kuhayl, from Kurayb, from Ibn
+  'Abbas, without the full text; the supplication for light in that route is in al-Bukhari and
+  Muslim.
+tags: [night-prayer, guidance, mercy]
+review: { status: source-checked }
+opinions:
+  - {"scholar": "al-Tirmidhi", "died": "279 AH", "era": "classical", "says": "Gharib: known in this form from Ibn Abi Layla only through this chain.", "quote": "هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ مِثْلَ هَذَا مِنْ حَدِيثِ ابْنِ أَبِي لَيْلَى إِلَّا مِنْ هَذَا الوَجْهِ", "work": "Jami' al-Tirmidhi", "ref": "no. 3419", "url": "https://shamela.ws/book/1435/5639"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak chain.", "quote": "ضعيف الإسناد", "work": "Sunan al-Tirmidhi (with his rulings)", "ref": "no. 3419", "url": "https://shamela.ws/book/1435/5639"}
+  - {"scholar": "Muhammad Nasir al-Din al-Albani", "died": "1420 AH", "era": "contemporary", "says": "Weak chain; he also refers to Da'if al-Jami' 1194.", "quote": "ضعيف الاسناد", "work": "Da'if Sunan al-Tirmidhi", "ref": "no. 678 (= 3659 in his numbering), pp. 445-447", "url": "https://shamela.ws/book/1216/475"}

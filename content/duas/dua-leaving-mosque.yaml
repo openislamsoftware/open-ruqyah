@@ -1,0 +1,17 @@
+id: dua-leaving-mosque
+title: On leaving the mosque
+arabic: اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ
+transliteration: Allahumma inni as'aluka min fadlik.
+translation: O Allah, I ask You of Your bounty.
+instructions: Said on leaving the mosque.
+context: >-
+  Abu Humayd or Abu Usayd reports that the Messenger of Allah ﷺ said: when one of you enters the
+  mosque, let him say, "O Allah, open for me the gates of Your mercy," and when he leaves, let
+  him say this.
+sources:
+  - { collection: Sahih Muslim, number: "713", url: "https://shamela.ws/book/711/1940" }
+  - { collection: Sunan Abi Dawud, number: "465", url: "https://shamela.ws/book/1726/628" }
+grading: { grade: sahih, by: "Muslim (in his Sahih)" }
+notes: The Arabic follows Muslim 713 (Turkish print); Abu Dawud 465 has the same words.
+tags: [mosque]
+review: { status: source-checked }

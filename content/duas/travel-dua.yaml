@@ -1,0 +1,59 @@
+id: travel-dua
+title: The supplication for setting out on a journey
+parts:
+  - arabic: اللهُ أَكْبَرُ
+    transliteration: Allahu akbar.
+    translation: Allah is the Greatest.
+    repeat: 3
+  - arabic: >-
+      سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ اللَّهُمَّ
+      إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا
+      سَفَرَنَا هَذَا، وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ،
+      اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ
+    transliteration: >-
+      Subhanal-ladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila Rabbina
+      la-munqalibun. Allahumma inna nas'aluka fi safarina hadhal-birra wat-taqwa, wa minal-'amali
+      ma tarda. Allahumma hawwin 'alayna safarana hadha, watwi 'anna bu'dah. Allahumma antas-sahibu
+      fis-safar, wal-khalifatu fil-ahl. Allahumma inni a'udhu bika min wa'tha'is-safar, wa
+      ka'abatil-manzar, wa su'il-munqalabi fil-mali wal-ahl.
+    translation: >-
+      Glory be to the One who has made this subject to us, when we could never have done it
+      ourselves; and to our Lord we will surely return. O Allah, we ask You on this journey of
+      ours for righteousness and taqwa, and for deeds that please You. O Allah, make this
+      journey easy for us and fold up its distance for us. O Allah, You are the Companion on the
+      journey and the One who takes care of the family left behind. O Allah, I seek refuge in
+      You from the hardship of travel, from distressing sights, and from an evil return to my
+      property and family.
+  - arabic: آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ
+    transliteration: Ayibuna, ta'ibuna, 'abiduna, li-Rabbina hamidun.
+    translation: >-
+      (On the way back) We are returning, repenting, worshipping, and praising our Lord.
+translation: >-
+  Allah is the Greatest (three times). Glory be to the One who has made this subject to us, when
+  we could never have done it ourselves; and to our Lord we will surely return. O Allah, we ask
+  You on this journey of ours for righteousness and taqwa, and for deeds that please You. O
+  Allah, make this journey easy for us and fold up its distance for us. O Allah, You are the
+  Companion on the journey and the One who takes care of the family left behind. O Allah, I
+  seek refuge in You from the hardship of travel, from distressing sights, and from an evil
+  return to my property and family. On returning, the same is said with the addition: We are
+  returning, repenting, worshipping, and praising our Lord.
+instructions: >-
+  When you are settled on your mount (or in your seat) setting out on a journey, say "Allahu
+  akbar" three times and then the supplication. On the way home say the same and add the last
+  line. The Prophet ﷺ kept repeating the last line as he came back until he entered Madinah.
+context: >-
+  Ibn 'Umar taught that when the Messenger of Allah ﷺ was settled on his camel to set out on a
+  journey, he said "Allahu akbar" three times and then this; and when he returned he said the
+  same, adding "We are returning, repenting, worshipping, and praising our Lord." Anas reports
+  that returning from 'Usfan, when they came in sight of Madinah, the Prophet ﷺ said these
+  last words and kept saying them until he entered the city.
+sources:
+  - { collection: Sahih Muslim, number: "1342", url: "https://shamela.ws/book/711/3881" }
+  - { collection: Sahih al-Bukhari, number: "3085", url: "https://shamela.ws/book/1681/4889", note: "said on return until entering Madinah" }
+grading: { grade: sahih, by: "Muslim and al-Bukhari (in their Sahihs)" }
+notes: >-
+  The Arabic follows Sahih Muslim 1342 (the Turkish print); the return line matches Bukhari
+  3085 except for punctuation. The words "Glory be to the One ... surely return" are
+  az-Zukhruf 43:13-14, copied here as they are quoted in the hadith.
+tags: [travel]
+review: { status: source-checked }

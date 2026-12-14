@@ -28,11 +28,21 @@ The app is for Muslims of every school, so it gives:
 - `basis: textual` means an authentic hadith names the passage for ruqyah or protection.
 - `basis: general` means it is recited under the general ruling that the Qur'an is a cure
   (al-Isra 17:82). It must cite a named scholar with volume and page.
+- `basis: quran` means the verse is shown for what it says: a supplication or a reminder in the
+  Qur'an itself (for example Ayyub's "Harm has touched me" or "Allah is sufficient for us").
+  It makes no claim that the verse is a named ruqyah or has a specific benefit, so it needs no
+  outside evidence. If a hadith or a scholar names a benefit, use `textual` or `general` instead.
 
 ## Hadith and supplications
 
-- **Only sahih or hasan narrations.** `grading.grade` must be `sahih`, `hasan` or
-  `hasan-sahih`. Weak (da'if) or fabricated narrations fail the build.
+- **Authentic first, and anything else labelled.** Authentic narrations are graded `sahih`,
+  `hasan` or `hasan-sahih`. The Duas page also carries supplications that are common in dua
+  collections but are weak (`daif`), very weak (`daif-jiddan`), graded fabricated (`mawdu`), or
+  have no known source (`unknown`). The app shows a warning on each of these, and on words
+  that are not the Prophet's ﷺ (`said_by: { name, role: companion | successor | other }`).
+  Weak gradings must be listed in `opinions` with links, like any other grading. This was the
+  content owner's decision (December 2026); keep the guide and the ruqyah collections to
+  authentic narrations.
 - `grading.by` must name who graded it: the collection (al-Bukhari, Muslim) or a scholar with
   the work and number (for example, al-Albani, Sahih al-Jami' 1303).
 - At least one source with collection and number. Prefer a link to the printed edition.
