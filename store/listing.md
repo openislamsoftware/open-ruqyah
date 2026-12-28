@@ -40,7 +40,7 @@ VERSES AND SUPPLICATIONS WITH THEIR SOURCES
 - Collections for core ruqyah, illness and pain, the evil eye and envy, sihr, daily protection, seeking refuge and more
 - The Qur'an in Uthmani script from the Tanzil Project, with an English meaning from QuranEnc
 - Supplications from the Sunnah in Arabic and English, each with its collection, number and grading
-- Only narrations graded sahih or hasan are included
+- The ruqyah collections and the guide use only narrations graded sahih or hasan. The Duas page also has a few weak or unsourced ones, each clearly labelled
 - A counter for supplications said a set number of times
 
 LEARN
@@ -60,7 +60,7 @@ The code and content are public, and anyone can suggest a correction from any pa
 
 ## What's new
 
-First release.
+A cleaner home screen and guide, and a clearer About page. You can now rate the app from the More tab. After using the app on two different days, you may also see one optional request for a review.
 
 ## Review notes (App Store)
 

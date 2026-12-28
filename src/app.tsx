@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
+import { useStoreReview } from './lib/storeReview'
 import { setRouteOrder, useRoute } from './lib/router'
 import { content } from './lib/content'
 import { load, save, useSettings } from './lib/storage'
@@ -119,6 +120,8 @@ export function App() {
   }, [settings.theme])
 
   const section = path[0] ?? ''
+  useStoreReview(!accepted ? 'skip' : !section ? 'home' :
+    ['c', 'quran', 'dua', 'duas', 'guide', 'programme', 'learn', 'faq', 'books'].includes(section) ? 'feature' : 'skip')
   return (
     <>
       <a class="skip" href="#main">

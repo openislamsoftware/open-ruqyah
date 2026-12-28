@@ -1,3 +1,5 @@
+import { nativeReviews, openReviews } from '../lib/storeReview'
+import { reviewNote } from '../lib/reviewCore'
 import { useEffect, useState } from 'preact/hooks'
 import { content } from '../lib/content'
 import { allFiles, bytesFor, deleteReciterAudio, downloadFiles, formatBytes, useCachedFiles } from '../lib/audio'
@@ -161,6 +163,16 @@ export function More() {
         <StorageUsage />
       </section>
 
+      {nativeReviews && (
+        <section class="settings">
+          <div class="group">
+            <div class="setting setting-block">
+              <p class="muted">{reviewNote(Date.now())}</p>
+              <button class="btn btn-tint" type="button" onClick={openReviews}>Rate Open Ruqyah</button>
+            </div>
+          </div>
+        </section>
+      )}
       <nav class="group" aria-label="Project">
         <a class="group-row" href="#/contribute">
           <span class="row-text">
