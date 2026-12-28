@@ -43,16 +43,18 @@ export function About() {
             {tanzil.name} and checked automatically on every build.
           </li>
           <li>
-            <strong>Only sahih or hasan narrations</strong> are accepted, each with a numbered reference and the scholar
-            or collection that graded it. Weak narrations fail the build.
+            <strong>The ruqyah collections and the guide use only sahih or hasan narrations</strong>, each with a
+            numbered reference and the scholar or collection that graded it. The Duas page also has a few that are weak,
+            fabricated or without a known source, because they appear in common dua collections. Each one is clearly
+            labelled.
           </li>
           <li>
-            <span class="badge badge-amber">Source checked</span> means a contributor has matched the Arabic and the
-            reference against the printed collection. It has not yet been reviewed by a qualified scholar.
+            <strong>Every item is checked against its source.</strong> A contributor has matched the Arabic and the
+            reference against the printed collection.
           </li>
           <li>
-            <span class="badge badge-green">Reviewed</span> means a named, qualified reviewer has approved it, with the
-            date.
+            <span class="badge badge-green">Reviewed</span> means a named, qualified scholar has also approved the item,
+            with the date. Items without this badge have not been reviewed by a scholar yet.
           </li>
           <li>
             Passages marked <em>Named in authentic hadith</em> are specified by the Sunnah. Those marked{' '}
@@ -111,7 +113,7 @@ export function About() {
           </ul>
         </section>
       ) : (
-        <p class="notice small">
+        <p class="small muted">
           No scholar has reviewed this content yet. If you are qualified to review ruqyah content, please get in touch
           through the project page.
         </p>

@@ -50,9 +50,7 @@ export function FaqPage({ open }: { open?: string }) {
       <header class="page-head">
         <h1>{title}</h1>
         <p class="lede">{intro}</p>
-        <p>
-          <ReviewBadge review={review} />
-        </p>
+        <ReviewBadge review={review} />
       </header>
 
       <div class="faq">

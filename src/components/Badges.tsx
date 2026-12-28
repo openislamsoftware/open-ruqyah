@@ -2,19 +2,16 @@ import { useState } from 'preact/hooks'
 import { External, Plus } from './Icons'
 import { caution, content, gradeLabel, reviewerName, sourceLabel, type Evidence, type Grading, type Opinion, type Review, type Source } from '../lib/content'
 
-export function ReviewBadge({ review }: { review: Review }) {
-  if (review.status === 'scholar-reviewed') {
-    return (
+/** Shown only once a named scholar has approved the item. The About page says what has not been reviewed yet. */
+export function ReviewBadge({ review, class: cls }: { review: Review; class?: string }) {
+  if (review.status !== 'scholar-reviewed') return null
+  return (
+    <p class={cls}>
       <span class="badge badge-green" title="Checked by a qualified reviewer">
         Reviewed by {(review.by ?? []).map(reviewerName).join(', ')}
         {review.date ? `, ${review.date}` : ''}
       </span>
-    )
-  }
-  return (
-    <span class="badge badge-amber" title="The reference has been checked against the source. A qualified scholar has not yet reviewed it.">
-      Source checked · awaiting scholarly review
-    </span>
+    </p>
   )
 }
 

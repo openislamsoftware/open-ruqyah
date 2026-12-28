@@ -5,7 +5,7 @@
 | Status | Meaning | Shown in the app |
 | --- | --- | --- |
 | `draft` | Work in progress or disputed | Not shown |
-| `source-checked` | A contributor matched the Arabic, reference and grading against the cited edition | Amber badge: "Source checked · awaiting scholarly review" |
+| `source-checked` | A contributor matched the Arabic, reference and grading against the cited edition | No badge. The About page says that items without a green badge have not been reviewed by a scholar |
 | `scholar-reviewed` | A qualified reviewer listed in `content/reviewers.yaml` approved it | Green badge with the reviewer's name and date |
 
 `scholar-reviewed` requires `by: [reviewer-id]` and `date`. The build rejects unknown reviewer ids.

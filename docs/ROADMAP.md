@@ -11,7 +11,7 @@
 
 ## Next
 
-1. **Scholarly review.** Recruit qualified reviewers; move items from amber to green.
+1. **Scholarly review.** Recruit qualified reviewers; move items from `source-checked` to `scholar-reviewed` (green badge).
 2. **Content owner sign-off** on the guide and the three lessons.
 3. **Audio permission.** Get written permission from the recitation source, or switch to a
    source with a clear licence; consider recordings of the Prophetic supplications.

@@ -11,7 +11,7 @@ Decisions made for the first release, and why they suit the brief: free, offline
 | Translation | QuranEnc `english_rwwad` (clear republication terms), vendored per surah, version shown in About |
 | Hadith | Arabic copied from primary collections, verified against Shamela; each item links the printed page; project-written English |
 | Grading gate | Schema accepts only `sahih`/`hasan` with a named grader; at least one numbered source |
-| Review status | `draft` (excluded from build) / `source-checked` (amber) / `scholar-reviewed` (green, needs reviewer id + date) |
+| Review status | `draft` (excluded from build) / `source-checked` (no badge) / `scholar-reviewed` (green, needs reviewer id + date) |
 | First collection | Only passages with a cited basis: textual (Fatihah, Ayat al-Kursi, 2:285-286, 112-114) + those Ibn Baz names (7:117-119, 10:79-82, 20:65-69, 109). About 10 sahih/hasan duas |
 | Audio | everyayah.com per-ayah MP3s, downloaded only on user request, never rehosted; Cache Storage; play from cached Blob (avoids Safari range issues offline); `storage.persist()` |
 | Screens | 4 tabs: Ruqyah (collections), Guide (stepper), Learn, More (settings, downloads, contribute, about) |

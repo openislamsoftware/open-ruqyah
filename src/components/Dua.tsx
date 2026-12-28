@@ -94,9 +94,7 @@ export function DuaView({ d, compact = false }: { d: Dua; compact?: boolean }) {
             {d.notes ? <p class="muted small">{d.notes}</p> : null}
             <Opinions ops={d.opinions} />
           </section>
-          <p>
-            <ReviewBadge review={d.review} />
-          </p>
+          <ReviewBadge review={d.review} />
         </>
       )}
     </article>

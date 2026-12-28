@@ -56,7 +56,7 @@ WHAT THIS APP DOES NOT DO
 It does not diagnose possession, sihr or the evil eye, and it makes no promise of cure. It does not replace medical or psychological care: keep seeing your doctor and keep taking prescribed treatment. If you are in crisis, contact your local emergency services.
 
 OPEN SOURCE
-The code and content are public, and anyone can suggest a correction from any page. Items show whether they have been checked against their source and whether a scholar has reviewed them.
+The code and content are public, and anyone can suggest a correction from any page. Every item has been checked against its source, and items a scholar has reviewed show a green badge.
 
 ## What's new
 

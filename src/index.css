@@ -622,10 +622,6 @@ main {
   background: var(--green-bg);
   color: var(--green-text);
 }
-.badge-amber {
-  background: var(--amber-bg);
-  color: var(--amber-text);
-}
 .badge-blue {
   background: var(--blue-bg);
   color: var(--blue-text);

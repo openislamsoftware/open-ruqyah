@@ -140,9 +140,7 @@ export function PassageView({ p, compact = false }: { p: Passage; compact?: bool
               <EvidenceCard id={e} key={e} defaultOpen />
             ))}
           </section>
-          <p>
-            <ReviewBadge review={p.review} />
-          </p>
+          <ReviewBadge review={p.review} />
         </>
       )}
     </article>

@@ -39,11 +39,6 @@ export function Home() {
         </div>
       </section>
 
-      <p class="notice">
-        <strong>Preview.</strong> Every reference has been checked against its source. Qualified scholars have not yet
-        reviewed this content. Items show an amber badge until they have been reviewed.
-      </p>
-
       <h2 class="section-title">Collections</h2>
       <div class="group">
         {content.collections

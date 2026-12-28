@@ -24,8 +24,8 @@ too. Without the app, see [Delete your account](../delete-account/).
 https://github.com/openislamsoftware/open-ruqyah. The Qur'an text comes unchanged from the Tanzil Project and every
 other item names its source, so please mention the reference you are checking against.
 
-**Is the content reviewed by scholars?** Every item has been checked against its source. Items show an amber badge
-until a qualified scholar has reviewed them, and a green one after.
+**Is the content reviewed by scholars?** Every item has been checked against its source. Qualified
+scholars have not reviewed the content yet. Items show a green badge once one has.
 
 **Does the app diagnose sihr, possession or the evil eye?** No. It teaches ruqyah from the Qur'an and Sunnah, makes
 no promise of cure, and does not replace medical or psychological care.

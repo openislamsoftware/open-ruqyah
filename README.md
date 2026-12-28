@@ -10,8 +10,8 @@ the Qur'an and the authentic Sunnah.
   audio is optional and is downloaded only when you ask.
 - **Referenced.** Every passage and supplication shows its source, its grading and who graded
   it. Qur'an text is never typed by hand.
-- **Honest about review.** Every item shows whether it has been checked against its source
-  only (amber) or also reviewed by a named, qualified scholar (green).
+- **Honest about review.** Every item has been checked against its source. Items a named, qualified
+  scholar has also reviewed show a green badge, and the About page says what is still unreviewed.
 - **Not a diagnosis tool.** No symptom checklists, no claims of possession, sihr or evil eye,
   and a clear message to keep seeing your doctor.
 

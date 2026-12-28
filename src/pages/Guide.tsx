@@ -32,9 +32,7 @@ function StepsIndex({ g, base, top }: { g: Steps; base: string; top?: preact.Com
       <a class="btn btn-primary btn-lg wide" href={`${base}/${g.steps[0].id}`}>
         Begin
       </a>
-      <p class="center">
-        <ReviewBadge review={g.review} />
-      </p>
+      <ReviewBadge review={g.review} class="center" />
       <SuggestLink page={base.slice(2)} />
     </div>
   )

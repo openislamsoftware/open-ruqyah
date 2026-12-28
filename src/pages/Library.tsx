@@ -54,9 +54,7 @@ export function ArticlePage({ slug }: { slug: string }) {
       </a>
       <header class="page-head">
         <h1>{a.title}</h1>
-        <p>
-          <ReviewBadge review={a.review} />
-        </p>
+        <ReviewBadge review={a.review} />
       </header>
       <div class="prose" dangerouslySetInnerHTML={{ __html: a.html }} />
       {a.evidence.length ? (
